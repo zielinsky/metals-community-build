@@ -1,52 +1,47 @@
-2026.11.28 10:01:52 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-2026.11.28 10:01:53 INFO  mbt-v2: indexing 238 files
-2026.11.28 10:01:54 INFO  Running command: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java -Dfile.encoding=UTF-8 -Dmaven.multiModuleProjectDirectory=/home/runner/work/metals-community-build/metals-community-build/workspaces/project -Dmaven.home=/tmp/metals2570520040899263835 -cp /tmp/metals2570520040899263835/maven-wrapper.jar org.apache.maven.wrapper.MavenWrapperMain --quiet org.scalameta:metals-maven-plugin:2.0.0-community-build.46132819295:export -DmbtOutputFile=/home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
-2026.11.28 10:01:56 INFO  time: mbt-v2 loaded index for 238 files in 2.91s
-2026.11.28 10:02:01 INFO  [metals-maven] exporting 1 module(s)
-2026.11.28 10:02:01 INFO  [metals-maven] resolving sources JARs for 27 dependencies...
-2026.11.28 10:02:01 INFO  [metals-maven] sources resolved: 26/27
-2026.11.28 10:02:01 INFO  [metals-maven] resolving 26 dependency JAR(s) missing from local cache...
-2026.11.28 10:02:01 INFO  [metals-maven] namespace: com.google.turbine:turbine:HEAD-SNAPSHOT
-2026.11.28 10:02:01 INFO  [metals-maven] wrote 2 namespaces, 27 dependencies → /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
-2026.11.28 10:02:01 INFO  time: ran 'maven-export' in 7.72s
-2026.11.28 10:02:01 INFO  mbt-import: wrote .metals/mbt.json
-2026.11.28 10:02:01 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
-2026.11.28 10:02:01 INFO  Connected to Build server: MBT v2.0.0-community-build.46132819295
-2026.11.28 10:02:02 WARN  Your project uses JDK version 25 and
+2026.11.29 10:04:32 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.11.29 10:04:33 INFO  mbt-v2: indexing 238 files
+2026.11.29 10:04:33 INFO  Running command: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java -Dfile.encoding=UTF-8 -Dmaven.multiModuleProjectDirectory=/home/runner/work/metals-community-build/metals-community-build/workspaces/project -Dmaven.home=/tmp/metals7395541376397971692 -cp /tmp/metals7395541376397971692/maven-wrapper.jar org.apache.maven.wrapper.MavenWrapperMain --quiet org.scalameta:metals-maven-plugin:2.0.0-community-build.46250042439:export -DmbtOutputFile=/home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
+2026.11.29 10:04:35 INFO  time: mbt-v2 loaded index for 238 files in 2.24s
+2026.11.29 10:04:40 INFO  [metals-maven] exporting 1 module(s)
+2026.11.29 10:04:40 INFO  [metals-maven] resolving sources JARs for 27 dependencies...
+2026.11.29 10:04:40 INFO  [metals-maven] sources resolved: 26/27
+2026.11.29 10:04:40 INFO  [metals-maven] resolving 26 dependency JAR(s) missing from local cache...
+2026.11.29 10:04:40 INFO  [metals-maven] namespace: com.google.turbine:turbine:HEAD-SNAPSHOT
+2026.11.29 10:04:40 INFO  [metals-maven] wrote 2 namespaces, 27 dependencies → /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
+2026.11.29 10:04:41 INFO  time: ran 'maven-export' in 7.53s
+2026.11.29 10:04:41 INFO  mbt-import: wrote .metals/mbt.json
+2026.11.29 10:04:41 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
+2026.11.29 10:04:41 INFO  Connected to Build server: MBT v2.0.0-community-build.46250042439
+2026.11.29 10:04:42 WARN  Your project uses JDK version 25 and
 Metals server is running on JDK version 21.
 This might cause incorrect completions, since
 Metals JDK version should be greater than or equal to the project's JDK version.
 
-2026.11.28 10:02:03 WARN  Your project uses JDK version 25 and
+2026.11.29 10:04:42 WARN  Your project uses JDK version 25 and
 Metals server is running on JDK version 21.
 This might cause incorrect completions, since
 Metals JDK version should be greater than or equal to the project's JDK version.
 
-2026.11.28 10:02:05 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-2026.11.28 10:02:07 INFO  references: found 1 occurrences
-2026.11.28 10:02:07 INFO  MBT fallback for symbol com/google/turbine/main/Main#MANIFEST_DIR#: found 0 definitions
-2026.11.28 10:02:07 INFO  references: found 1 external document candidates in 33ms
-2026.11.28 10:02:07 INFO  references: indexed 1 candidates in 776μs
-2026.11.28 10:02:07 INFO  references: found 4 reference results in 51ms
-2026.11.28 10:02:15 INFO  time: indexed workspace in 14s
-2026.11.28 10:02:15 WARN  Your project uses JDK version 25 and
+2026.11.29 10:04:43 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.11.29 10:04:46 INFO  references: found 1 occurrences
+2026.11.29 10:04:46 INFO  MBT fallback for symbol com/google/turbine/main/Main#MANIFEST_DIR#: found 0 definitions
+2026.11.29 10:04:46 INFO  references: found 1 external document candidates in 31ms
+2026.11.29 10:04:46 INFO  references: indexed 1 candidates in 716μs
+2026.11.29 10:04:46 INFO  references: found 4 reference results in 63ms
+2026.11.29 10:04:51 INFO  time: indexed workspace in 9.72s
+2026.11.29 10:04:52 WARN  Your project uses JDK version 25 and
 Metals server is running on JDK version 21.
 This might cause incorrect completions, since
 Metals JDK version should be greater than or equal to the project's JDK version.
 
-2026.11.28 10:02:17 WARN  Your project uses JDK version 25 and
-Metals server is running on JDK version 21.
-This might cause incorrect completions, since
-Metals JDK version should be greater than or equal to the project's JDK version.
-
-2026.11.28 10:02:18 INFO  time: indexed workspace in 1.97s
-2026.11.28 10:02:18 WARN  document-symbol: range is undefined for symbol com/google/turbine/options/TurbineOptions#`<init>`().. info=SymbolInformation(com/google/turbine/options/TurbineOptions#`<init>`().,JAVA,CONSTRUCTOR,0,<init>,Empty,List(),Empty,List(),None) occ=SymbolOccurrence(Some(Range(-1,-1,-1,-1)),com/google/turbine/options/TurbineOptions#`<init>`().,DEFINITION)
-2026.11.28 10:02:19 WARN  document-symbol: range is undefined for symbol com/google/turbine/options/TurbineOptions#`<init>`().. info=SymbolInformation(com/google/turbine/options/TurbineOptions#`<init>`().,JAVA,CONSTRUCTOR,0,<init>,Empty,List(),Empty,List(),None) occ=SymbolOccurrence(Some(Range(-1,-1,-1,-1)),com/google/turbine/options/TurbineOptions#`<init>`().,DEFINITION)
-2026.11.28 10:02:21 INFO  references: found 1 occurrences
-2026.11.28 10:02:21 INFO  references: found 57 external document candidates in 12ms
-2026.11.28 10:02:23 INFO  references: indexed 57 candidates in 2.01s
-2026.11.28 10:02:23 INFO  references: found 85 reference results in 2.05s
-Nov 28, 2026 10:02:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint fallbackResponseError
+2026.11.29 10:04:53 INFO  time: indexed workspace in 1.79s
+2026.11.29 10:04:56 WARN  document-symbol: range is undefined for symbol com/google/turbine/options/TurbineOptions#`<init>`().. info=SymbolInformation(com/google/turbine/options/TurbineOptions#`<init>`().,JAVA,CONSTRUCTOR,0,<init>,Empty,List(),Empty,List(),None) occ=SymbolOccurrence(Some(Range(-1,-1,-1,-1)),com/google/turbine/options/TurbineOptions#`<init>`().,DEFINITION)
+2026.11.29 10:04:57 WARN  document-symbol: range is undefined for symbol com/google/turbine/options/TurbineOptions#`<init>`().. info=SymbolInformation(com/google/turbine/options/TurbineOptions#`<init>`().,JAVA,CONSTRUCTOR,0,<init>,Empty,List(),Empty,List(),None) occ=SymbolOccurrence(Some(Range(-1,-1,-1,-1)),com/google/turbine/options/TurbineOptions#`<init>`().,DEFINITION)
+2026.11.29 10:04:59 INFO  references: found 1 occurrences
+2026.11.29 10:04:59 INFO  references: found 57 external document candidates in 10ms
+2026.11.29 10:05:01 INFO  references: indexed 57 candidates in 1.7s
+2026.11.29 10:05:01 INFO  references: found 85 reference results in 1.74s
+Nov 29, 2026 10:05:07 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint fallbackResponseError
 SEVERE: Internal error: java.lang.IllegalArgumentException
 java.util.concurrent.CompletionException: java.lang.IllegalArgumentException
 	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:332)
@@ -101,16 +96,16 @@ Caused by: java.lang.IllegalArgumentException
 	at scala.meta.internal.parsing.JavaTrees.$anonfun$findEnclosingJavaClass$1(JavaTrees.scala:59)
 	at scala.Option.flatMap(Option.scala:283)
 	at scala.meta.internal.parsing.JavaTrees.findEnclosingJavaClass(JavaTrees.scala:58)
-	at scala.meta.internal.metals.codeactions.GenerateConstructors.$anonfun$contribute$2(GenerateConstructors.scala:35)
+	at scala.meta.internal.metals.codeactions.GenerateEqualsHashCodeToString.$anonfun$contribute$2(GenerateEqualsHashCodeToString.scala:36)
 	at scala.collection.immutable.List.flatMap(List.scala:283)
 	at scala.collection.immutable.List.flatMap(List.scala:79)
-	at scala.meta.internal.metals.codeactions.GenerateConstructors.$anonfun$contribute$1(GenerateConstructors.scala:34)
+	at scala.meta.internal.metals.codeactions.GenerateEqualsHashCodeToString.$anonfun$contribute$1(GenerateEqualsHashCodeToString.scala:35)
 	at scala.concurrent.Future$.$anonfun$apply$1(Future.scala:691)
 	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:500)
 	... 3 more
 
-2026.11.28 10:02:33 INFO  Shutting down server
-2026.11.28 10:02:33 INFO  Memory monitor stopped
-2026.11.28 10:02:33 INFO  shutting down Metals
-2026.11.28 10:02:33 INFO  Shut down connection with build server.
-2026.11.28 10:02:33 INFO  Exiting server
+2026.11.29 10:05:10 INFO  Shutting down server
+2026.11.29 10:05:10 INFO  Memory monitor stopped
+2026.11.29 10:05:10 INFO  shutting down Metals
+2026.11.29 10:05:10 INFO  Shut down connection with build server.
+2026.11.29 10:05:10 INFO  Exiting server
