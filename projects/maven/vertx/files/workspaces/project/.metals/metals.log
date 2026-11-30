@@ -1,68 +1,68 @@
-2026.11.29 10:04:40 INFO  Started: Metals version 2.0.0-community-build.46250042439 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project' for client Visual Studio Code 1.131.0.
-2026.11.29 10:04:40 INFO  Memory monitor started
-2026.11.29 10:04:42 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-2026.11.29 10:04:43 INFO  mbt-v2: indexing 1333 files
-2026.11.29 10:04:44 INFO  Running command: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java -Dfile.encoding=UTF-8 -Dmaven.multiModuleProjectDirectory=/home/runner/work/metals-community-build/metals-community-build/workspaces/project -Dmaven.home=/tmp/metals17278819738068368380 -cp /tmp/metals17278819738068368380/maven-wrapper.jar org.apache.maven.wrapper.MavenWrapperMain --quiet org.scalameta:metals-maven-plugin:2.0.0-community-build.46250042439:export -DmbtOutputFile=/home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
-2026.11.29 10:04:49 INFO  time: mbt-v2 loaded index for 1333 files in 7.17s
-2026.11.29 10:04:59 INFO  [metals-maven] exporting 3 module(s)
-2026.11.29 10:04:59 INFO  [metals-maven] resolving sources JARs for 52 dependencies...
-2026.11.29 10:05:01 INFO  [metals-maven] sources resolved: 52/52
-2026.11.29 10:05:01 INFO  [metals-maven] resolving 57 dependency JAR(s) missing from local cache...
-2026.11.29 10:05:02 INFO  [metals-maven] namespace: io.vertx:vertx-core-logging:5.3.0-SNAPSHOT
-2026.11.29 10:05:02 INFO  [metals-maven] namespace: io.vertx:vertx-core:5.3.0-SNAPSHOT
-2026.11.29 10:05:02 INFO  [metals-maven] namespace: io.vertx:vertx-core-java21-it:5.3.0-SNAPSHOT
-2026.11.29 10:05:02 INFO  [metals-maven] wrote 6 namespaces, 53 dependencies → /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
-2026.11.29 10:05:02 INFO  time: ran 'maven-export' in 18s
-2026.11.29 10:05:02 INFO  mbt-import: wrote .metals/mbt.json
-2026.11.29 10:05:02 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
-2026.11.29 10:05:03 INFO  Connected to Build server: MBT v2.0.0-community-build.46250042439
-2026.11.29 10:05:08 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-2026.11.29 10:05:16 INFO  time: indexed workspace in 13s
-2026.11.29 10:05:21 INFO  time: indexed workspace in 4.48s
-2026.11.29 10:05:23 INFO  implementations: found 1 occurrences
-2026.11.29 10:05:23 INFO  Found 1 candidate files for depth 0.
-2026.11.29 10:05:23 INFO  Found 22 candidate files for depth 1.
-2026.11.29 10:05:25 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local20
-2026.11.29 10:05:25 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local256
-2026.11.29 10:05:25 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local84
-2026.11.29 10:05:25 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local267
-2026.11.29 10:05:25 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local300
-2026.11.29 10:05:25 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local161
-2026.11.29 10:05:25 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local390
-2026.11.29 10:05:25 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local39
-2026.11.29 10:05:25 INFO  Found 6 candidate files for depth 2.
-2026.11.29 10:05:25 INFO  Found 0 candidate files for depth 3.
-2026.11.29 10:05:25 INFO  implementations: found 35 implementation results in 2.12s
-2026.11.29 10:05:30 INFO  implementations: found 2 occurrences
-2026.11.29 10:05:30 INFO  Found 22 candidate files for depth 0.
-2026.11.29 10:05:30 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local20
-2026.11.29 10:05:30 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local256
-2026.11.29 10:05:30 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local84
-2026.11.29 10:05:30 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local267
-2026.11.29 10:05:30 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local300
-2026.11.29 10:05:30 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local161
-2026.11.29 10:05:30 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local390
-2026.11.29 10:05:30 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local39
-2026.11.29 10:05:30 INFO  Found 6 candidate files for depth 1.
-2026.11.29 10:05:30 INFO  Found 0 candidate files for depth 2.
-2026.11.29 10:05:30 INFO  implementations: found 34 implementation results in 56ms
-2026.11.29 10:05:38 INFO  implementations: found 1 occurrences
-2026.11.29 10:05:38 INFO  Found 9 candidate files for depth 0.
-2026.11.29 10:05:38 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local432
-2026.11.29 10:05:38 INFO  Found 11 candidate files for depth 1.
-2026.11.29 10:05:38 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local3
-2026.11.29 10:05:38 INFO  Found 12 candidate files for depth 2.
-2026.11.29 10:05:39 INFO  Found 13 candidate files for depth 3.
-2026.11.29 10:05:39 INFO  Found 10 candidate files for depth 4.
-2026.11.29 10:05:39 INFO  Found 3 candidate files for depth 5.
-2026.11.29 10:05:39 INFO  Found 0 candidate files for depth 6.
-2026.11.29 10:05:39 INFO  implementations: found 36 implementation results in 1.45s
-2026.11.29 10:05:48 INFO  references: found 1 occurrences
-2026.11.29 10:05:48 INFO  references: found 6 external document candidates in 17ms
-2026.11.29 10:05:48 INFO  references: indexed 6 candidates in 47ms
-2026.11.29 10:05:48 INFO  references: found 45 reference results in 81ms
-2026.11.29 10:05:49 INFO  Shutting down server
-2026.11.29 10:05:49 INFO  Memory monitor stopped
-2026.11.29 10:05:49 INFO  shutting down Metals
-2026.11.29 10:05:49 INFO  Shut down connection with build server.
-2026.11.29 10:05:49 INFO  Exiting server
+2026.11.30 11:20:10 INFO  Started: Metals version 2.0.0-community-build.46407749001 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project' for client Visual Studio Code 1.131.0.
+2026.11.30 11:20:10 INFO  Memory monitor started
+2026.11.30 11:20:10 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.11.30 11:20:11 INFO  mbt-v2: indexing 1334 files
+2026.11.30 11:20:12 INFO  Running command: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java -Dfile.encoding=UTF-8 -Dmaven.multiModuleProjectDirectory=/home/runner/work/metals-community-build/metals-community-build/workspaces/project -Dmaven.home=/tmp/metals16572299962133256512 -cp /tmp/metals16572299962133256512/maven-wrapper.jar org.apache.maven.wrapper.MavenWrapperMain --quiet org.scalameta:metals-maven-plugin:2.0.0-community-build.46407749001:export -DmbtOutputFile=/home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
+2026.11.30 11:20:14 INFO  time: mbt-v2 loaded index for 1334 files in 3.48s
+2026.11.30 11:20:23 INFO  [metals-maven] exporting 3 module(s)
+2026.11.30 11:20:23 INFO  [metals-maven] resolving sources JARs for 53 dependencies...
+2026.11.30 11:20:24 INFO  [metals-maven] sources resolved: 53/53
+2026.11.30 11:20:24 INFO  [metals-maven] resolving 58 dependency JAR(s) missing from local cache...
+2026.11.30 11:20:24 INFO  [metals-maven] namespace: io.vertx:vertx-core-logging:5.3.0-SNAPSHOT
+2026.11.30 11:20:24 INFO  [metals-maven] namespace: io.vertx:vertx-core:5.3.0-SNAPSHOT
+2026.11.30 11:20:24 INFO  [metals-maven] namespace: io.vertx:vertx-core-java21-it:5.3.0-SNAPSHOT
+2026.11.30 11:20:25 INFO  [metals-maven] wrote 6 namespaces, 54 dependencies → /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
+2026.11.30 11:20:25 INFO  time: ran 'maven-export' in 13s
+2026.11.30 11:20:25 INFO  mbt-import: wrote .metals/mbt.json
+2026.11.30 11:20:25 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
+2026.11.30 11:20:25 INFO  Connected to Build server: MBT v2.0.0-community-build.46407749001
+2026.11.30 11:20:28 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.11.30 11:20:33 INFO  time: indexed workspace in 7.56s
+2026.11.30 11:20:36 INFO  time: indexed workspace in 2.94s
+2026.11.30 11:20:37 INFO  implementations: found 1 occurrences
+2026.11.30 11:20:37 INFO  Found 1 candidate files for depth 0.
+2026.11.30 11:20:37 INFO  Found 22 candidate files for depth 1.
+2026.11.30 11:20:38 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local20
+2026.11.30 11:20:38 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local256
+2026.11.30 11:20:38 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local84
+2026.11.30 11:20:38 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local267
+2026.11.30 11:20:38 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local300
+2026.11.30 11:20:38 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local161
+2026.11.30 11:20:38 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local390
+2026.11.30 11:20:38 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local39
+2026.11.30 11:20:38 INFO  Found 6 candidate files for depth 2.
+2026.11.30 11:20:38 INFO  Found 0 candidate files for depth 3.
+2026.11.30 11:20:38 INFO  implementations: found 35 implementation results in 1.17s
+2026.11.30 11:20:42 INFO  implementations: found 2 occurrences
+2026.11.30 11:20:42 INFO  Found 22 candidate files for depth 0.
+2026.11.30 11:20:42 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local20
+2026.11.30 11:20:42 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local256
+2026.11.30 11:20:42 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local84
+2026.11.30 11:20:42 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local267
+2026.11.30 11:20:42 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local300
+2026.11.30 11:20:42 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local161
+2026.11.30 11:20:42 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local390
+2026.11.30 11:20:42 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local39
+2026.11.30 11:20:42 INFO  Found 6 candidate files for depth 1.
+2026.11.30 11:20:42 INFO  Found 0 candidate files for depth 2.
+2026.11.30 11:20:42 INFO  implementations: found 34 implementation results in 39ms
+2026.11.30 11:20:47 INFO  implementations: found 1 occurrences
+2026.11.30 11:20:47 INFO  Found 9 candidate files for depth 0.
+2026.11.30 11:20:47 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local432
+2026.11.30 11:20:47 INFO  Found 11 candidate files for depth 1.
+2026.11.30 11:20:47 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local3
+2026.11.30 11:20:47 INFO  Found 12 candidate files for depth 2.
+2026.11.30 11:20:47 INFO  Found 13 candidate files for depth 3.
+2026.11.30 11:20:47 INFO  Found 10 candidate files for depth 4.
+2026.11.30 11:20:47 INFO  Found 3 candidate files for depth 5.
+2026.11.30 11:20:47 INFO  Found 0 candidate files for depth 6.
+2026.11.30 11:20:47 INFO  implementations: found 36 implementation results in 0.79s
+2026.11.30 11:20:54 INFO  references: found 1 occurrences
+2026.11.30 11:20:54 INFO  references: found 6 external document candidates in 10ms
+2026.11.30 11:20:54 INFO  references: indexed 6 candidates in 26ms
+2026.11.30 11:20:54 INFO  references: found 45 reference results in 47ms
+2026.11.30 11:20:55 INFO  Shutting down server
+2026.11.30 11:20:55 INFO  Memory monitor stopped
+2026.11.30 11:20:55 INFO  shutting down Metals
+2026.11.30 11:20:55 INFO  Shut down connection with build server.
+2026.11.30 11:20:55 INFO  Exiting server

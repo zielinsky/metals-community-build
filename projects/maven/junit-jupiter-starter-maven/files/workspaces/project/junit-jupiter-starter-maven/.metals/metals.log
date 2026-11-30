@@ -1,37 +1,25 @@
-2026.11.29 10:04:31 INFO  Started: Metals version 2.0.0-community-build.46250042439 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven' for client Visual Studio Code 1.131.0.
-2026.11.29 10:04:31 INFO  Memory monitor started
-2026.11.29 10:04:31 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-2026.11.29 10:04:32 INFO  mbt-v2: indexing 2 files
-2026.11.29 10:04:32 INFO  time: mbt-v2 loaded index for 2 files in 0.65s
-2026.11.29 10:04:32 INFO  Running command: ./mvnw --quiet org.scalameta:metals-maven-plugin:2.0.0-community-build.46250042439:export -DmbtOutputFile=/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/mbt-maven.json
-2026.11.29 10:04:39 INFO  [metals-maven] exporting 1 module(s)
-2026.11.29 10:04:39 INFO  [metals-maven] resolving sources JARs for 9 dependencies...
-2026.11.29 10:04:39 INFO  [metals-maven] sources resolved: 9/9
-2026.11.29 10:04:39 INFO  [metals-maven] resolving 9 dependency JAR(s) missing from local cache...
-2026.11.29 10:04:39 INFO  [metals-maven] namespace: com.example:junit-jupiter-starter-maven:1.0-SNAPSHOT
-2026.11.29 10:04:39 INFO  [metals-maven] wrote 2 namespaces, 9 dependencies → /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/mbt-maven.json
-2026.11.29 10:04:39 INFO  time: ran 'maven-export' in 6.41s
-2026.11.29 10:04:39 INFO  mbt-import: wrote .metals/mbt.json
-2026.11.29 10:04:39 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
-2026.11.29 10:04:39 INFO  Connected to Build server: MBT v2.0.0-community-build.46250042439
-2026.11.29 10:04:41 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-2026.11.29 10:04:49 INFO  time: indexed workspace in 9.92s
-2026.11.29 10:04:51 INFO  time: indexed workspace in 1.42s
-2026.11.29 10:05:01 INFO  MBT compile via mvn: ./mvnw
-2026.11.29 10:05:06 WARN  MBT does not support `buildTarget/jvmRunEnvironment`, unable to fetch run environment.
-2026.11.29 10:05:06 INFO  Tracing is disabled for protocol dap-server. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/dap-server.trace.json or /home/runner/.cache/metals/dap-server.trace.json
-2026.11.29 10:05:06 INFO  Tracing is disabled for protocol dap-client. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/dap-client.trace.json or /home/runner/.cache/metals/dap-client.trace.json
-2026.11.29 10:05:06 INFO  Starting debug proxy for [com.example.project.CalculatorTests(addsTwoNumbers())]
-2026.11.29 10:05:07 INFO  MBT test debug session via mvn (forked): ./mvnw
-2026.11.29 10:05:09 INFO  Loaded expression compiler in 2 seconds
-2026.11.29 10:05:16 INFO  Loaded all sources and classes in 7 seconds
-2026.11.29 10:05:16 INFO  Initialized Scala 3 decoder in 16 milliseconds
-2026.11.29 10:05:16 INFO  Trying to attach to remote debuggee VM localhost:42917 .
-2026.11.29 10:05:16 INFO  Attaching to debuggee VM succeeded.
-2026.11.29 10:05:18 INFO  Canceling debug proxy for [com.example.project.CalculatorTests(addsTwoNumbers())]
-2026.11.29 10:05:18 INFO  Closing debug server tcp://0.0.0.0:39739
-2026.11.29 10:05:25 INFO  Shutting down server
-2026.11.29 10:05:25 INFO  Memory monitor stopped
-2026.11.29 10:05:25 INFO  shutting down Metals
-2026.11.29 10:05:25 INFO  Shut down connection with build server.
-2026.11.29 10:05:25 INFO  Exiting server
+2026.11.30 11:20:24 INFO  Started: Metals version 2.0.0-community-build.46407749001 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven' for client Visual Studio Code 1.131.0.
+2026.11.30 11:20:24 INFO  Memory monitor started
+2026.11.30 11:20:25 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.11.30 11:20:26 INFO  mbt-v2: indexing 2 files
+2026.11.30 11:20:26 INFO  time: mbt-v2 loaded index for 2 files in 0.72s
+2026.11.30 11:20:26 INFO  Running command: ./mvnw --quiet org.scalameta:metals-maven-plugin:2.0.0-community-build.46407749001:export -DmbtOutputFile=/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/mbt-maven.json
+2026.11.30 11:20:33 INFO  [metals-maven] exporting 1 module(s)
+2026.11.30 11:20:33 INFO  [metals-maven] resolving sources JARs for 9 dependencies...
+2026.11.30 11:20:33 INFO  [metals-maven] sources resolved: 9/9
+2026.11.30 11:20:33 INFO  [metals-maven] resolving 9 dependency JAR(s) missing from local cache...
+2026.11.30 11:20:33 INFO  [metals-maven] namespace: com.example:junit-jupiter-starter-maven:1.0-SNAPSHOT
+2026.11.30 11:20:33 INFO  [metals-maven] wrote 2 namespaces, 9 dependencies → /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/mbt-maven.json
+2026.11.30 11:20:33 INFO  time: ran 'maven-export' in 6.82s
+2026.11.30 11:20:33 INFO  mbt-import: wrote .metals/mbt.json
+2026.11.30 11:20:33 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
+2026.11.30 11:20:33 INFO  Connected to Build server: MBT v2.0.0-community-build.46407749001
+2026.11.30 11:20:35 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.11.30 11:20:43 INFO  time: indexed workspace in 9.47s
+2026.11.30 11:20:45 INFO  time: indexed workspace in 1.63s
+2026.11.30 11:21:49 WARN  no build target for: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/test/java/com/example/project/CalculatorTests.java
+2026.11.30 11:25:01 INFO  Shutting down server
+2026.11.30 11:25:01 INFO  Memory monitor stopped
+2026.11.30 11:25:01 INFO  shutting down Metals
+2026.11.30 11:25:01 INFO  Shut down connection with build server.
+2026.11.30 11:25:01 INFO  Exiting server

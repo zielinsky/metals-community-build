@@ -14,200 +14,197 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 3197 ms
+Browser ready in 7745 ms
 Launching tests...
   maven / simple-java-maven-app
-[community-build] 2026-11-29T10:04:26.317Z Starting maven / simple-java-maven-app / import
-[community-build] 2026-11-29T10:04:26.318Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-11-29T10:04:26.318Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
-[community-build] 2026-11-29T10:04:27.677Z Waiting for VS Code to open the requested file
-[community-build] 2026-11-29T10:04:27.915Z VS Code opened App.java
-[community-build] 2026-11-29T10:04:27.979Z Captured screenshot: import/001-file-opened.png
-[community-build] 2026-11-29T10:04:27.979Z Waiting for the build server choice notification
+[community-build] 2026-11-30T11:20:30.054Z Starting maven / simple-java-maven-app / import
+[community-build] 2026-11-30T11:20:30.054Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-11-30T11:20:30.054Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
+[community-build] 2026-11-30T11:20:31.351Z Waiting for VS Code to open the requested file
+[community-build] 2026-11-30T11:20:31.865Z VS Code opened App.java
+[community-build] 2026-11-30T11:20:31.963Z Captured screenshot: import/001-file-opened.png
+[community-build] 2026-11-30T11:20:31.963Z Waiting for the build server choice notification
 tail: '/home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/metals.log' has appeared;  following new file
-[metals] 2026.11.29 10:04:29 INFO  Started: Metals version 2.0.0-community-build.46250042439 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project' for client Visual Studio Code 1.131.0.
-[metals] 2026.11.29 10:04:29 INFO  Memory monitor started
-[metals] 2026.11.29 10:04:29 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-[metals] 2026.11.29 10:04:31 INFO  mbt-v2: indexing 2 files
-[metals] 2026.11.29 10:04:31 INFO  time: mbt-v2 loaded index for 2 files in 0.53s
-[community-build] 2026-11-29T10:04:31.913Z Notification appeared: New maven workspace detected. Which build server would you like to use?
-[community-build] 2026-11-29T10:04:32.026Z Captured screenshot: import/002-build-server-prompt.png
-[community-build] 2026-11-29T10:04:32.027Z Clicking notification action: Use MBT
-[community-build] 2026-11-29T10:04:32.174Z Clicked notification action: Use MBT
-[metals] 2026.11.29 10:04:32 INFO  Running command: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java -Dfile.encoding=UTF-8 -Dmaven.multiModuleProjectDirectory=/home/runner/work/metals-community-build/metals-community-build/workspaces/project -Dmaven.home=/tmp/metals10065004108243792923 -cp /tmp/metals10065004108243792923/maven-wrapper.jar org.apache.maven.wrapper.MavenWrapperMain --quiet org.scalameta:metals-maven-plugin:2.0.0-community-build.46250042439:export -DmbtOutputFile=/home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
-[community-build] 2026-11-29T10:04:32.595Z Captured screenshot: import/003-mbt-selected.png
-[community-build] 2026-11-29T10:04:32.595Z Waiting for the VS Code importing status to finish
-[community-build] 2026-11-29T10:04:33.289Z VS Code status bar reports that the project is importing
-[metals] 2026.11.29 10:04:34 INFO  [metals-maven] exporting 1 module(s)
-[metals] 2026.11.29 10:04:34 INFO  [metals-maven] resolving sources JARs for 5 dependencies...
-[metals] 2026.11.29 10:04:34 INFO  [metals-maven] sources resolved: 5/5
-[metals] 2026.11.29 10:04:34 INFO  [metals-maven] resolving 5 dependency JAR(s) missing from local cache...
-[metals] 2026.11.29 10:04:34 INFO  [metals-maven] namespace: com.mycompany.app:my-app:1.0-SNAPSHOT
-[metals] 2026.11.29 10:04:34 INFO  [metals-maven] wrote 2 namespaces, 5 dependencies → /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
-[metals] 2026.11.29 10:04:34 INFO  time: ran 'maven-export' in 2.57s
-[metals] 2026.11.29 10:04:34 INFO  mbt-import: wrote .metals/mbt.json
-[metals] 2026.11.29 10:04:34 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
-[metals] 2026.11.29 10:04:34 INFO  Connected to Build server: MBT v2.0.0-community-build.46250042439
-[metals] 2026.11.29 10:04:36 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-[metals] 2026.11.29 10:04:42 INFO  time: indexed workspace in 7.59s
-[community-build] 2026-11-29T10:04:42.878Z VS Code status bar reports that the project import finished
-[community-build] 2026-11-29T10:04:42.878Z Loaded MBT model from /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt.json
-[community-build] 2026-11-29T10:04:42.934Z Captured screenshot: import/004-mbt-imported.png
-[community-build] 2026-11-29T10:04:42.934Z MBT model contains 2 namespaces and 5 dependency modules
-[community-build] 2026-11-29T10:04:42.935Z Verified imported source: src/main/java/com/mycompany/app/App.java via /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java
-[community-build] 2026-11-29T10:04:42.935Z Verified imported source: src/test/java/com/mycompany/app/AppTest.java via /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java
-[community-build] 2026-11-29T10:04:42.935Z Verified dependency module: org.junit.jupiter:junit-jupiter-api via org.junit.jupiter:junit-jupiter-api:6.1.3
-[community-build] 2026-11-29T10:04:42.984Z Captured screenshot: import/005-import-verified.png
-[community-build] 2026-11-29T10:04:42.984Z Scenario passed: import
-    ✔ import (16668ms)
-[community-build] 2026-11-29T10:04:42.985Z Starting maven / simple-java-maven-app / run-app
-[community-build] 2026-11-29T10:04:42.986Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-11-29T10:04:42.986Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
-[community-build] 2026-11-29T10:04:43.012Z Waiting for VS Code to open the requested file
-[community-build] 2026-11-29T10:04:43.138Z VS Code opened App.java
-[community-build] 2026-11-29T10:04:43.218Z Captured screenshot: run-app/001-file-opened.png
-[community-build] 2026-11-29T10:04:43.218Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-11-29T10:04:43.281Z Captured screenshot: run-app/002-mbt-session-reused.png
-[metals] 2026.11.29 10:04:43 INFO  time: indexed workspace in 1.01s
-[metals] 2026.11.29 10:04:43 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
-[metals] 2026.11.29 10:04:43 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
-[community-build] 2026-11-29T10:04:44.217Z Waiting for the run code lens for com.mycompany.app.App
-[community-build] 2026-11-29T10:04:44.279Z Verified a single run and debug code lens: ["run","debug"]
-[community-build] 2026-11-29T10:04:44.358Z Captured screenshot: run-app/003-run-code-lens-discovered.png
-[community-build] 2026-11-29T10:04:44.358Z Clicking run for com.mycompany.app.App
-[metals] 2026.11.29 10:04:44 INFO  Starting debug session without debugging
-[metals] 2026.11.29 10:04:44 INFO  MBT compile via mvn: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java
-[community-build] 2026-11-29T10:04:44.506Z Captured screenshot: run-app/004-run-clicked.png
-[community-build] 2026-11-29T10:04:44.506Z Waiting for application output: Hello World!
-[metals] Nov 29, 2026 10:04:44 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+[metals] 2026.11.30 11:20:35 INFO  Started: Metals version 2.0.0-community-build.46407749001 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project' for client Visual Studio Code 1.131.0.
+[metals] 2026.11.30 11:20:35 INFO  Memory monitor started
+[metals] 2026.11.30 11:20:35 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+[metals] 2026.11.30 11:20:37 INFO  mbt-v2: indexing 2 files
+[community-build] 2026-11-30T11:20:37.299Z Notification appeared: New maven workspace detected. Which build server would you like to use?
+[community-build] 2026-11-30T11:20:37.452Z Captured screenshot: import/002-build-server-prompt.png
+[community-build] 2026-11-30T11:20:37.453Z Clicking notification action: Use MBT
+[metals] 2026.11.30 11:20:37 INFO  time: mbt-v2 loaded index for 2 files in 0.59s
+[community-build] 2026-11-30T11:20:37.729Z Clicked notification action: Use MBT
+[metals] 2026.11.30 11:20:37 INFO  Running command: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java -Dfile.encoding=UTF-8 -Dmaven.multiModuleProjectDirectory=/home/runner/work/metals-community-build/metals-community-build/workspaces/project -Dmaven.home=/tmp/metals10578361940314928440 -cp /tmp/metals10578361940314928440/maven-wrapper.jar org.apache.maven.wrapper.MavenWrapperMain --quiet org.scalameta:metals-maven-plugin:2.0.0-community-build.46407749001:export -DmbtOutputFile=/home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
+[community-build] 2026-11-30T11:20:38.159Z Captured screenshot: import/003-mbt-selected.png
+[community-build] 2026-11-30T11:20:38.159Z Waiting for the VS Code importing status to finish
+[community-build] 2026-11-30T11:20:39.250Z VS Code status bar reports that the project is importing
+[metals] 2026.11.30 11:20:41 INFO  [metals-maven] exporting 1 module(s)
+[metals] 2026.11.30 11:20:41 INFO  [metals-maven] resolving sources JARs for 5 dependencies...
+[metals] 2026.11.30 11:20:41 INFO  [metals-maven] sources resolved: 5/5
+[metals] 2026.11.30 11:20:41 INFO  [metals-maven] resolving 5 dependency JAR(s) missing from local cache...
+[metals] 2026.11.30 11:20:41 INFO  [metals-maven] namespace: com.mycompany.app:my-app:1.0-SNAPSHOT
+[metals] 2026.11.30 11:20:41 INFO  [metals-maven] wrote 2 namespaces, 5 dependencies → /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
+[metals] 2026.11.30 11:20:41 INFO  time: ran 'maven-export' in 3.94s
+[metals] 2026.11.30 11:20:41 INFO  mbt-import: wrote .metals/mbt.json
+[metals] 2026.11.30 11:20:41 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
+[metals] 2026.11.30 11:20:41 INFO  Connected to Build server: MBT v2.0.0-community-build.46407749001
+[metals] 2026.11.30 11:20:43 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+[metals] 2026.11.30 11:20:49 INFO  time: indexed workspace in 7.88s
+[community-build] 2026-11-30T11:20:50.236Z VS Code status bar reports that the project import finished
+[community-build] 2026-11-30T11:20:50.237Z Loaded MBT model from /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt.json
+[community-build] 2026-11-30T11:20:50.294Z Captured screenshot: import/004-mbt-imported.png
+[community-build] 2026-11-30T11:20:50.295Z MBT model contains 2 namespaces and 5 dependency modules
+[community-build] 2026-11-30T11:20:50.295Z Verified imported source: src/main/java/com/mycompany/app/App.java via /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java
+[community-build] 2026-11-30T11:20:50.295Z Verified imported source: src/test/java/com/mycompany/app/AppTest.java via /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java
+[community-build] 2026-11-30T11:20:50.295Z Verified dependency module: org.junit.jupiter:junit-jupiter-api via org.junit.jupiter:junit-jupiter-api:6.1.3
+[community-build] 2026-11-30T11:20:50.344Z Captured screenshot: import/005-import-verified.png
+[community-build] 2026-11-30T11:20:50.344Z Scenario passed: import
+    ✔ import (20290ms)
+[community-build] 2026-11-30T11:20:50.345Z Starting maven / simple-java-maven-app / run-app
+[community-build] 2026-11-30T11:20:50.345Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-11-30T11:20:50.345Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
+[community-build] 2026-11-30T11:20:50.376Z Waiting for VS Code to open the requested file
+[community-build] 2026-11-30T11:20:50.450Z VS Code opened App.java
+[community-build] 2026-11-30T11:20:50.516Z Captured screenshot: run-app/001-file-opened.png
+[community-build] 2026-11-30T11:20:50.516Z Reusing the existing VS Code, Metals and MBT session
+[community-build] 2026-11-30T11:20:50.599Z Captured screenshot: run-app/002-mbt-session-reused.png
+[metals] 2026.11.30 11:20:50 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
+[metals] 2026.11.30 11:20:51 INFO  time: indexed workspace in 1.27s
+[metals] 2026.11.30 11:20:50 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
+[community-build] 2026-11-30T11:20:51.770Z Waiting for the run code lens for com.mycompany.app.App
+[community-build] 2026-11-30T11:20:51.843Z Verified a single run and debug code lens: ["run","debug"]
+[community-build] 2026-11-30T11:20:51.913Z Captured screenshot: run-app/003-run-code-lens-discovered.png
+[community-build] 2026-11-30T11:20:51.913Z Clicking run for com.mycompany.app.App
+[community-build] 2026-11-30T11:20:52.049Z Captured screenshot: run-app/004-run-clicked.png
+[community-build] 2026-11-30T11:20:52.049Z Waiting for application output: Hello World!
+[metals] 2026.11.30 11:20:52 INFO  Starting debug session without debugging
+[metals] 2026.11.30 11:20:52 INFO  MBT compile via mvn: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java
+[metals] Nov 30, 2026 11:20:52 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
 [metals] INFO: Unsupported notification method: $/setTrace
-[metals] Nov 29, 2026 10:04:44 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+[metals] Nov 30, 2026 11:20:52 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
 [metals] INFO: Unsupported notification method: $/setTrace
-[metals] Nov 29, 2026 10:04:45 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+[metals] Nov 30, 2026 11:20:53 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
 [metals] INFO: Unsupported notification method: $/setTrace
-[metals] 2026.11.29 10:04:51 WARN  MBT does not support `buildTarget/jvmRunEnvironment`, unable to fetch run environment.
-[metals] 2026.11.29 10:04:51 INFO  MBT debug session via mvn: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java
-[metals] 2026.11.29 10:04:51 INFO  Tracing is disabled for protocol dap-server. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/dap-server.trace.json or /home/runner/.cache/metals/dap-server.trace.json
-[metals] 2026.11.29 10:04:51 INFO  Tracing is disabled for protocol dap-client. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/dap-client.trace.json or /home/runner/.cache/metals/dap-client.trace.json
-[metals] 2026.11.29 10:04:51 INFO  Starting debug proxy for [com.mycompany.app.App]
-[metals] 2026.11.29 10:04:51 INFO  Initialized Scala 3 decoder in 2 milliseconds
-[metals] 2026.11.29 10:04:53 INFO  Trying to attach to remote debuggee VM localhost:53891 .
-[metals] 2026.11.29 10:04:53 INFO  Attaching to debuggee VM succeeded.
-[metals] 2026.11.29 10:04:53 INFO  Closing debug server tcp://0.0.0.0:40413
-[metals] 2026.11.29 10:04:54 INFO  Canceling debug proxy for [com.mycompany.app.App]
-[community-build] 2026-11-29T10:04:54.895Z Application started: com.mycompany.app.App
-[community-build] 2026-11-29T10:04:54.934Z Captured screenshot: run-app/005-application-started.png
-[community-build] 2026-11-29T10:04:54.934Z Stopping the application debug session
-[community-build] 2026-11-29T10:04:55.487Z Scenario passed: run-app
-    ✔ run-app (12503ms)
-[community-build] 2026-11-29T10:04:55.488Z Starting maven / simple-java-maven-app / rename-message
-[community-build] 2026-11-29T10:04:55.489Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-11-29T10:04:55.489Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
-[community-build] 2026-11-29T10:04:55.515Z Waiting for VS Code to open the requested file
-[community-build] 2026-11-29T10:04:55.654Z VS Code opened App.java
-[metals] 2026.11.29 10:04:55 INFO  MBT compile via mvn: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java
-[community-build] 2026-11-29T10:04:55.737Z Captured screenshot: rename-message/001-file-opened.png
-[community-build] 2026-11-29T10:04:55.737Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-11-29T10:04:55.814Z Captured screenshot: rename-message/002-mbt-session-reused.png
-[metals] 2026.11.29 10:04:56 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
-[metals] 2026.11.29 10:04:56 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
-[community-build] 2026-11-29T10:04:57.549Z Selected symbol: MESSAGE
-[community-build] 2026-11-29T10:04:57.637Z Captured screenshot: rename-message/003-rename-symbol-selected.png
-[community-build] 2026-11-29T10:04:57.637Z Executing command: Rename Symbol
-[metals] 2026.11.29 10:04:58 INFO  MBT debug session via mvn: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java
-[metals] 2026.11.29 10:04:58 INFO  Tracing is disabled for protocol dap-server. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/dap-server.trace.json or /home/runner/.cache/metals/dap-server.trace.json
-[metals] 2026.11.29 10:04:58 INFO  Tracing is disabled for protocol dap-client. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/dap-client.trace.json or /home/runner/.cache/metals/dap-client.trace.json
-[metals] 2026.11.29 10:04:58 INFO  Starting debug proxy for [com.mycompany.app.App]
-[metals] 2026.11.29 10:04:59 INFO  Loaded expression compiler in 1 second
-[community-build] 2026-11-29T10:04:59.547Z Captured screenshot: rename-message/004-rename-input-opened.png
-[community-build] 2026-11-29T10:04:59.547Z Renaming MESSAGE to GREETING_MESSAGE
-[metals] 2026.11.29 10:05:00 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
-[community-build] 2026-11-29T10:05:00.435Z Verified 3 occurrences of GREETING_MESSAGE
-[metals] 2026.11.29 10:05:00 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
-[community-build] 2026-11-29T10:05:01.164Z Selected renamed symbol for screenshot: GREETING_MESSAGE
-[community-build] 2026-11-29T10:05:01.517Z Captured screenshot: rename-message/005-rename-verified.png
-[community-build] 2026-11-29T10:05:01.517Z Scenario passed: rename-message
-[metals] Nov 29, 2026 10:05:02 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
-[metals] WARNING: Unmatched cancel notification for request id 79
-[community-build] 2026-11-29T10:05:02.601Z Restored /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
-    ✔ rename-message (7113ms)
-[community-build] 2026-11-29T10:05:02.602Z Starting maven / simple-java-maven-app / message-highlight
-[community-build] 2026-11-29T10:05:02.602Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-11-29T10:05:02.602Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
-[community-build] 2026-11-29T10:05:02.631Z Waiting for VS Code to open the requested file
-[community-build] 2026-11-29T10:05:02.681Z VS Code opened App.java
-[community-build] 2026-11-29T10:05:02.753Z Captured screenshot: message-highlight/001-file-opened.png
-[community-build] 2026-11-29T10:05:02.753Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-11-29T10:05:02.819Z Captured screenshot: message-highlight/002-mbt-session-reused.png
-[community-build] 2026-11-29T10:05:02.832Z Waiting for 3 document highlights of MESSAGE
-[community-build] 2026-11-29T10:05:03.520Z Verified 3 highlighted occurrences of MESSAGE
-[community-build] 2026-11-29T10:05:03.578Z Captured screenshot: message-highlight/003-document-highlight-verified.png
-    ✔ message-highlight (978ms)
-[community-build] 2026-11-29T10:05:03.582Z Starting maven / simple-java-maven-app / test-discovery
-[community-build] 2026-11-29T10:05:03.582Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-11-29T10:05:03.582Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
-[community-build] 2026-11-29T10:05:03.636Z Opening AppTest.java in the existing VS Code session
-[community-build] 2026-11-29T10:05:04.204Z Waiting for VS Code to open the requested file
-[metals] 2026.11.29 10:05:04 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
-[community-build] 2026-11-29T10:05:04.358Z VS Code opened AppTest.java
-[community-build] 2026-11-29T10:05:04.438Z Captured screenshot: test-discovery/001-file-opened.png
-[community-build] 2026-11-29T10:05:04.438Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-11-29T10:05:04.522Z Captured screenshot: test-discovery/002-mbt-session-reused.png
-[metals] 2026.11.29 10:05:04 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
-[metals] 2026.11.29 10:05:04 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
-[community-build] 2026-11-29T10:05:05.286Z Waiting for VS Code to discover test: testAppMessage
-[metals] 2026.11.29 10:05:05 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
-[community-build] 2026-11-29T10:05:06.064Z VS Code discovered test: testAppMessage
-[community-build] 2026-11-29T10:05:06.120Z Captured screenshot: test-discovery/003-test-run-button-discovered.png
-[community-build] 2026-11-29T10:05:06.120Z Scenario passed: test-discovery
-    ✔ test-discovery (2539ms)
-[community-build] 2026-11-29T10:05:06.121Z Starting maven / simple-java-maven-app / debug-app-test
-[community-build] 2026-11-29T10:05:06.121Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-11-29T10:05:06.121Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
-[community-build] 2026-11-29T10:05:06.148Z Waiting for VS Code to open the requested file
-[community-build] 2026-11-29T10:05:06.212Z VS Code opened AppTest.java
-[community-build] 2026-11-29T10:05:06.284Z Captured screenshot: debug-app-test/001-file-opened.png
-[community-build] 2026-11-29T10:05:06.284Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-11-29T10:05:06.352Z Captured screenshot: debug-app-test/002-mbt-session-reused.png
-[metals] 2026.11.29 10:05:06 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
-[metals] 2026.11.29 10:05:06 INFO  Loaded all sources and classes in 7 seconds
-[metals] 2026.11.29 10:05:06 INFO  Initialized Scala 3 decoder in 0 milliseconds
-[metals] 2026.11.29 10:05:06 INFO  Trying to attach to remote debuggee VM localhost:44105 .
-[metals] 2026.11.29 10:05:06 INFO  Attaching to debuggee VM succeeded.
-[metals] 2026.11.29 10:05:06 INFO  Canceling debug proxy for [com.mycompany.app.App]
-[metals] 2026.11.29 10:05:07 INFO  Closing debug server tcp://0.0.0.0:46455
-[community-build] 2026-11-29T10:05:07.418Z Added breakpoint at line 22
-[community-build] 2026-11-29T10:05:07.502Z Captured screenshot: debug-app-test/003-breakpoint-added.png
-[metals] 2026.11.29 10:05:07 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
-[community-build] 2026-11-29T10:05:08.676Z Launching debug test from gutter: testAppMessage
-[metals] 2026.11.29 10:05:08 INFO  MBT compile via mvn: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java
-[metals] 2026.11.29 10:05:10 INFO  Tracing is disabled for protocol dap-server. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/dap-server.trace.json or /home/runner/.cache/metals/dap-server.trace.json
-[metals] 2026.11.29 10:05:10 INFO  MBT test debug session via mvn (forked): /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java
-[metals] 2026.11.29 10:05:10 INFO  Tracing is disabled for protocol dap-client. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/dap-client.trace.json or /home/runner/.cache/metals/dap-client.trace.json
-[metals] 2026.11.29 10:05:10 INFO  Starting debug proxy for [com.mycompany.app.AppTest(testAppMessage())]
-[metals] 2026.11.29 10:05:10 INFO  Loaded expression compiler in 1 millisecond
-[metals] 2026.11.29 10:05:10 INFO  Loaded all sources and classes in 722 milliseconds
-[metals] 2026.11.29 10:05:10 INFO  Initialized Scala 3 decoder in 0 milliseconds
-[metals] 2026.11.29 10:05:14 INFO  Trying to attach to remote debuggee VM localhost:36805 .
-[metals] 2026.11.29 10:05:14 INFO  Attaching to debuggee VM succeeded.
-[community-build] 2026-11-29T10:05:14.770Z Debugger stopped at line 22
-[community-build] 2026-11-29T10:05:14.832Z Captured screenshot: debug-app-test/004-breakpoint-hit.png
-[community-build] 2026-11-29T10:05:14.887Z Continued the debug session
-[metals] 2026.11.29 10:05:15 INFO  Canceling debug proxy for [com.mycompany.app.AppTest(testAppMessage())]
-[metals] 2026.11.29 10:05:15 INFO  Closing debug server tcp://0.0.0.0:32783
-[community-build] 2026-11-29T10:05:15.736Z Test gutter icon reports a passed result for 'testAppMessage'
-[community-build] 2026-11-29T10:05:15.736Z Debug test finished successfully: testAppMessage
-[community-build] 2026-11-29T10:05:15.787Z Captured screenshot: debug-app-test/005-debug-test-finished.png
-[community-build] 2026-11-29T10:05:20.941Z Scenario passed: debug-app-test
-    ✔ debug-app-test (14821ms)
+[metals] 2026.11.30 11:20:59 WARN  MBT does not support `buildTarget/jvmRunEnvironment`, unable to fetch run environment.
+[metals] 2026.11.30 11:20:59 INFO  MBT debug session via mvn: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java
+[metals] 2026.11.30 11:20:59 INFO  Tracing is disabled for protocol dap-server. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/dap-server.trace.json or /home/runner/.cache/metals/dap-server.trace.json
+[metals] 2026.11.30 11:20:59 INFO  Tracing is disabled for protocol dap-client. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/dap-client.trace.json or /home/runner/.cache/metals/dap-client.trace.json
+[metals] 2026.11.30 11:20:59 INFO  Starting debug proxy for [com.mycompany.app.App]
+[metals] 2026.11.30 11:20:59 INFO  Initialized Scala 3 decoder in 3 milliseconds
+[metals] 2026.11.30 11:21:02 INFO  Trying to attach to remote debuggee VM localhost:48537 .
+[metals] 2026.11.30 11:21:02 INFO  Attaching to debuggee VM succeeded.
+[metals] 2026.11.30 11:21:02 INFO  Canceling debug proxy for [com.mycompany.app.App]
+[metals] 2026.11.30 11:21:02 INFO  Closing debug server tcp://0.0.0.0:36699
+[community-build] 2026-11-30T11:21:02.684Z Application started: com.mycompany.app.App
+[community-build] 2026-11-30T11:21:02.729Z Captured screenshot: run-app/005-application-started.png
+[community-build] 2026-11-30T11:21:02.730Z Stopping the application debug session
+[community-build] 2026-11-30T11:21:03.409Z Scenario passed: run-app
+    ✔ run-app (13064ms)
+[community-build] 2026-11-30T11:21:03.409Z Starting maven / simple-java-maven-app / rename-message
+[community-build] 2026-11-30T11:21:03.410Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-11-30T11:21:03.410Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
+[community-build] 2026-11-30T11:21:03.443Z Waiting for VS Code to open the requested file
+[metals] 2026.11.30 11:21:03 INFO  MBT compile via mvn: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java
+[community-build] 2026-11-30T11:21:03.591Z VS Code opened App.java
+[community-build] 2026-11-30T11:21:03.658Z Captured screenshot: rename-message/001-file-opened.png
+[community-build] 2026-11-30T11:21:03.658Z Reusing the existing VS Code, Metals and MBT session
+[community-build] 2026-11-30T11:21:03.733Z Captured screenshot: rename-message/002-mbt-session-reused.png
+[metals] 2026.11.30 11:21:04 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
+[metals] 2026.11.30 11:21:04 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
+[metals] 2026.11.30 11:21:04 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
+[community-build] 2026-11-30T11:21:05.741Z Selected symbol: MESSAGE
+[community-build] 2026-11-30T11:21:05.875Z Captured screenshot: rename-message/003-rename-symbol-selected.png
+[community-build] 2026-11-30T11:21:05.879Z Executing command: Rename Symbol
+[metals] 2026.11.30 11:21:06 INFO  MBT debug session via mvn: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java
+[metals] 2026.11.30 11:21:06 INFO  Tracing is disabled for protocol dap-server. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/dap-server.trace.json or /home/runner/.cache/metals/dap-server.trace.json
+[metals] 2026.11.30 11:21:06 INFO  Tracing is disabled for protocol dap-client. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/dap-client.trace.json or /home/runner/.cache/metals/dap-client.trace.json
+[metals] 2026.11.30 11:21:06 INFO  Starting debug proxy for [com.mycompany.app.App]
+[metals] 2026.11.30 11:21:07 INFO  Loaded expression compiler in 1 second
+[community-build] 2026-11-30T11:21:08.224Z Captured screenshot: rename-message/004-rename-input-opened.png
+[community-build] 2026-11-30T11:21:08.224Z Renaming MESSAGE to GREETING_MESSAGE
+[metals] 2026.11.30 11:21:08 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
+[community-build] 2026-11-30T11:21:09.021Z Verified 3 occurrences of GREETING_MESSAGE
+[metals] 2026.11.30 11:21:08 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
+[community-build] 2026-11-30T11:21:09.800Z Selected renamed symbol for screenshot: GREETING_MESSAGE
+[community-build] 2026-11-30T11:21:10.146Z Captured screenshot: rename-message/005-rename-verified.png
+[community-build] 2026-11-30T11:21:10.146Z Scenario passed: rename-message
+[community-build] 2026-11-30T11:21:11.536Z Restored /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
+    ✔ rename-message (8128ms)
+[community-build] 2026-11-30T11:21:11.537Z Starting maven / simple-java-maven-app / message-highlight
+[community-build] 2026-11-30T11:21:11.537Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-11-30T11:21:11.537Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
+[community-build] 2026-11-30T11:21:11.567Z Waiting for VS Code to open the requested file
+[community-build] 2026-11-30T11:21:11.633Z VS Code opened App.java
+[community-build] 2026-11-30T11:21:11.710Z Captured screenshot: message-highlight/001-file-opened.png
+[community-build] 2026-11-30T11:21:11.710Z Reusing the existing VS Code, Metals and MBT session
+[community-build] 2026-11-30T11:21:11.777Z Captured screenshot: message-highlight/002-mbt-session-reused.png
+[community-build] 2026-11-30T11:21:11.794Z Waiting for 3 document highlights of MESSAGE
+[metals] 2026.11.30 11:21:12 INFO  Loaded all sources and classes in 4 seconds
+[metals] 2026.11.30 11:21:12 INFO  Initialized Scala 3 decoder in 0 milliseconds
+[metals] 2026.11.30 11:21:12 INFO  Trying to attach to remote debuggee VM localhost:49803 .
+[metals] 2026.11.30 11:21:12 INFO  Attaching to debuggee VM succeeded.
+[community-build] 2026-11-30T11:21:12.661Z Verified 3 highlighted occurrences of MESSAGE
+[community-build] 2026-11-30T11:21:12.756Z Captured screenshot: message-highlight/003-document-highlight-verified.png
+    ✔ message-highlight (1220ms)
+[community-build] 2026-11-30T11:21:12.757Z Starting maven / simple-java-maven-app / test-discovery
+[community-build] 2026-11-30T11:21:12.757Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-11-30T11:21:12.757Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
+[community-build] 2026-11-30T11:21:12.787Z Opening AppTest.java in the existing VS Code session
+[metals] 2026.11.30 11:21:13 INFO  Closing debug server tcp://0.0.0.0:33305
+[metals] 2026.11.30 11:21:13 INFO  Canceling debug proxy for [com.mycompany.app.App]
+[metals] 2026.11.30 11:21:13 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
+[community-build] 2026-11-30T11:21:13.472Z Waiting for VS Code to open the requested file
+[community-build] 2026-11-30T11:21:13.604Z VS Code opened AppTest.java
+[community-build] 2026-11-30T11:21:13.670Z Captured screenshot: test-discovery/001-file-opened.png
+[community-build] 2026-11-30T11:21:13.670Z Reusing the existing VS Code, Metals and MBT session
+[community-build] 2026-11-30T11:21:13.756Z Captured screenshot: test-discovery/002-mbt-session-reused.png
+[metals] 2026.11.30 11:21:13 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
+[community-build] 2026-11-30T11:21:14.605Z Waiting for VS Code to discover test: testAppMessage
+[metals] 2026.11.30 11:21:14 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
+[community-build] 2026-11-30T11:21:16.114Z VS Code discovered test: testAppMessage
+[community-build] 2026-11-30T11:21:16.215Z Captured screenshot: test-discovery/003-test-run-button-discovered.png
+[community-build] 2026-11-30T11:21:16.215Z Scenario passed: test-discovery
+    ✔ test-discovery (3458ms)
+[community-build] 2026-11-30T11:21:16.216Z Starting maven / simple-java-maven-app / debug-app-test
+[community-build] 2026-11-30T11:21:16.216Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-11-30T11:21:16.216Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
+[community-build] 2026-11-30T11:21:16.247Z Waiting for VS Code to open the requested file
+[community-build] 2026-11-30T11:21:16.320Z VS Code opened AppTest.java
+[community-build] 2026-11-30T11:21:16.434Z Captured screenshot: debug-app-test/001-file-opened.png
+[community-build] 2026-11-30T11:21:16.434Z Reusing the existing VS Code, Metals and MBT session
+[community-build] 2026-11-30T11:21:16.497Z Captured screenshot: debug-app-test/002-mbt-session-reused.png
+[community-build] 2026-11-30T11:21:17.485Z Added breakpoint at line 22
+[community-build] 2026-11-30T11:21:17.561Z Captured screenshot: debug-app-test/003-breakpoint-added.png
+[metals] 2026.11.30 11:21:17 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/test/java/com/mycompany/app/AppTest.java
+[community-build] 2026-11-30T11:21:18.894Z Launching debug test from gutter: testAppMessage
+[metals] 2026.11.30 11:21:18 INFO  MBT compile via mvn: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java
+[metals] 2026.11.30 11:21:21 INFO  Tracing is disabled for protocol dap-server. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/dap-server.trace.json or /home/runner/.cache/metals/dap-server.trace.json
+[metals] 2026.11.30 11:21:21 INFO  MBT test debug session via mvn (forked): /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java
+[metals] 2026.11.30 11:21:21 INFO  Tracing is disabled for protocol dap-client. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/dap-client.trace.json or /home/runner/.cache/metals/dap-client.trace.json
+[metals] 2026.11.30 11:21:21 INFO  Starting debug proxy for [com.mycompany.app.AppTest(testAppMessage())]
+[metals] 2026.11.30 11:21:21 INFO  Loaded expression compiler in 2 milliseconds
+[metals] 2026.11.30 11:21:21 INFO  Loaded all sources and classes in 833 milliseconds
+[metals] 2026.11.30 11:21:21 INFO  Initialized Scala 3 decoder in 0 milliseconds
+[metals] 2026.11.30 11:21:24 INFO  Trying to attach to remote debuggee VM localhost:43001 .
+[metals] 2026.11.30 11:21:24 INFO  Attaching to debuggee VM succeeded.
+[community-build] 2026-11-30T11:21:25.718Z Debugger stopped at line 22
+[community-build] 2026-11-30T11:21:25.788Z Captured screenshot: debug-app-test/004-breakpoint-hit.png
+[community-build] 2026-11-30T11:21:25.831Z Continued the debug session
+[metals] 2026.11.30 11:21:26 INFO  Closing debug server tcp://0.0.0.0:43519
+[metals] 2026.11.30 11:21:26 INFO  Canceling debug proxy for [com.mycompany.app.AppTest(testAppMessage())]
+[community-build] 2026-11-30T11:21:26.793Z Test gutter icon reports a passed result for 'testAppMessage'
+[community-build] 2026-11-30T11:21:26.793Z Debug test finished successfully: testAppMessage
+[community-build] 2026-11-30T11:21:26.850Z Captured screenshot: debug-app-test/005-debug-test-finished.png
+[community-build] 2026-11-30T11:21:32.060Z Scenario passed: debug-app-test
+    ✔ debug-app-test (15845ms)
 
 Shutting down the browser
-[metals] 2026.11.29 10:05:21 INFO  Shutting down server
-[metals] 2026.11.29 10:05:21 INFO  Memory monitor stopped
-[metals] 2026.11.29 10:05:21 INFO  shutting down Metals
-[metals] 2026.11.29 10:05:21 INFO  Shut down connection with build server.
-[metals] 2026.11.29 10:05:21 INFO  Exiting server
+[metals] 2026.11.30 11:21:32 INFO  Shutting down server
+[metals] 2026.11.30 11:21:32 INFO  Memory monitor stopped
+[metals] 2026.11.30 11:21:32 INFO  shutting down Metals
+[metals] 2026.11.30 11:21:32 INFO  Shut down connection with build server.
+[metals] 2026.11.30 11:21:32 INFO  Exiting server
 
-  6 passing (59s)
+  6 passing (1m)
 
 Verified 26 scenario screenshots
