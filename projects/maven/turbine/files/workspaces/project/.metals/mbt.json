@@ -20,9 +20,9 @@
       "sources": "file:/home/runner/.m2/repository/com/google/j2objc/j2objc-annotations/3.1/j2objc-annotations-3.1-sources.jar"
     },
     {
-      "id": "com.google.errorprone:error_prone_annotations:2.52.0",
-      "jar": "file:/home/runner/.m2/repository/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0.jar",
-      "sources": "file:/home/runner/.m2/repository/com/google/errorprone/error_prone_annotations/2.52.0/error_prone_annotations-2.52.0-sources.jar"
+      "id": "com.google.errorprone:error_prone_annotations:2.53.0",
+      "jar": "file:/home/runner/.m2/repository/com/google/errorprone/error_prone_annotations/2.53.0/error_prone_annotations-2.53.0.jar",
+      "sources": "file:/home/runner/.m2/repository/com/google/errorprone/error_prone_annotations/2.53.0/error_prone_annotations-2.53.0-sources.jar"
     },
     {
       "id": "org.jspecify:jspecify:1.0.1",
@@ -157,14 +157,14 @@
         "-XDaddTypeAnnotationsToSymbol=true",
         "-Xplugin:ErrorProne -XepDisableWarningsInGeneratedCode -Xep:EqualsIncompatibleType:ERROR -Xep:TruthIncompatibleType:ERROR",
         "-processorpath",
-        "/home/runner/.m2/repository/com/google/errorprone/error_prone_core/2.52.0/error_prone_core-2.52.0.jar:/home/runner/.m2/repository/com/google/auto/value/auto-value/1.11.1/auto-value-1.11.1.jar"
+        "/home/runner/.m2/repository/com/google/errorprone/error_prone_core/2.53.0/error_prone_core-2.53.0.jar:/home/runner/.m2/repository/com/google/auto/value/auto-value/1.11.1/auto-value-1.11.1.jar"
       ],
       "dependencyModules": [
         "com.google.guava:guava:33.8.0-jre",
         "com.google.guava:failureaccess:1.0.3",
         "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
         "com.google.j2objc:j2objc-annotations:3.1",
-        "com.google.errorprone:error_prone_annotations:2.52.0",
+        "com.google.errorprone:error_prone_annotations:2.53.0",
         "org.jspecify:jspecify:1.0.1",
         "com.google.protobuf:protobuf-java:4.36.2",
         "com.google.auto.value:auto-value-annotations:1.11.1"
@@ -199,14 +199,14 @@
         "--add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED",
         "--add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED",
         "-processorpath",
-        "/home/runner/.m2/repository/com/google/errorprone/error_prone_core/2.52.0/error_prone_core-2.52.0.jar:/home/runner/.m2/repository/com/google/auto/value/auto-value/1.11.1/auto-value-1.11.1.jar"
+        "/home/runner/.m2/repository/com/google/errorprone/error_prone_core/2.53.0/error_prone_core-2.53.0.jar:/home/runner/.m2/repository/com/google/auto/value/auto-value/1.11.1/auto-value-1.11.1.jar"
       ],
       "dependencyModules": [
         "com.google.guava:guava:33.8.0-jre",
         "com.google.guava:failureaccess:1.0.3",
         "com.google.guava:listenablefuture:9999.0-empty-to-avoid-conflict-with-guava",
         "com.google.j2objc:j2objc-annotations:3.1",
-        "com.google.errorprone:error_prone_annotations:2.52.0",
+        "com.google.errorprone:error_prone_annotations:2.53.0",
         "org.jspecify:jspecify:1.0.1",
         "com.google.protobuf:protobuf-java:4.36.2",
         "org.ow2.asm:asm:9.11.1",

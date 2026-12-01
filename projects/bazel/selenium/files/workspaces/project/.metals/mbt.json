@@ -5931,6 +5931,7 @@
         "java/src/org/openqa/selenium/bidi/HasBiDi.java",
         "java/src/org/openqa/selenium/bidi/Module.java",
         "java/src/org/openqa/selenium/bidi/generate-bidi",
+        "java/src/org/openqa/selenium/bidi/generate-bidi-errors",
         "java/src/org/openqa/selenium/bidi/package-info.java"
       ],
       "scalacOptions": [],
@@ -8500,6 +8501,7 @@
     },
     "//java/test/org/openqa/selenium/bidi": {
       "sources": [
+        "java/test/org/openqa/selenium/bidi/BiDiErrorsTest.java",
         "java/test/org/openqa/selenium/bidi/BiDiSessionCleanUpTest.java",
         "java/test/org/openqa/selenium/bidi/BiDiSessionTest.java",
         "java/test/org/openqa/selenium/bidi/BiDiTest.java",
@@ -8662,6 +8664,7 @@
         "//java/test/org/openqa/selenium/testing/drivers"
       ],
       "classDirectories": [
+        "/home/runner/.bazel/execroot/_main/bazel-out/k8-fastbuild/bin/java/test/org/openqa/selenium/bidi/BiDiErrorsTest.jar",
         "/home/runner/.bazel/execroot/_main/bazel-out/k8-fastbuild/bin/java/test/org/openqa/selenium/bidi/BiDiSessionCleanUpTest.jar",
         "/home/runner/.bazel/execroot/_main/bazel-out/k8-fastbuild/bin/java/test/org/openqa/selenium/bidi/BiDiSessionCleanUpTest-chrome.jar",
         "/home/runner/.bazel/execroot/_main/bazel-out/k8-fastbuild/bin/java/test/org/openqa/selenium/bidi/BiDiSessionCleanUpTest-chrome-beta.jar",
@@ -8697,6 +8700,7 @@
         "/home/runner/.bazel/execroot/_main/bazel-out/k8-fastbuild/bin/java/test/org/openqa/selenium/bidi/ConverterFunctionsTest.jar"
       ],
       "configurations": [
+        "//java/test/org/openqa/selenium/bidi:BiDiErrorsTest",
         "//java/test/org/openqa/selenium/bidi:BiDiSessionCleanUpTest",
         "//java/test/org/openqa/selenium/bidi:BiDiSessionCleanUpTest-chrome",
         "//java/test/org/openqa/selenium/bidi:BiDiSessionCleanUpTest-chrome-beta",
@@ -8732,6 +8736,12 @@
         "//java/test/org/openqa/selenium/bidi:ConverterFunctionsTest"
       ],
       "testClasses": [
+        {
+          "className": "org.openqa.selenium.bidi.BiDiErrorsTest",
+          "sourcePath": "java/test/org/openqa/selenium/bidi/BiDiErrorsTest.java",
+          "configuration": "//java/test/org/openqa/selenium/bidi:BiDiErrorsTest",
+          "framework": "JUnit"
+        },
         {
           "className": "org.openqa.selenium.bidi.BiDiSessionCleanUpTest",
           "sourcePath": "java/test/org/openqa/selenium/bidi/BiDiSessionCleanUpTest.java",

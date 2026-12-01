@@ -4,33 +4,31 @@
   "buildTool": "maven",
   "repository": "junit-team/junit-examples",
   "ref": "main",
-  "status": "failed",
+  "status": "passed",
   "scenarios": [
     {
       "id": "import",
       "kind": "mbt-import",
       "status": "passed",
-      "durationMs": 29213
+      "durationMs": 18751
     },
     {
       "id": "test-discovery",
       "kind": "java-test-discovery",
-      "status": "failed",
-      "durationMs": 123160,
-      "error": "Test gutter did not appear for 'addsTwoNumbers'"
+      "status": "passed",
+      "durationMs": 3243
     },
     {
       "id": "calculator-definition",
       "kind": "go-to-definition",
       "status": "passed",
-      "durationMs": 2884
+      "durationMs": 2352
     },
     {
       "id": "debug-adds-two-numbers",
       "kind": "java-debug-test",
-      "status": "failed",
-      "durationMs": 129061,
-      "error": "Test gutter did not appear for 'addsTwoNumbers'"
+      "status": "passed",
+      "durationMs": 21626
     }
   ]
 }
