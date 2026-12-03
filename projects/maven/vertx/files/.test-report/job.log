@@ -14,176 +14,176 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 5158 ms
+Browser ready in 7492 ms
 Launching tests...
   maven / vertx
-[community-build] 2026-12-01T18:57:01.561Z Starting maven / vertx / import
-[community-build] 2026-12-01T18:57:01.562Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-01T18:57:01.562Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core/Verticle.java
-[community-build] 2026-12-01T18:57:03.547Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-01T18:57:05.146Z VS Code opened Verticle.java
-[community-build] 2026-12-01T18:57:05.335Z Captured screenshot: import/001-file-opened.png
-[community-build] 2026-12-01T18:57:05.335Z Waiting for the build server choice notification
+[community-build] 2026-12-03T00:08:06.075Z Starting maven / vertx / import
+[community-build] 2026-12-03T00:08:06.075Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-03T00:08:06.075Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core/Verticle.java
+[community-build] 2026-12-03T00:08:08.102Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-03T00:08:09.304Z VS Code opened Verticle.java
+[community-build] 2026-12-03T00:08:09.456Z Captured screenshot: import/001-file-opened.png
+[community-build] 2026-12-03T00:08:09.456Z Waiting for the build server choice notification
 tail: '/home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/metals.log' has appeared;  following new file
-[metals] 2026.12.01 18:57:08 INFO  Started: Metals version 2.0.0-community-build.46719827434 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project' for client Visual Studio Code 1.131.0.
-[metals] 2026.12.01 18:57:08 INFO  Memory monitor started
-[metals] 2026.12.01 18:57:09 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-[community-build] 2026-12-01T18:57:10.547Z Notification appeared: New maven workspace detected. Which build server would you like to use?
-[metals] 2026.12.01 18:57:10 INFO  mbt-v2: indexing 1337 files
-[community-build] 2026-12-01T18:57:10.954Z Captured screenshot: import/002-build-server-prompt.png
-[community-build] 2026-12-01T18:57:10.955Z Clicking notification action: Use MBT
-[community-build] 2026-12-01T18:57:11.295Z Clicked notification action: Use MBT
-[metals] 2026.12.01 18:57:11 INFO  Running command: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java -Dfile.encoding=UTF-8 -Dmaven.multiModuleProjectDirectory=/home/runner/work/metals-community-build/metals-community-build/workspaces/project -Dmaven.home=/tmp/metals3148063047962108159 -cp /tmp/metals3148063047962108159/maven-wrapper.jar org.apache.maven.wrapper.MavenWrapperMain --quiet org.scalameta:metals-maven-plugin:2.0.0-community-build.46719827434:export -DmbtOutputFile=/home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
-[community-build] 2026-12-01T18:57:12.337Z Captured screenshot: import/003-mbt-selected.png
-[community-build] 2026-12-01T18:57:12.337Z Waiting for the VS Code importing status to finish
-[community-build] 2026-12-01T18:57:12.920Z VS Code status bar reports that the project is importing
-[metals] 2026.12.01 18:57:16 INFO  time: mbt-v2 loaded index for 1337 files in 6.39s
-[metals] 2026.12.01 18:57:25 INFO  [metals-maven] exporting 3 module(s)
-[metals] 2026.12.01 18:57:25 INFO  [metals-maven] resolving sources JARs for 53 dependencies...
-[metals] 2026.12.01 18:57:26 INFO  [metals-maven] sources resolved: 53/53
-[metals] 2026.12.01 18:57:26 INFO  [metals-maven] resolving 58 dependency JAR(s) missing from local cache...
-[metals] 2026.12.01 18:57:26 INFO  [metals-maven] namespace: io.vertx:vertx-core-logging:5.3.0-SNAPSHOT
-[metals] 2026.12.01 18:57:27 INFO  [metals-maven] namespace: io.vertx:vertx-core:5.3.0-SNAPSHOT
-[metals] 2026.12.01 18:57:27 INFO  [metals-maven] namespace: io.vertx:vertx-core-java21-it:5.3.0-SNAPSHOT
-[metals] 2026.12.01 18:57:27 INFO  [metals-maven] wrote 6 namespaces, 54 dependencies → /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
-[metals] 2026.12.01 18:57:27 INFO  time: ran 'maven-export' in 16s
-[metals] 2026.12.01 18:57:27 INFO  mbt-import: wrote .metals/mbt.json
-[metals] 2026.12.01 18:57:27 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
-[metals] 2026.12.01 18:57:27 INFO  Connected to Build server: MBT v2.0.0-community-build.46719827434
-[metals] 2026.12.01 18:57:32 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-[metals] 2026.12.01 18:57:39 INFO  time: indexed workspace in 12s
-[community-build] 2026-12-01T18:57:40.900Z VS Code status bar reports that the project import finished
-[community-build] 2026-12-01T18:57:40.901Z Loaded MBT model from /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt.json
-[community-build] 2026-12-01T18:57:41.107Z Captured screenshot: import/004-mbt-imported.png
-[community-build] 2026-12-01T18:57:41.110Z MBT model contains 6 namespaces and 54 dependency modules
-[community-build] 2026-12-01T18:57:41.110Z Verified imported source: vertx-core/src/main/java/io/vertx/core/Verticle.java via /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java
-[community-build] 2026-12-01T18:57:41.110Z Verified imported source: vertx-core/src/main/java/io/vertx/core/AbstractVerticle.java via /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java
-[community-build] 2026-12-01T18:57:41.110Z Verified dependency module: io.netty:netty-handler via io.netty:netty-handler:4.2.20.Final
-[community-build] 2026-12-01T18:57:41.341Z Captured screenshot: import/005-import-verified.png
-[community-build] 2026-12-01T18:57:41.344Z Scenario passed: import
-    ✔ import (39787ms)
-[community-build] 2026-12-01T18:57:41.346Z Starting maven / vertx / interface-subtypes
-[community-build] 2026-12-01T18:57:41.346Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-01T18:57:41.346Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core/Verticle.java
-[community-build] 2026-12-01T18:57:41.498Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-01T18:57:41.788Z VS Code opened Verticle.java
-[community-build] 2026-12-01T18:57:42.074Z Captured screenshot: interface-subtypes/001-file-opened.png
-[community-build] 2026-12-01T18:57:42.077Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-01T18:57:42.302Z Captured screenshot: interface-subtypes/002-mbt-session-reused.png
-[community-build] 2026-12-01T18:57:44.373Z Captured screenshot: interface-subtypes/003-type-hierarchy-symbol-selected.png
-[community-build] 2026-12-01T18:57:44.373Z Peek Type Hierarchy (subtypes): Verticle
-[metals] 2026.12.01 18:57:45 INFO  time: indexed workspace in 4.96s
-[metals] 2026.12.01 18:57:46 INFO  implementations: found 1 occurrences
-[metals] 2026.12.01 18:57:46 INFO  Found 1 candidate files for depth 0.
-[metals] 2026.12.01 18:57:46 INFO  Found 22 candidate files for depth 1.
-[metals] 2026.12.01 18:57:48 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local20
-[metals] 2026.12.01 18:57:48 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local256
-[metals] 2026.12.01 18:57:48 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local84
-[metals] 2026.12.01 18:57:48 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local267
-[metals] 2026.12.01 18:57:48 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local300
-[metals] 2026.12.01 18:57:48 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local161
-[metals] 2026.12.01 18:57:48 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local390
-[metals] 2026.12.01 18:57:48 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local39
-[metals] 2026.12.01 18:57:48 INFO  Found 6 candidate files for depth 2.
-[metals] 2026.12.01 18:57:48 INFO  Found 0 candidate files for depth 3.
-[metals] 2026.12.01 18:57:48 INFO  implementations: found 35 implementation results in 1.92s
-[community-build] 2026-12-01T18:57:48.845Z Type hierarchy shows subtypes: Subtypes of 'Verticle'
-[community-build] 2026-12-01T18:57:48.997Z Type hierarchy lists AbstractVerticle: ["Verticle io.vertx.core","ConfigurableVerticleExamples examples","MyVerticle","AbstractVerticle io.vertx.core","SourceVerticle io.vertx.test.sourceverticle","OtherSourceVerticle io.vertx.test.sourceverticle.somepackage","MyVerticle io.vertx.core.externals","MyAbstractVerticle io.vertx.tests.deployment","ParentVerticle io.vertx.tests.deployment","ChildVerticle io.vertx.tests.deployment","ParentVerticle","MultiInstanceVerticle","NoDefaultPublicConstructorVerticle"]
-[community-build] 2026-12-01T18:57:49.102Z Captured screenshot: interface-subtypes/004-type-hierarchy-verified.png
-    ✔ interface-subtypes (8158ms)
-[community-build] 2026-12-01T18:57:49.504Z Starting maven / vertx / class-supertypes
-[community-build] 2026-12-01T18:57:49.504Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-01T18:57:49.504Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core/AbstractVerticle.java
-[community-build] 2026-12-01T18:57:49.541Z Opening AbstractVerticle.java in the existing VS Code session
-[community-build] 2026-12-01T18:57:50.374Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-01T18:57:50.487Z VS Code opened AbstractVerticle.java
-[community-build] 2026-12-01T18:57:50.634Z Captured screenshot: class-supertypes/001-file-opened.png
-[community-build] 2026-12-01T18:57:50.634Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-01T18:57:50.769Z Captured screenshot: class-supertypes/002-mbt-session-reused.png
-[community-build] 2026-12-01T18:57:51.695Z Captured screenshot: class-supertypes/003-type-hierarchy-symbol-selected.png
-[community-build] 2026-12-01T18:57:51.695Z Peek Type Hierarchy (supertypes): AbstractVerticle
-[metals] 2026.12.01 18:57:53 INFO  implementations: found 2 occurrences
-[metals] 2026.12.01 18:57:53 INFO  Found 22 candidate files for depth 0.
-[metals] 2026.12.01 18:57:53 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local20
-[metals] 2026.12.01 18:57:53 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local256
-[metals] 2026.12.01 18:57:53 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local84
-[metals] 2026.12.01 18:57:53 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local267
-[metals] 2026.12.01 18:57:53 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local300
-[metals] 2026.12.01 18:57:53 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local161
-[metals] 2026.12.01 18:57:53 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local390
-[metals] 2026.12.01 18:57:53 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local39
-[metals] 2026.12.01 18:57:53 INFO  Found 6 candidate files for depth 1.
-[metals] 2026.12.01 18:57:53 INFO  Found 0 candidate files for depth 2.
-[metals] 2026.12.01 18:57:53 INFO  implementations: found 34 implementation results in 42ms
-[community-build] 2026-12-01T18:57:53.642Z Switching the type hierarchy from subtypes to supertypes
-[community-build] 2026-12-01T18:57:54.164Z Type hierarchy shows supertypes: Supertypes of 'AbstractVerticle'
-[community-build] 2026-12-01T18:57:54.220Z Type hierarchy lists Verticle: ["AbstractVerticle io.vertx.core","Verticle io.vertx.core","Object java.lang"]
-[community-build] 2026-12-01T18:57:54.335Z Captured screenshot: class-supertypes/004-type-hierarchy-verified.png
-    ✔ class-supertypes (5207ms)
-[community-build] 2026-12-01T18:57:54.712Z Starting maven / vertx / usage-site-supertypes
-[community-build] 2026-12-01T18:57:54.712Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-01T18:57:54.712Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core/Context.java
-[community-build] 2026-12-01T18:57:54.747Z Opening Context.java in the existing VS Code session
-[community-build] 2026-12-01T18:57:55.638Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-01T18:57:55.852Z VS Code opened Context.java
-[community-build] 2026-12-01T18:57:56.020Z Captured screenshot: usage-site-supertypes/001-file-opened.png
-[community-build] 2026-12-01T18:57:56.021Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-01T18:57:56.183Z Captured screenshot: usage-site-supertypes/002-mbt-session-reused.png
-[community-build] 2026-12-01T18:57:57.232Z Captured screenshot: usage-site-supertypes/003-type-hierarchy-symbol-selected.png
-[community-build] 2026-12-01T18:57:57.232Z Peek Type Hierarchy (supertypes): Future
-[metals] 2026.12.01 18:57:59 INFO  implementations: found 1 occurrences
-[metals] 2026.12.01 18:57:59 INFO  Found 9 candidate files for depth 0.
-[metals] 2026.12.01 18:57:59 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local432
-[metals] 2026.12.01 18:57:59 INFO  Found 11 candidate files for depth 1.
-[metals] 2026.12.01 18:57:59 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local3
-[metals] 2026.12.01 18:57:59 INFO  Found 11 candidate files for depth 2.
-[metals] 2026.12.01 18:58:00 INFO  Found 13 candidate files for depth 3.
-[metals] 2026.12.01 18:58:00 INFO  Found 10 candidate files for depth 4.
-[metals] 2026.12.01 18:58:00 INFO  Found 3 candidate files for depth 5.
-[metals] 2026.12.01 18:58:00 INFO  Found 0 candidate files for depth 6.
-[metals] 2026.12.01 18:58:00 INFO  implementations: found 35 implementation results in 1.48s
-[community-build] 2026-12-01T18:58:00.871Z Switching the type hierarchy from subtypes to supertypes
-[community-build] 2026-12-01T18:58:01.389Z Type hierarchy shows supertypes: Supertypes of 'Future'
-[community-build] 2026-12-01T18:58:01.455Z Type hierarchy lists AsyncResult: ["Future io.vertx.core","AsyncResult io.vertx.core","Object java.lang"]
-[community-build] 2026-12-01T18:58:01.609Z Captured screenshot: usage-site-supertypes/004-type-hierarchy-verified.png
-    ✔ usage-site-supertypes (7323ms)
-[community-build] 2026-12-01T18:58:02.035Z Starting maven / vertx / verticle-definition
-[community-build] 2026-12-01T18:58:02.035Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-01T18:58:02.035Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core/AbstractVerticle.java
-[community-build] 2026-12-01T18:58:02.074Z Opening AbstractVerticle.java in the existing VS Code session
-[community-build] 2026-12-01T18:58:02.890Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-01T18:58:03.056Z VS Code opened AbstractVerticle.java
-[community-build] 2026-12-01T18:58:03.249Z Captured screenshot: verticle-definition/001-file-opened.png
-[community-build] 2026-12-01T18:58:03.249Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-01T18:58:03.423Z Captured screenshot: verticle-definition/002-mbt-session-reused.png
-[community-build] 2026-12-01T18:58:04.262Z Captured screenshot: verticle-definition/003-definition-symbol-selected.png
-[community-build] 2026-12-01T18:58:04.262Z Go to Definition: Verticle
-[community-build] 2026-12-01T18:58:06.032Z Captured screenshot: verticle-definition/004-definition-verified.png
-    ✔ verticle-definition (3997ms)
-[community-build] 2026-12-01T18:58:06.033Z Starting maven / vertx / verticle-references
-[community-build] 2026-12-01T18:58:06.033Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-01T18:58:06.033Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core/Verticle.java
-[community-build] 2026-12-01T18:58:06.074Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-01T18:58:06.187Z VS Code opened Verticle.java
-[community-build] 2026-12-01T18:58:06.310Z Captured screenshot: verticle-references/001-file-opened.png
-[community-build] 2026-12-01T18:58:06.310Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-01T18:58:06.439Z Captured screenshot: verticle-references/002-mbt-session-reused.png
-[community-build] 2026-12-01T18:58:07.264Z Captured screenshot: verticle-references/003-references-symbol-selected.png
-[community-build] 2026-12-01T18:58:07.264Z Peek References: Verticle
-[metals] 2026.12.01 18:58:08 INFO  references: found 1 occurrences
-[metals] 2026.12.01 18:58:08 INFO  references: found 6 external document candidates in 15ms
-[metals] 2026.12.01 18:58:08 INFO  references: indexed 6 candidates in 53ms
-[metals] 2026.12.01 18:58:08 INFO  references: found 45 reference results in 92ms
-[community-build] 2026-12-01T18:58:09.062Z Found 45 references to Verticle: Verticle.java ~/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core References (45)
-[community-build] 2026-12-01T18:58:09.189Z Captured screenshot: verticle-references/004-references-verified.png
-    ✔ verticle-references (3543ms)
+[metals] 2026.12.03 00:08:13 INFO  Started: Metals version 2.0.0-community-build.47000058635 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project' for client Visual Studio Code 1.131.0.
+[metals] 2026.12.03 00:08:13 INFO  Memory monitor started
+[metals] 2026.12.03 00:08:14 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+[metals] 2026.12.03 00:08:16 INFO  mbt-v2: indexing 1337 files
+[community-build] 2026-12-03T00:08:16.145Z Notification appeared: New maven workspace detected. Which build server would you like to use?
+[community-build] 2026-12-03T00:08:16.456Z Captured screenshot: import/002-build-server-prompt.png
+[community-build] 2026-12-03T00:08:16.457Z Clicking notification action: Use MBT
+[community-build] 2026-12-03T00:08:16.794Z Clicked notification action: Use MBT
+[metals] 2026.12.03 00:08:16 INFO  Running command: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64/bin/java -Dfile.encoding=UTF-8 -Dmaven.multiModuleProjectDirectory=/home/runner/work/metals-community-build/metals-community-build/workspaces/project -Dmaven.home=/tmp/metals13696592790142516084 -cp /tmp/metals13696592790142516084/maven-wrapper.jar org.apache.maven.wrapper.MavenWrapperMain --quiet org.scalameta:metals-maven-plugin:2.0.0-community-build.47000058635:export -DmbtOutputFile=/home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
+[community-build] 2026-12-03T00:08:17.780Z Captured screenshot: import/003-mbt-selected.png
+[community-build] 2026-12-03T00:08:17.780Z Waiting for the VS Code importing status to finish
+[community-build] 2026-12-03T00:08:19.651Z VS Code status bar reports that the project is importing
+[metals] 2026.12.03 00:08:21 INFO  time: mbt-v2 loaded index for 1337 files in 6.56s
+[metals] 2026.12.03 00:08:31 INFO  [metals-maven] exporting 3 module(s)
+[metals] 2026.12.03 00:08:31 INFO  [metals-maven] resolving sources JARs for 53 dependencies...
+[metals] 2026.12.03 00:08:33 INFO  [metals-maven] sources resolved: 53/53
+[metals] 2026.12.03 00:08:33 INFO  [metals-maven] resolving 58 dependency JAR(s) missing from local cache...
+[metals] 2026.12.03 00:08:34 INFO  [metals-maven] namespace: io.vertx:vertx-core-logging:5.3.0-SNAPSHOT
+[metals] 2026.12.03 00:08:34 INFO  [metals-maven] namespace: io.vertx:vertx-core:5.3.0-SNAPSHOT
+[metals] 2026.12.03 00:08:34 INFO  [metals-maven] namespace: io.vertx:vertx-core-java21-it:5.3.0-SNAPSHOT
+[metals] 2026.12.03 00:08:34 INFO  [metals-maven] wrote 6 namespaces, 54 dependencies → /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt-maven.json
+[metals] 2026.12.03 00:08:34 INFO  time: ran 'maven-export' in 17s
+[metals] 2026.12.03 00:08:34 INFO  mbt-import: wrote .metals/mbt.json
+[metals] 2026.12.03 00:08:34 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
+[metals] 2026.12.03 00:08:34 INFO  Connected to Build server: MBT v2.0.0-community-build.47000058635
+[metals] 2026.12.03 00:08:39 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+[metals] 2026.12.03 00:08:47 INFO  time: indexed workspace in 13s
+[community-build] 2026-12-03T00:08:48.722Z VS Code status bar reports that the project import finished
+[community-build] 2026-12-03T00:08:48.723Z Loaded MBT model from /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt.json
+[community-build] 2026-12-03T00:08:48.964Z Captured screenshot: import/004-mbt-imported.png
+[community-build] 2026-12-03T00:08:48.965Z MBT model contains 6 namespaces and 54 dependency modules
+[community-build] 2026-12-03T00:08:48.965Z Verified imported source: vertx-core/src/main/java/io/vertx/core/Verticle.java via /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java
+[community-build] 2026-12-03T00:08:48.965Z Verified imported source: vertx-core/src/main/java/io/vertx/core/AbstractVerticle.java via /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java
+[community-build] 2026-12-03T00:08:48.965Z Verified dependency module: io.netty:netty-handler via io.netty:netty-handler:4.2.20.Final
+[community-build] 2026-12-03T00:08:49.146Z Captured screenshot: import/005-import-verified.png
+[community-build] 2026-12-03T00:08:49.146Z Scenario passed: import
+    ✔ import (43074ms)
+[community-build] 2026-12-03T00:08:49.149Z Starting maven / vertx / interface-subtypes
+[community-build] 2026-12-03T00:08:49.152Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-03T00:08:49.152Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core/Verticle.java
+[community-build] 2026-12-03T00:08:49.342Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-03T00:08:49.668Z VS Code opened Verticle.java
+[community-build] 2026-12-03T00:08:49.824Z Captured screenshot: interface-subtypes/001-file-opened.png
+[community-build] 2026-12-03T00:08:49.827Z Reusing the existing VS Code, Metals and MBT session
+[community-build] 2026-12-03T00:08:50.006Z Captured screenshot: interface-subtypes/002-mbt-session-reused.png
+[community-build] 2026-12-03T00:08:52.207Z Captured screenshot: interface-subtypes/003-type-hierarchy-symbol-selected.png
+[community-build] 2026-12-03T00:08:52.207Z Peek Type Hierarchy (subtypes): Verticle
+[metals] 2026.12.03 00:08:52 INFO  time: indexed workspace in 5.05s
+[metals] 2026.12.03 00:08:54 INFO  implementations: found 1 occurrences
+[metals] 2026.12.03 00:08:54 INFO  Found 1 candidate files for depth 0.
+[metals] 2026.12.03 00:08:54 INFO  Found 22 candidate files for depth 1.
+[metals] 2026.12.03 00:08:56 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local20
+[metals] 2026.12.03 00:08:56 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local256
+[metals] 2026.12.03 00:08:56 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local84
+[metals] 2026.12.03 00:08:56 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local267
+[metals] 2026.12.03 00:08:56 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local300
+[metals] 2026.12.03 00:08:56 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local161
+[metals] 2026.12.03 00:08:56 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local390
+[metals] 2026.12.03 00:08:56 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local39
+[metals] 2026.12.03 00:08:56 INFO  Found 6 candidate files for depth 2.
+[metals] 2026.12.03 00:08:56 INFO  Found 0 candidate files for depth 3.
+[metals] 2026.12.03 00:08:56 INFO  implementations: found 35 implementation results in 2s
+[community-build] 2026-12-03T00:08:56.808Z Type hierarchy shows subtypes: Subtypes of 'Verticle'
+[community-build] 2026-12-03T00:08:56.958Z Type hierarchy lists AbstractVerticle: ["Verticle io.vertx.core","ConfigurableVerticleExamples examples","MyVerticle","AbstractVerticle io.vertx.core","SourceVerticle io.vertx.test.sourceverticle","OtherSourceVerticle io.vertx.test.sourceverticle.somepackage","MyVerticle io.vertx.core.externals","MyAbstractVerticle io.vertx.tests.deployment","ParentVerticle io.vertx.tests.deployment","ChildVerticle io.vertx.tests.deployment","ParentVerticle","MultiInstanceVerticle","NoDefaultPublicConstructorVerticle"]
+[community-build] 2026-12-03T00:08:57.072Z Captured screenshot: interface-subtypes/004-type-hierarchy-verified.png
+    ✔ interface-subtypes (8329ms)
+[community-build] 2026-12-03T00:08:57.479Z Starting maven / vertx / class-supertypes
+[community-build] 2026-12-03T00:08:57.479Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-03T00:08:57.479Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core/AbstractVerticle.java
+[community-build] 2026-12-03T00:08:57.515Z Opening AbstractVerticle.java in the existing VS Code session
+[community-build] 2026-12-03T00:08:58.453Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-03T00:08:58.571Z VS Code opened AbstractVerticle.java
+[community-build] 2026-12-03T00:08:58.729Z Captured screenshot: class-supertypes/001-file-opened.png
+[community-build] 2026-12-03T00:08:58.729Z Reusing the existing VS Code, Metals and MBT session
+[community-build] 2026-12-03T00:08:58.875Z Captured screenshot: class-supertypes/002-mbt-session-reused.png
+[community-build] 2026-12-03T00:08:59.749Z Captured screenshot: class-supertypes/003-type-hierarchy-symbol-selected.png
+[community-build] 2026-12-03T00:08:59.749Z Peek Type Hierarchy (supertypes): AbstractVerticle
+[metals] 2026.12.03 00:09:01 INFO  implementations: found 2 occurrences
+[metals] 2026.12.03 00:09:01 INFO  Found 22 candidate files for depth 0.
+[metals] 2026.12.03 00:09:01 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local20
+[metals] 2026.12.03 00:09:01 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local256
+[metals] 2026.12.03 00:09:01 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local84
+[metals] 2026.12.03 00:09:01 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local267
+[metals] 2026.12.03 00:09:01 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local300
+[metals] 2026.12.03 00:09:01 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local161
+[metals] 2026.12.03 00:09:01 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local390
+[metals] 2026.12.03 00:09:01 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local39
+[metals] 2026.12.03 00:09:01 INFO  Found 6 candidate files for depth 1.
+[metals] 2026.12.03 00:09:01 INFO  Found 0 candidate files for depth 2.
+[metals] 2026.12.03 00:09:01 INFO  implementations: found 34 implementation results in 59ms
+[community-build] 2026-12-03T00:09:02.171Z Switching the type hierarchy from subtypes to supertypes
+[community-build] 2026-12-03T00:09:02.791Z Type hierarchy shows supertypes: Supertypes of 'AbstractVerticle'
+[community-build] 2026-12-03T00:09:02.866Z Type hierarchy lists Verticle: ["AbstractVerticle io.vertx.core","Verticle io.vertx.core","Object java.lang"]
+[community-build] 2026-12-03T00:09:03.011Z Captured screenshot: class-supertypes/004-type-hierarchy-verified.png
+    ✔ class-supertypes (5903ms)
+[community-build] 2026-12-03T00:09:03.382Z Starting maven / vertx / usage-site-supertypes
+[community-build] 2026-12-03T00:09:03.382Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-03T00:09:03.382Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core/Context.java
+[community-build] 2026-12-03T00:09:03.417Z Opening Context.java in the existing VS Code session
+[community-build] 2026-12-03T00:09:04.348Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-03T00:09:04.606Z VS Code opened Context.java
+[community-build] 2026-12-03T00:09:04.776Z Captured screenshot: usage-site-supertypes/001-file-opened.png
+[community-build] 2026-12-03T00:09:04.776Z Reusing the existing VS Code, Metals and MBT session
+[community-build] 2026-12-03T00:09:04.937Z Captured screenshot: usage-site-supertypes/002-mbt-session-reused.png
+[community-build] 2026-12-03T00:09:06.032Z Captured screenshot: usage-site-supertypes/003-type-hierarchy-symbol-selected.png
+[community-build] 2026-12-03T00:09:06.032Z Peek Type Hierarchy (supertypes): Future
+[metals] 2026.12.03 00:09:08 INFO  implementations: found 1 occurrences
+[metals] 2026.12.03 00:09:08 INFO  Found 9 candidate files for depth 0.
+[metals] 2026.12.03 00:09:08 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local432
+[metals] 2026.12.03 00:09:08 INFO  Found 11 candidate files for depth 1.
+[metals] 2026.12.03 00:09:08 WARN  mbt-v2: unexpected implementation symbol for possibleReferences: local3
+[metals] 2026.12.03 00:09:08 INFO  Found 11 candidate files for depth 2.
+[metals] 2026.12.03 00:09:09 INFO  Found 13 candidate files for depth 3.
+[metals] 2026.12.03 00:09:09 INFO  Found 10 candidate files for depth 4.
+[metals] 2026.12.03 00:09:09 INFO  Found 3 candidate files for depth 5.
+[metals] 2026.12.03 00:09:09 INFO  Found 0 candidate files for depth 6.
+[metals] 2026.12.03 00:09:09 INFO  implementations: found 35 implementation results in 1.41s
+[community-build] 2026-12-03T00:09:09.667Z Switching the type hierarchy from subtypes to supertypes
+[community-build] 2026-12-03T00:09:10.416Z Type hierarchy shows supertypes: Supertypes of 'Future'
+[community-build] 2026-12-03T00:09:10.540Z Type hierarchy lists AsyncResult: ["Future io.vertx.core","AsyncResult io.vertx.core","Object java.lang"]
+[community-build] 2026-12-03T00:09:10.701Z Captured screenshot: usage-site-supertypes/004-type-hierarchy-verified.png
+    ✔ usage-site-supertypes (7705ms)
+[community-build] 2026-12-03T00:09:11.087Z Starting maven / vertx / verticle-definition
+[community-build] 2026-12-03T00:09:11.087Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-03T00:09:11.087Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core/AbstractVerticle.java
+[community-build] 2026-12-03T00:09:11.122Z Opening AbstractVerticle.java in the existing VS Code session
+[community-build] 2026-12-03T00:09:11.833Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-03T00:09:12.048Z VS Code opened AbstractVerticle.java
+[community-build] 2026-12-03T00:09:12.183Z Captured screenshot: verticle-definition/001-file-opened.png
+[community-build] 2026-12-03T00:09:12.183Z Reusing the existing VS Code, Metals and MBT session
+[community-build] 2026-12-03T00:09:12.321Z Captured screenshot: verticle-definition/002-mbt-session-reused.png
+[community-build] 2026-12-03T00:09:13.271Z Captured screenshot: verticle-definition/003-definition-symbol-selected.png
+[community-build] 2026-12-03T00:09:13.271Z Go to Definition: Verticle
+[community-build] 2026-12-03T00:09:15.086Z Captured screenshot: verticle-definition/004-definition-verified.png
+    ✔ verticle-definition (3999ms)
+[community-build] 2026-12-03T00:09:15.087Z Starting maven / vertx / verticle-references
+[community-build] 2026-12-03T00:09:15.087Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-03T00:09:15.087Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core/Verticle.java
+[community-build] 2026-12-03T00:09:15.136Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-03T00:09:15.288Z VS Code opened Verticle.java
+[community-build] 2026-12-03T00:09:15.414Z Captured screenshot: verticle-references/001-file-opened.png
+[community-build] 2026-12-03T00:09:15.414Z Reusing the existing VS Code, Metals and MBT session
+[community-build] 2026-12-03T00:09:15.550Z Captured screenshot: verticle-references/002-mbt-session-reused.png
+[community-build] 2026-12-03T00:09:16.344Z Captured screenshot: verticle-references/003-references-symbol-selected.png
+[community-build] 2026-12-03T00:09:16.345Z Peek References: Verticle
+[metals] 2026.12.03 00:09:17 INFO  references: found 1 occurrences
+[metals] 2026.12.03 00:09:17 INFO  references: found 6 external document candidates in 13ms
+[metals] 2026.12.03 00:09:17 INFO  references: indexed 6 candidates in 57ms
+[metals] 2026.12.03 00:09:17 INFO  references: found 45 reference results in 90ms
+[community-build] 2026-12-03T00:09:18.070Z Found 45 references to Verticle: Verticle.java ~/work/metals-community-build/metals-community-build/workspaces/project/vertx-core/src/main/java/io/vertx/core References (45)
+[community-build] 2026-12-03T00:09:18.170Z Captured screenshot: verticle-references/004-references-verified.png
+    ✔ verticle-references (3468ms)
 
 Shutting down the browser
-[metals] 2026.12.01 18:58:10 INFO  Shutting down server
-[metals] 2026.12.01 18:58:10 INFO  Memory monitor stopped
-[metals] 2026.12.01 18:58:10 INFO  shutting down Metals
-[metals] 2026.12.01 18:58:10 INFO  Shut down connection with build server.
-[metals] 2026.12.01 18:58:10 INFO  Exiting server
+[metals] 2026.12.03 00:09:19 INFO  Shutting down server
+[metals] 2026.12.03 00:09:19 INFO  Memory monitor stopped
+[metals] 2026.12.03 00:09:19 INFO  shutting down Metals
+[metals] 2026.12.03 00:09:19 INFO  Shut down connection with build server.
+[metals] 2026.12.03 00:09:19 INFO  Exiting server
 
   6 passing (1m)
 

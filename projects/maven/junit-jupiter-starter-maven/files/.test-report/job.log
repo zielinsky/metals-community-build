@@ -14,119 +14,119 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 9237 ms
+Browser ready in 5350 ms
 Launching tests...
   maven / junit-jupiter-starter-maven
-[community-build] 2026-12-01T18:57:29.867Z Starting maven / junit-jupiter-starter-maven / import
-[community-build] 2026-12-01T18:57:29.867Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven
-[community-build] 2026-12-01T18:57:29.867Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/test/java/com/example/project/CalculatorTests.java
-[community-build] 2026-12-01T18:57:31.278Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-01T18:57:31.595Z VS Code opened CalculatorTests.java
-[community-build] 2026-12-01T18:57:31.672Z Captured screenshot: import/001-file-opened.png
-[community-build] 2026-12-01T18:57:31.673Z Waiting for the build server choice notification
+[community-build] 2026-12-03T00:08:03.251Z Starting maven / junit-jupiter-starter-maven / import
+[community-build] 2026-12-03T00:08:03.251Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven
+[community-build] 2026-12-03T00:08:03.252Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/test/java/com/example/project/CalculatorTests.java
+[community-build] 2026-12-03T00:08:05.102Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-03T00:08:06.118Z VS Code opened CalculatorTests.java
+[community-build] 2026-12-03T00:08:06.254Z Captured screenshot: import/001-file-opened.png
+[community-build] 2026-12-03T00:08:06.254Z Waiting for the build server choice notification
 tail: '/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/metals.log' has appeared;  following new file
-[metals] 2026.12.01 18:57:34 INFO  Started: Metals version 2.0.0-community-build.46719827434 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven' for client Visual Studio Code 1.131.0.
-[metals] 2026.12.01 18:57:34 INFO  Memory monitor started
-[metals] 2026.12.01 18:57:34 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-[metals] 2026.12.01 18:57:36 INFO  mbt-v2: indexing 2 files
-[community-build] 2026-12-01T18:57:36.481Z Notification appeared: New maven workspace detected. Which build server would you like to use?
-[metals] 2026.12.01 18:57:36 INFO  time: mbt-v2 loaded index for 2 files in 0.45s
-[community-build] 2026-12-01T18:57:36.613Z Captured screenshot: import/002-build-server-prompt.png
-[community-build] 2026-12-01T18:57:36.613Z Clicking notification action: Use MBT
-[community-build] 2026-12-01T18:57:36.757Z Clicked notification action: Use MBT
-[metals] 2026.12.01 18:57:36 INFO  Running command: ./mvnw --quiet org.scalameta:metals-maven-plugin:2.0.0-community-build.46719827434:export -DmbtOutputFile=/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/mbt-maven.json
-[community-build] 2026-12-01T18:57:37.060Z Captured screenshot: import/003-mbt-selected.png
-[community-build] 2026-12-01T18:57:37.060Z Waiting for the VS Code importing status to finish
-[community-build] 2026-12-01T18:57:38.063Z VS Code status bar reports that the project is importing
-[metals] 2026.12.01 18:57:41 INFO  [metals-maven] exporting 1 module(s)
-[metals] 2026.12.01 18:57:41 INFO  [metals-maven] resolving sources JARs for 9 dependencies...
-[metals] 2026.12.01 18:57:41 INFO  [metals-maven] sources resolved: 9/9
-[metals] 2026.12.01 18:57:41 INFO  [metals-maven] resolving 9 dependency JAR(s) missing from local cache...
-[metals] 2026.12.01 18:57:41 INFO  [metals-maven] namespace: com.example:junit-jupiter-starter-maven:1.0-SNAPSHOT
-[metals] 2026.12.01 18:57:41 INFO  [metals-maven] wrote 2 namespaces, 9 dependencies → /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/mbt-maven.json
-[metals] 2026.12.01 18:57:41 INFO  time: ran 'maven-export' in 4.63s
-[metals] 2026.12.01 18:57:41 INFO  mbt-import: wrote .metals/mbt.json
-[metals] 2026.12.01 18:57:41 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
-[metals] 2026.12.01 18:57:41 INFO  Connected to Build server: MBT v2.0.0-community-build.46719827434
-[metals] 2026.12.01 18:57:42 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-[metals] 2026.12.01 18:57:48 INFO  time: indexed workspace in 6.56s
-[community-build] 2026-12-01T18:57:48.446Z VS Code status bar reports that the project import finished
-[community-build] 2026-12-01T18:57:48.446Z Loaded MBT model from /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/mbt.json
-[community-build] 2026-12-01T18:57:48.515Z Captured screenshot: import/004-mbt-imported.png
-[community-build] 2026-12-01T18:57:48.515Z MBT model contains 2 namespaces and 9 dependency modules
-[community-build] 2026-12-01T18:57:48.515Z Verified imported source: src/main/java/com/example/project/Calculator.java via /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/main/java
-[community-build] 2026-12-01T18:57:48.516Z Verified imported source: src/test/java/com/example/project/CalculatorTests.java via /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/test/java
-[community-build] 2026-12-01T18:57:48.516Z Verified dependency module: org.junit.jupiter:junit-jupiter-api via org.junit.jupiter:junit-jupiter-api:6.1.3
-[community-build] 2026-12-01T18:57:48.617Z Captured screenshot: import/005-import-verified.png
-[community-build] 2026-12-01T18:57:48.617Z Scenario passed: import
-    ✔ import (18751ms)
-[community-build] 2026-12-01T18:57:48.618Z Starting maven / junit-jupiter-starter-maven / test-discovery
-[community-build] 2026-12-01T18:57:48.618Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven
-[community-build] 2026-12-01T18:57:48.618Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/test/java/com/example/project/CalculatorTests.java
-[community-build] 2026-12-01T18:57:48.669Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-01T18:57:48.760Z VS Code opened CalculatorTests.java
-[community-build] 2026-12-01T18:57:48.830Z Captured screenshot: test-discovery/001-file-opened.png
-[community-build] 2026-12-01T18:57:48.830Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-01T18:57:48.925Z Captured screenshot: test-discovery/002-mbt-session-reused.png
-[metals] 2026.12.01 18:57:49 INFO  time: indexed workspace in 1.32s
-[community-build] 2026-12-01T18:57:50.142Z Waiting for VS Code to discover test: addsTwoNumbers
-[community-build] 2026-12-01T18:57:51.778Z VS Code discovered test: addsTwoNumbers
-[community-build] 2026-12-01T18:57:51.861Z Captured screenshot: test-discovery/003-test-run-button-discovered.png
-[community-build] 2026-12-01T18:57:51.861Z Scenario passed: test-discovery
-    ✔ test-discovery (3243ms)
-[community-build] 2026-12-01T18:57:51.862Z Starting maven / junit-jupiter-starter-maven / calculator-definition
-[community-build] 2026-12-01T18:57:51.862Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven
-[community-build] 2026-12-01T18:57:51.862Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/test/java/com/example/project/CalculatorTests.java
-[community-build] 2026-12-01T18:57:51.891Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-01T18:57:51.949Z VS Code opened CalculatorTests.java
-[community-build] 2026-12-01T18:57:52.027Z Captured screenshot: calculator-definition/001-file-opened.png
-[community-build] 2026-12-01T18:57:52.027Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-01T18:57:52.094Z Captured screenshot: calculator-definition/002-mbt-session-reused.png
-[community-build] 2026-12-01T18:57:52.713Z Captured screenshot: calculator-definition/003-definition-symbol-selected.png
-[community-build] 2026-12-01T18:57:52.714Z Go to Definition: Calculator
-[community-build] 2026-12-01T18:57:54.214Z Captured screenshot: calculator-definition/004-definition-verified.png
-    ✔ calculator-definition (2352ms)
-[community-build] 2026-12-01T18:57:54.215Z Starting maven / junit-jupiter-starter-maven / debug-adds-two-numbers
-[community-build] 2026-12-01T18:57:54.215Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven
-[community-build] 2026-12-01T18:57:54.215Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/test/java/com/example/project/CalculatorTests.java
-[community-build] 2026-12-01T18:57:54.251Z Opening CalculatorTests.java in the existing VS Code session
-[community-build] 2026-12-01T18:57:54.840Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-01T18:57:54.927Z VS Code opened CalculatorTests.java
-[community-build] 2026-12-01T18:57:55.000Z Captured screenshot: debug-adds-two-numbers/001-file-opened.png
-[community-build] 2026-12-01T18:57:55.000Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-01T18:57:55.094Z Captured screenshot: debug-adds-two-numbers/002-mbt-session-reused.png
-[community-build] 2026-12-01T18:57:56.017Z Added breakpoint at line 25
-[community-build] 2026-12-01T18:57:56.114Z Captured screenshot: debug-adds-two-numbers/003-breakpoint-added.png
-[community-build] 2026-12-01T18:57:58.165Z Launching debug test from gutter: addsTwoNumbers
-[metals] 2026.12.01 18:57:58 INFO  MBT compile via mvn: ./mvnw
-[metals] 2026.12.01 18:58:03 WARN  MBT does not support `buildTarget/jvmRunEnvironment`, unable to fetch run environment.
-[metals] 2026.12.01 18:58:03 INFO  Tracing is disabled for protocol dap-server. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/dap-server.trace.json or /home/runner/.cache/metals/dap-server.trace.json
-[metals] 2026.12.01 18:58:03 INFO  Tracing is disabled for protocol dap-client. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/dap-client.trace.json or /home/runner/.cache/metals/dap-client.trace.json
-[metals] 2026.12.01 18:58:03 INFO  Starting debug proxy for [com.example.project.CalculatorTests(addsTwoNumbers())]
-[metals] 2026.12.01 18:58:03 INFO  MBT test debug session via mvn (forked): ./mvnw
-[metals] 2026.12.01 18:58:04 INFO  Loaded expression compiler in 1 second
-[metals] 2026.12.01 18:58:07 INFO  Loaded all sources and classes in 3 seconds
-[metals] 2026.12.01 18:58:07 INFO  Initialized Scala 3 decoder in 3 milliseconds
-[metals] 2026.12.01 18:58:07 INFO  Trying to attach to remote debuggee VM localhost:39605 .
-[metals] 2026.12.01 18:58:07 INFO  Attaching to debuggee VM succeeded.
-[community-build] 2026-12-01T18:58:08.974Z Debugger stopped at line 25
-[community-build] 2026-12-01T18:58:09.081Z Captured screenshot: debug-adds-two-numbers/004-breakpoint-hit.png
-[community-build] 2026-12-01T18:58:09.124Z Continued the debug session
-[metals] 2026.12.01 18:58:09 INFO  Canceling debug proxy for [com.example.project.CalculatorTests(addsTwoNumbers())]
-[metals] 2026.12.01 18:58:09 INFO  Closing debug server tcp://0.0.0.0:41143
-[community-build] 2026-12-01T18:58:10.541Z Test gutter icon reports a passed result for 'addsTwoNumbers'
-[community-build] 2026-12-01T18:58:10.541Z Debug test finished successfully: addsTwoNumbers
-[community-build] 2026-12-01T18:58:10.641Z Captured screenshot: debug-adds-two-numbers/005-debug-test-finished.png
-[community-build] 2026-12-01T18:58:15.841Z Scenario passed: debug-adds-two-numbers
-    ✔ debug-adds-two-numbers (21626ms)
+[metals] 2026.12.03 00:08:07 INFO  Started: Metals version 2.0.0-community-build.47000058635 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven' for client Visual Studio Code 1.131.0.
+[metals] 2026.12.03 00:08:07 INFO  Memory monitor started
+[metals] 2026.12.03 00:08:07 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+[metals] 2026.12.03 00:08:09 INFO  mbt-v2: indexing 2 files
+[community-build] 2026-12-03T00:08:09.213Z Notification appeared: New maven workspace detected. Which build server would you like to use?
+[community-build] 2026-12-03T00:08:09.450Z Captured screenshot: import/002-build-server-prompt.png
+[community-build] 2026-12-03T00:08:09.450Z Clicking notification action: Use MBT
+[metals] 2026.12.03 00:08:09 INFO  time: mbt-v2 loaded index for 2 files in 0.64s
+[community-build] 2026-12-03T00:08:09.709Z Clicked notification action: Use MBT
+[metals] 2026.12.03 00:08:09 INFO  Running command: ./mvnw --quiet org.scalameta:metals-maven-plugin:2.0.0-community-build.47000058635:export -DmbtOutputFile=/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/mbt-maven.json
+[community-build] 2026-12-03T00:08:10.110Z Captured screenshot: import/003-mbt-selected.png
+[community-build] 2026-12-03T00:08:10.112Z Waiting for the VS Code importing status to finish
+[community-build] 2026-12-03T00:08:11.283Z VS Code status bar reports that the project is importing
+[metals] 2026.12.03 00:08:17 INFO  [metals-maven] exporting 1 module(s)
+[metals] 2026.12.03 00:08:17 INFO  [metals-maven] resolving sources JARs for 9 dependencies...
+[metals] 2026.12.03 00:08:17 INFO  [metals-maven] sources resolved: 9/9
+[metals] 2026.12.03 00:08:17 INFO  [metals-maven] resolving 9 dependency JAR(s) missing from local cache...
+[metals] 2026.12.03 00:08:17 INFO  [metals-maven] namespace: com.example:junit-jupiter-starter-maven:1.0-SNAPSHOT
+[metals] 2026.12.03 00:08:17 INFO  [metals-maven] wrote 2 namespaces, 9 dependencies → /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/mbt-maven.json
+[metals] 2026.12.03 00:08:18 INFO  time: ran 'maven-export' in 8.61s
+[metals] 2026.12.03 00:08:18 INFO  mbt-import: wrote .metals/mbt.json
+[metals] 2026.12.03 00:08:18 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
+[metals] 2026.12.03 00:08:18 INFO  Connected to Build server: MBT v2.0.0-community-build.47000058635
+[metals] 2026.12.03 00:08:20 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+[metals] 2026.12.03 00:08:27 INFO  time: indexed workspace in 8.69s
+[community-build] 2026-12-03T00:08:28.396Z VS Code status bar reports that the project import finished
+[community-build] 2026-12-03T00:08:28.396Z Loaded MBT model from /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/mbt.json
+[community-build] 2026-12-03T00:08:28.484Z Captured screenshot: import/004-mbt-imported.png
+[community-build] 2026-12-03T00:08:28.484Z MBT model contains 2 namespaces and 9 dependency modules
+[community-build] 2026-12-03T00:08:28.484Z Verified imported source: src/main/java/com/example/project/Calculator.java via /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/main/java
+[community-build] 2026-12-03T00:08:28.484Z Verified imported source: src/test/java/com/example/project/CalculatorTests.java via /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/test/java
+[community-build] 2026-12-03T00:08:28.484Z Verified dependency module: org.junit.jupiter:junit-jupiter-api via org.junit.jupiter:junit-jupiter-api:6.1.3
+[community-build] 2026-12-03T00:08:28.574Z Captured screenshot: import/005-import-verified.png
+[community-build] 2026-12-03T00:08:28.574Z Scenario passed: import
+    ✔ import (25331ms)
+[community-build] 2026-12-03T00:08:28.576Z Starting maven / junit-jupiter-starter-maven / test-discovery
+[community-build] 2026-12-03T00:08:28.576Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven
+[community-build] 2026-12-03T00:08:28.576Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/test/java/com/example/project/CalculatorTests.java
+[community-build] 2026-12-03T00:08:28.617Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-03T00:08:28.766Z VS Code opened CalculatorTests.java
+[metals] 2026.12.03 00:08:28 INFO  time: indexed workspace in 1.51s
+[community-build] 2026-12-03T00:08:28.901Z Captured screenshot: test-discovery/001-file-opened.png
+[community-build] 2026-12-03T00:08:28.901Z Reusing the existing VS Code, Metals and MBT session
+[community-build] 2026-12-03T00:08:28.973Z Captured screenshot: test-discovery/002-mbt-session-reused.png
+[community-build] 2026-12-03T00:08:30.244Z Waiting for VS Code to discover test: addsTwoNumbers
+[community-build] 2026-12-03T00:08:32.224Z VS Code discovered test: addsTwoNumbers
+[community-build] 2026-12-03T00:08:32.320Z Captured screenshot: test-discovery/003-test-run-button-discovered.png
+[community-build] 2026-12-03T00:08:32.320Z Scenario passed: test-discovery
+    ✔ test-discovery (3839ms)
+[community-build] 2026-12-03T00:08:32.416Z Starting maven / junit-jupiter-starter-maven / calculator-definition
+[community-build] 2026-12-03T00:08:32.416Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven
+[community-build] 2026-12-03T00:08:32.416Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/test/java/com/example/project/CalculatorTests.java
+[community-build] 2026-12-03T00:08:32.452Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-03T00:08:32.529Z VS Code opened CalculatorTests.java
+[community-build] 2026-12-03T00:08:32.620Z Captured screenshot: calculator-definition/001-file-opened.png
+[community-build] 2026-12-03T00:08:32.620Z Reusing the existing VS Code, Metals and MBT session
+[community-build] 2026-12-03T00:08:32.706Z Captured screenshot: calculator-definition/002-mbt-session-reused.png
+[community-build] 2026-12-03T00:08:33.475Z Captured screenshot: calculator-definition/003-definition-symbol-selected.png
+[community-build] 2026-12-03T00:08:33.475Z Go to Definition: Calculator
+[community-build] 2026-12-03T00:08:35.229Z Captured screenshot: calculator-definition/004-definition-verified.png
+    ✔ calculator-definition (2813ms)
+[community-build] 2026-12-03T00:08:35.230Z Starting maven / junit-jupiter-starter-maven / debug-adds-two-numbers
+[community-build] 2026-12-03T00:08:35.230Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven
+[community-build] 2026-12-03T00:08:35.230Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/test/java/com/example/project/CalculatorTests.java
+[community-build] 2026-12-03T00:08:35.277Z Opening CalculatorTests.java in the existing VS Code session
+[community-build] 2026-12-03T00:08:36.011Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-03T00:08:36.129Z VS Code opened CalculatorTests.java
+[community-build] 2026-12-03T00:08:36.224Z Captured screenshot: debug-adds-two-numbers/001-file-opened.png
+[community-build] 2026-12-03T00:08:36.224Z Reusing the existing VS Code, Metals and MBT session
+[community-build] 2026-12-03T00:08:36.324Z Captured screenshot: debug-adds-two-numbers/002-mbt-session-reused.png
+[community-build] 2026-12-03T00:08:37.505Z Added breakpoint at line 25
+[community-build] 2026-12-03T00:08:37.609Z Captured screenshot: debug-adds-two-numbers/003-breakpoint-added.png
+[community-build] 2026-12-03T00:08:40.046Z Launching debug test from gutter: addsTwoNumbers
+[metals] 2026.12.03 00:08:40 INFO  MBT compile via mvn: ./mvnw
+[metals] 2026.12.03 00:08:45 WARN  MBT does not support `buildTarget/jvmRunEnvironment`, unable to fetch run environment.
+[metals] 2026.12.03 00:08:45 INFO  Tracing is disabled for protocol dap-server. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/dap-server.trace.json or /home/runner/.cache/metals/dap-server.trace.json
+[metals] 2026.12.03 00:08:45 INFO  MBT test debug session via mvn (forked): ./mvnw
+[metals] 2026.12.03 00:08:45 INFO  Tracing is disabled for protocol dap-client. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/.metals/dap-client.trace.json or /home/runner/.cache/metals/dap-client.trace.json
+[metals] 2026.12.03 00:08:46 INFO  Starting debug proxy for [com.example.project.CalculatorTests(addsTwoNumbers())]
+[metals] 2026.12.03 00:08:47 INFO  Loaded expression compiler in 1 second
+[metals] 2026.12.03 00:08:52 INFO  Loaded all sources and classes in 4 seconds
+[metals] 2026.12.03 00:08:52 INFO  Initialized Scala 3 decoder in 3 milliseconds
+[metals] 2026.12.03 00:08:52 INFO  Trying to attach to remote debuggee VM localhost:38841 .
+[metals] 2026.12.03 00:08:52 INFO  Attaching to debuggee VM succeeded.
+[community-build] 2026-12-03T00:08:53.334Z Debugger stopped at line 25
+[community-build] 2026-12-03T00:08:53.428Z Captured screenshot: debug-adds-two-numbers/004-breakpoint-hit.png
+[community-build] 2026-12-03T00:08:53.486Z Continued the debug session
+[metals] 2026.12.03 00:08:53 INFO  Canceling debug proxy for [com.example.project.CalculatorTests(addsTwoNumbers())]
+[metals] 2026.12.03 00:08:53 INFO  Closing debug server tcp://0.0.0.0:46127
+[community-build] 2026-12-03T00:08:55.150Z Test gutter icon reports a passed result for 'addsTwoNumbers'
+[community-build] 2026-12-03T00:08:55.150Z Debug test finished successfully: addsTwoNumbers
+[community-build] 2026-12-03T00:08:55.238Z Captured screenshot: debug-adds-two-numbers/005-debug-test-finished.png
+[community-build] 2026-12-03T00:09:00.484Z Scenario passed: debug-adds-two-numbers
+    ✔ debug-adds-two-numbers (25255ms)
 
 Shutting down the browser
-[metals] 2026.12.01 18:58:16 INFO  Shutting down server
-[metals] 2026.12.01 18:58:16 INFO  Memory monitor stopped
-[metals] 2026.12.01 18:58:16 INFO  shutting down Metals
-[metals] 2026.12.01 18:58:16 INFO  Shut down connection with build server.
-[metals] 2026.12.01 18:58:16 INFO  Exiting server
+[metals] 2026.12.03 00:09:01 INFO  Shutting down server
+[metals] 2026.12.03 00:09:01 INFO  Memory monitor stopped
+[metals] 2026.12.03 00:09:01 INFO  shutting down Metals
+[metals] 2026.12.03 00:09:01 INFO  Shut down connection with build server.
+[metals] 2026.12.03 00:09:01 INFO  Exiting server
 
-  4 passing (56s)
+  4 passing (1m)
 
 Verified 17 scenario screenshots
