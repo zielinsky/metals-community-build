@@ -4,30 +4,31 @@
   "buildTool": "gradle",
   "repository": "apache/kafka",
   "ref": "trunk",
-  "status": "unknown",
+  "status": "passed",
   "scenarios": [
     {
       "id": "import-test-fixtures",
       "kind": "mbt-import",
       "status": "passed",
-      "durationMs": 330577
+      "durationMs": 83832
     },
     {
       "id": "test-fixtures-target",
       "kind": "java-diagnostics",
       "status": "passed",
-      "durationMs": 16439
+      "durationMs": 13671
     },
     {
       "id": "scala-to-java-definition",
       "kind": "go-to-definition",
       "status": "passed",
-      "durationMs": 11852
+      "durationMs": 7204
     },
     {
       "id": "auto-import-into-renamed-group",
       "kind": "code-action",
-      "status": "unknown"
+      "status": "passed",
+      "durationMs": 907507
     }
   ]
 }

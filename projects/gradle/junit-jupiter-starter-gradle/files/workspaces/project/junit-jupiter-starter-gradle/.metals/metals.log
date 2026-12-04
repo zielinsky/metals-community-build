@@ -1,48 +1,48 @@
-2026.12.03 00:08:26 INFO  Started: Metals version 2.0.0-community-build.47000058635 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle' for client Visual Studio Code 1.131.0.
-2026.12.03 00:08:26 INFO  Memory monitor started
-2026.12.03 00:08:27 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-2026.12.03 00:08:28 INFO  mbt-v2: indexing 2 files
-2026.12.03 00:08:28 INFO  time: mbt-v2 loaded index for 2 files in 0.81s
-2026.12.03 00:08:30 INFO  GradleInfoExtractor: Connected to the Gradle daemon
-2026.12.03 00:08:30 INFO  GradleInfoExtractor: Setting Java home for the Gradle model builder: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026.12.04 03:02:35 INFO  Started: Metals version 2.0.0-community-build.47255486301 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle' for client Visual Studio Code 1.131.0.
+2026.12.04 03:02:35 INFO  Memory monitor started
+2026.12.04 03:02:35 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.04 03:02:36 INFO  mbt-v2: indexing 2 files
+2026.12.04 03:02:37 INFO  time: mbt-v2 loaded index for 2 files in 1.32s
+2026.12.04 03:02:38 INFO  GradleInfoExtractor: Connected to the Gradle daemon
+2026.12.04 03:02:38 INFO  GradleInfoExtractor: Setting Java home for the Gradle model builder: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
 Fetching distribution.
 Downloading https://services.gradle.org/distributions/gradle-9.9.3-bin.zip
 ................................................................................................................................
-2026.12.03 00:08:34 INFO  GradleInfoExtractor: Setting Java home for the Gradle model builder: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
-2026.12.03 00:08:42 INFO  GradleInfoExtractor: Setting Java home for the Gradle model builder: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
-2026.12.03 00:08:42 INFO  time: gradle-extractor extract in 13s
-2026.12.03 00:08:42 INFO  mbt-import: wrote .metals/mbt.json
-2026.12.03 00:08:42 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
-2026.12.03 00:08:42 INFO  Connected to Build server: MBT v2.0.0-community-build.47000058635
-2026.12.03 00:08:44 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-2026.12.03 00:08:51 INFO  time: indexed workspace in 8.97s
-2026.12.03 00:08:53 INFO  time: indexed workspace in 1.19s
-2026.12.03 00:09:02 INFO  MBT compile via gradle: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/gradlew
-2026.12.03 00:09:03 INFO  > Task :compileJava
-2026.12.03 00:09:03 INFO  > Task :processResources NO-SOURCE
-2026.12.03 00:09:03 INFO  > Task :classes
-2026.12.03 00:09:03 INFO  > Task :compileTestJava
-2026.12.03 00:09:03 INFO  > Task :processTestResources NO-SOURCE
-2026.12.03 00:09:03 INFO  > Task :testClasses
-2026.12.03 00:09:03 INFO  gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796256543247.json
-2026.12.03 00:09:03 INFO  
-2026.12.03 00:09:03 INFO  BUILD SUCCESSFUL in 1s
-2026.12.03 00:09:03 INFO  2 actionable tasks: 2 executed
-2026.12.03 00:09:03 INFO  Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.3/userguide/configuration_cache_enabling.html
-2026.12.03 00:09:04 WARN  MBT does not support `buildTarget/jvmRunEnvironment`, unable to fetch run environment.
-2026.12.03 00:09:04 INFO  Tracing is disabled for protocol dap-server. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/.metals/dap-server.trace.json or /home/runner/.cache/metals/dap-server.trace.json
-2026.12.03 00:09:04 INFO  Tracing is disabled for protocol dap-client. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/.metals/dap-client.trace.json or /home/runner/.cache/metals/dap-client.trace.json
-2026.12.03 00:09:04 INFO  Starting debug proxy for [com.example.project.CalculatorTests(addsTwoNumbers())]
-2026.12.03 00:09:04 INFO  MBT test debug session via gradle (forked): /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/gradlew
-2026.12.03 00:09:04 INFO  Loaded expression compiler in 295 milliseconds
-2026.12.03 00:09:10 INFO  Loaded all sources and classes in 5 seconds
-2026.12.03 00:09:10 INFO  Initialized Scala 3 decoder in 2 milliseconds
-2026.12.03 00:09:10 INFO  Trying to attach to remote debuggee VM localhost:40165 .
-2026.12.03 00:09:10 INFO  Attaching to debuggee VM succeeded.
-2026.12.03 00:09:12 INFO  Closing debug server tcp://0.0.0.0:45127
-2026.12.03 00:09:12 INFO  Canceling debug proxy for [com.example.project.CalculatorTests(addsTwoNumbers())]
-2026.12.03 00:09:18 INFO  Shutting down server
-2026.12.03 00:09:18 INFO  Memory monitor stopped
-2026.12.03 00:09:18 INFO  shutting down Metals
-2026.12.03 00:09:18 INFO  Shut down connection with build server.
-2026.12.03 00:09:18 INFO  Exiting server
+2026.12.04 03:02:41 INFO  GradleInfoExtractor: Setting Java home for the Gradle model builder: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026.12.04 03:02:47 INFO  GradleInfoExtractor: Setting Java home for the Gradle model builder: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
+2026.12.04 03:02:47 INFO  time: gradle-extractor extract in 10s
+2026.12.04 03:02:47 INFO  mbt-import: wrote .metals/mbt.json
+2026.12.04 03:02:47 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
+2026.12.04 03:02:47 INFO  Connected to Build server: MBT v2.0.0-community-build.47255486301
+2026.12.04 03:02:48 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.12.04 03:02:56 INFO  time: indexed workspace in 8.73s
+2026.12.04 03:02:57 INFO  time: indexed workspace in 0.91s
+2026.12.04 03:03:04 INFO  MBT compile via gradle: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/gradlew
+2026.12.04 03:03:05 INFO  > Task :compileJava
+2026.12.04 03:03:05 INFO  > Task :processResources NO-SOURCE
+2026.12.04 03:03:05 INFO  > Task :classes
+2026.12.04 03:03:05 INFO  > Task :compileTestJava
+2026.12.04 03:03:05 INFO  > Task :processTestResources NO-SOURCE
+2026.12.04 03:03:05 INFO  > Task :testClasses
+2026.12.04 03:03:05 INFO  gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796353384652.json
+2026.12.04 03:03:05 INFO  
+2026.12.04 03:03:05 INFO  BUILD SUCCESSFUL in 1s
+2026.12.04 03:03:05 INFO  2 actionable tasks: 2 executed
+2026.12.04 03:03:05 INFO  Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.3/userguide/configuration_cache_enabling.html
+2026.12.04 03:03:05 WARN  MBT does not support `buildTarget/jvmRunEnvironment`, unable to fetch run environment.
+2026.12.04 03:03:05 INFO  Tracing is disabled for protocol dap-server. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/.metals/dap-server.trace.json or /home/runner/.cache/metals/dap-server.trace.json
+2026.12.04 03:03:05 INFO  Tracing is disabled for protocol dap-client. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/.metals/dap-client.trace.json or /home/runner/.cache/metals/dap-client.trace.json
+2026.12.04 03:03:05 INFO  Starting debug proxy for [com.example.project.CalculatorTests(addsTwoNumbers())]
+2026.12.04 03:03:05 INFO  MBT test debug session via gradle (forked): /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/gradlew
+2026.12.04 03:03:05 INFO  Loaded expression compiler in 314 milliseconds
+2026.12.04 03:03:15 INFO  Loaded all sources and classes in 10 seconds
+2026.12.04 03:03:15 INFO  Initialized Scala 3 decoder in 2 milliseconds
+2026.12.04 03:03:15 INFO  Trying to attach to remote debuggee VM localhost:40743 .
+2026.12.04 03:03:15 INFO  Attaching to debuggee VM succeeded.
+2026.12.04 03:03:17 INFO  Closing debug server tcp://0.0.0.0:38035
+2026.12.04 03:03:17 INFO  Canceling debug proxy for [com.example.project.CalculatorTests(addsTwoNumbers())]
+2026.12.04 03:03:23 INFO  Shutting down server
+2026.12.04 03:03:23 INFO  Memory monitor stopped
+2026.12.04 03:03:23 INFO  shutting down Metals
+2026.12.04 03:03:23 INFO  Shut down connection with build server.
+2026.12.04 03:03:23 INFO  Exiting server
