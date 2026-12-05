@@ -4,25 +4,26 @@
   "buildTool": "gradle",
   "repository": "elastic/elasticsearch",
   "ref": "main",
-  "status": "passed",
+  "status": "failed",
   "scenarios": [
     {
       "id": "import-included-builds",
       "kind": "mbt-import",
-      "status": "passed",
-      "durationMs": 303841
+      "status": "failed",
+      "durationMs": 126477,
+      "error": "Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: [\"Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.47509037563'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy.\"]"
     },
     {
       "id": "gradle-api-imports",
       "kind": "java-diagnostics",
-      "status": "passed",
-      "durationMs": 9617
+      "status": "skipped",
+      "durationMs": 0
     },
     {
       "id": "test-discovery",
       "kind": "java-test-discovery",
-      "status": "passed",
-      "durationMs": 67918
+      "status": "skipped",
+      "durationMs": 0
     }
   ]
 }

@@ -4,43 +4,44 @@
   "buildTool": "maven",
   "repository": "eclipse-vertx/vert.x",
   "ref": "master",
-  "status": "passed",
+  "status": "failed",
   "scenarios": [
     {
       "id": "import",
       "kind": "mbt-import",
-      "status": "passed",
-      "durationMs": 46297
+      "status": "failed",
+      "durationMs": 124636,
+      "error": "Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: [\"Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.47509037563'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy.\"]"
     },
     {
       "id": "interface-subtypes",
       "kind": "type-hierarchy",
-      "status": "passed",
-      "durationMs": 8808
+      "status": "skipped",
+      "durationMs": 0
     },
     {
       "id": "class-supertypes",
       "kind": "type-hierarchy",
-      "status": "passed",
-      "durationMs": 5763
+      "status": "skipped",
+      "durationMs": 0
     },
     {
       "id": "usage-site-supertypes",
       "kind": "type-hierarchy",
-      "status": "passed",
-      "durationMs": 8184
+      "status": "skipped",
+      "durationMs": 0
     },
     {
       "id": "verticle-definition",
       "kind": "go-to-definition",
-      "status": "passed",
-      "durationMs": 4226
+      "status": "skipped",
+      "durationMs": 0
     },
     {
       "id": "verticle-references",
       "kind": "find-references",
-      "status": "passed",
-      "durationMs": 3645
+      "status": "skipped",
+      "durationMs": 0
     }
   ]
 }

@@ -4,31 +4,32 @@
   "buildTool": "gradle",
   "repository": "junit-team/junit-examples",
   "ref": "main",
-  "status": "passed",
+  "status": "failed",
   "scenarios": [
     {
       "id": "import",
       "kind": "mbt-import",
-      "status": "passed",
-      "durationMs": 26446
+      "status": "failed",
+      "durationMs": 123086,
+      "error": "Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: [\"Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.47509037563'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy.\"]"
     },
     {
       "id": "test-discovery",
       "kind": "java-test-discovery",
-      "status": "passed",
-      "durationMs": 2076
+      "status": "skipped",
+      "durationMs": 0
     },
     {
       "id": "calculator-definition",
       "kind": "go-to-definition",
-      "status": "passed",
-      "durationMs": 2007
+      "status": "skipped",
+      "durationMs": 0
     },
     {
       "id": "debug-adds-two-numbers",
       "kind": "java-debug-test",
-      "status": "passed",
-      "durationMs": 21856
+      "status": "skipped",
+      "durationMs": 0
     }
   ]
 }

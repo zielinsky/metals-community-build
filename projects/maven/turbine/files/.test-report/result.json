@@ -4,49 +4,50 @@
   "buildTool": "maven",
   "repository": "google/turbine",
   "ref": "main",
-  "status": "passed",
+  "status": "failed",
   "scenarios": [
     {
       "id": "import",
       "kind": "mbt-import",
-      "status": "passed",
-      "durationMs": 17149
+      "status": "failed",
+      "durationMs": 122566,
+      "error": "Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: [\"Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.47509037563'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy.\"]"
     },
     {
       "id": "rename-manifest-dir",
       "kind": "rename-symbol",
-      "status": "passed",
-      "durationMs": 8945
+      "status": "skipped",
+      "durationMs": 0
     },
     {
       "id": "turbine-options-hover",
       "kind": "hover",
-      "status": "passed",
-      "durationMs": 3997
+      "status": "skipped",
+      "durationMs": 0
     },
     {
       "id": "turbine-options-definition",
       "kind": "go-to-definition",
-      "status": "passed",
-      "durationMs": 2362
+      "status": "skipped",
+      "durationMs": 0
     },
     {
       "id": "jdk-symbol-references",
       "kind": "find-references",
-      "status": "passed",
-      "durationMs": 6790
+      "status": "skipped",
+      "durationMs": 0
     },
     {
       "id": "local-variable-highlight",
       "kind": "document-highlight",
-      "status": "passed",
-      "durationMs": 1248
+      "status": "skipped",
+      "durationMs": 0
     },
     {
       "id": "import-missing-symbol",
       "kind": "code-action",
-      "status": "passed",
-      "durationMs": 5354
+      "status": "skipped",
+      "durationMs": 0
     }
   ]
 }

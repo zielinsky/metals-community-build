@@ -14,130 +14,42 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 9611 ms
+Browser ready in 6843 ms
 Launching tests...
   gradle / junit-jupiter-starter-gradle
-[community-build] 2026-12-04T03:02:30.606Z Starting gradle / junit-jupiter-starter-gradle / import
-[community-build] 2026-12-04T03:02:30.609Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle
-[community-build] 2026-12-04T03:02:30.609Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/src/test/java/com/example/project/CalculatorTests.java
-[community-build] 2026-12-04T03:02:31.872Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-04T03:02:32.276Z VS Code opened CalculatorTests.java
-[community-build] 2026-12-04T03:02:32.375Z Captured screenshot: import/001-file-opened.png
-[community-build] 2026-12-04T03:02:32.375Z Waiting for the build server choice notification
-tail: '/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/.metals/metals.log' has appeared;  following new file
-[metals] 2026.12.04 03:02:35 INFO  Started: Metals version 2.0.0-community-build.47255486301 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle' for client Visual Studio Code 1.131.0.
-[metals] 2026.12.04 03:02:35 INFO  Memory monitor started
-[metals] 2026.12.04 03:02:35 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-[metals] 2026.12.04 03:02:36 INFO  mbt-v2: indexing 2 files
-[community-build] 2026-12-04T03:02:36.537Z Notification appeared: New gradle workspace detected. Which build server would you like to use?
-[community-build] 2026-12-04T03:02:36.676Z Captured screenshot: import/002-build-server-prompt.png
-[community-build] 2026-12-04T03:02:36.677Z Clicking notification action: Use MBT
-[community-build] 2026-12-04T03:02:36.829Z Clicked notification action: Use MBT
-[community-build] 2026-12-04T03:02:37.132Z Captured screenshot: import/003-mbt-selected.png
-[community-build] 2026-12-04T03:02:37.132Z Waiting for the VS Code importing status to finish
-[metals] 2026.12.04 03:02:37 INFO  time: mbt-v2 loaded index for 2 files in 1.32s
-[community-build] 2026-12-04T03:02:38.217Z VS Code status bar reports that the project is importing
-[metals] 2026.12.04 03:02:38 INFO  GradleInfoExtractor: Connected to the Gradle daemon
-[metals] 2026.12.04 03:02:38 INFO  GradleInfoExtractor: Setting Java home for the Gradle model builder: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
-[metals] Fetching distribution.
-[metals] Downloading https://services.gradle.org/distributions/gradle-9.9.3-bin.zip
-[metals] ................................................................................................................................
-[metals] 2026.12.04 03:02:41 INFO  GradleInfoExtractor: Setting Java home for the Gradle model builder: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
-[metals] 2026.12.04 03:02:47 INFO  GradleInfoExtractor: Setting Java home for the Gradle model builder: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
-[metals] 2026.12.04 03:02:47 INFO  time: gradle-extractor extract in 10s
-[metals] 2026.12.04 03:02:47 INFO  mbt-import: wrote .metals/mbt.json
-[metals] 2026.12.04 03:02:47 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
-[metals] 2026.12.04 03:02:47 INFO  Connected to Build server: MBT v2.0.0-community-build.47255486301
-[metals] 2026.12.04 03:02:48 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-[metals] 2026.12.04 03:02:56 INFO  time: indexed workspace in 8.73s
-[community-build] 2026-12-04T03:02:56.843Z VS Code status bar reports that the project import finished
-[community-build] 2026-12-04T03:02:56.844Z Loaded MBT model from /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/.metals/mbt.json
-[community-build] 2026-12-04T03:02:56.937Z Captured screenshot: import/004-mbt-imported.png
-[community-build] 2026-12-04T03:02:56.937Z MBT model contains 2 namespaces and 10 dependency modules
-[community-build] 2026-12-04T03:02:56.937Z Verified imported source: src/main/java/com/example/project/Calculator.java via src/main/java
-[community-build] 2026-12-04T03:02:56.937Z Verified imported source: src/test/java/com/example/project/CalculatorTests.java via src/test/java
-[community-build] 2026-12-04T03:02:56.937Z Verified dependency module: org.junit.jupiter:junit-jupiter-api via org.junit.jupiter:junit-jupiter-api:6.1.3
-[community-build] 2026-12-04T03:02:57.051Z Captured screenshot: import/005-import-verified.png
-[community-build] 2026-12-04T03:02:57.051Z Scenario passed: import
-    ✔ import (26447ms)
-[community-build] 2026-12-04T03:02:57.052Z Starting gradle / junit-jupiter-starter-gradle / test-discovery
-[community-build] 2026-12-04T03:02:57.053Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle
-[community-build] 2026-12-04T03:02:57.053Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/src/test/java/com/example/project/CalculatorTests.java
-[community-build] 2026-12-04T03:02:57.106Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-04T03:02:57.170Z VS Code opened CalculatorTests.java
-[community-build] 2026-12-04T03:02:57.261Z Captured screenshot: test-discovery/001-file-opened.png
-[community-build] 2026-12-04T03:02:57.261Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-04T03:02:57.336Z Captured screenshot: test-discovery/002-mbt-session-reused.png
-[metals] 2026.12.04 03:02:57 INFO  time: indexed workspace in 0.91s
-[community-build] 2026-12-04T03:02:58.234Z Waiting for VS Code to discover test: addsTwoNumbers
-[community-build] 2026-12-04T03:02:59.060Z VS Code discovered test: addsTwoNumbers
-[community-build] 2026-12-04T03:02:59.128Z Captured screenshot: test-discovery/003-test-run-button-discovered.png
-[community-build] 2026-12-04T03:02:59.128Z Scenario passed: test-discovery
-    ✔ test-discovery (2077ms)
-[community-build] 2026-12-04T03:02:59.129Z Starting gradle / junit-jupiter-starter-gradle / calculator-definition
-[community-build] 2026-12-04T03:02:59.129Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle
-[community-build] 2026-12-04T03:02:59.129Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/src/test/java/com/example/project/CalculatorTests.java
-[community-build] 2026-12-04T03:02:59.151Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-04T03:02:59.199Z VS Code opened CalculatorTests.java
-[community-build] 2026-12-04T03:02:59.282Z Captured screenshot: calculator-definition/001-file-opened.png
-[community-build] 2026-12-04T03:02:59.282Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-04T03:02:59.365Z Captured screenshot: calculator-definition/002-mbt-session-reused.png
-[community-build] 2026-12-04T03:02:59.933Z Captured screenshot: calculator-definition/003-definition-symbol-selected.png
-[community-build] 2026-12-04T03:02:59.933Z Go to Definition: Calculator
-[community-build] 2026-12-04T03:03:01.136Z Captured screenshot: calculator-definition/004-definition-verified.png
-    ✔ calculator-definition (2007ms)
-[community-build] 2026-12-04T03:03:01.137Z Starting gradle / junit-jupiter-starter-gradle / debug-adds-two-numbers
-[community-build] 2026-12-04T03:03:01.137Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle
-[community-build] 2026-12-04T03:03:01.137Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/src/test/java/com/example/project/CalculatorTests.java
-[community-build] 2026-12-04T03:03:01.161Z Opening CalculatorTests.java in the existing VS Code session
-[community-build] 2026-12-04T03:03:01.652Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-04T03:03:01.744Z VS Code opened CalculatorTests.java
-[community-build] 2026-12-04T03:03:01.848Z Captured screenshot: debug-adds-two-numbers/001-file-opened.png
-[community-build] 2026-12-04T03:03:01.848Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-04T03:03:01.952Z Captured screenshot: debug-adds-two-numbers/002-mbt-session-reused.png
-[community-build] 2026-12-04T03:03:02.821Z Added breakpoint at line 25
-[community-build] 2026-12-04T03:03:02.880Z Captured screenshot: debug-adds-two-numbers/003-breakpoint-added.png
-[community-build] 2026-12-04T03:03:04.109Z Launching debug test from gutter: addsTwoNumbers
-[metals] 2026.12.04 03:03:04 INFO  MBT compile via gradle: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/gradlew
-[metals] 2026.12.04 03:03:05 INFO  > Task :compileJava
-[metals] 2026.12.04 03:03:05 INFO  > Task :processResources NO-SOURCE
-[metals] 2026.12.04 03:03:05 INFO  > Task :classes
-[metals] 2026.12.04 03:03:05 INFO  > Task :compileTestJava
-[metals] 2026.12.04 03:03:05 INFO  > Task :processTestResources NO-SOURCE
-[metals] 2026.12.04 03:03:05 INFO  > Task :testClasses
-[metals] 2026.12.04 03:03:05 INFO  gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1796353384652.json
-[metals] 2026.12.04 03:03:05 INFO  
-[metals] 2026.12.04 03:03:05 INFO  BUILD SUCCESSFUL in 1s
-[metals] 2026.12.04 03:03:05 INFO  2 actionable tasks: 2 executed
-[metals] 2026.12.04 03:03:05 INFO  Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.9.3/userguide/configuration_cache_enabling.html
-[metals] 2026.12.04 03:03:05 WARN  MBT does not support `buildTarget/jvmRunEnvironment`, unable to fetch run environment.
-[metals] 2026.12.04 03:03:05 INFO  Tracing is disabled for protocol dap-server. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/.metals/dap-server.trace.json or /home/runner/.cache/metals/dap-server.trace.json
-[metals] 2026.12.04 03:03:05 INFO  Tracing is disabled for protocol dap-client. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/.metals/dap-client.trace.json or /home/runner/.cache/metals/dap-client.trace.json
-[metals] 2026.12.04 03:03:05 INFO  Starting debug proxy for [com.example.project.CalculatorTests(addsTwoNumbers())]
-[metals] 2026.12.04 03:03:05 INFO  MBT test debug session via gradle (forked): /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/gradlew
-[metals] 2026.12.04 03:03:05 INFO  Loaded expression compiler in 314 milliseconds
-[metals] 2026.12.04 03:03:15 INFO  Loaded all sources and classes in 10 seconds
-[metals] 2026.12.04 03:03:15 INFO  Initialized Scala 3 decoder in 2 milliseconds
-[metals] 2026.12.04 03:03:15 INFO  Trying to attach to remote debuggee VM localhost:40743 .
-[metals] 2026.12.04 03:03:15 INFO  Attaching to debuggee VM succeeded.
-[community-build] 2026-12-04T03:03:16.968Z Debugger stopped at line 25
-[community-build] 2026-12-04T03:03:17.045Z Captured screenshot: debug-adds-two-numbers/004-breakpoint-hit.png
-[community-build] 2026-12-04T03:03:17.081Z Continued the debug session
-[metals] 2026.12.04 03:03:17 INFO  Closing debug server tcp://0.0.0.0:38035
-[metals] 2026.12.04 03:03:17 INFO  Canceling debug proxy for [com.example.project.CalculatorTests(addsTwoNumbers())]
-[community-build] 2026-12-04T03:03:17.722Z Debug console reports a passed test run: /\b[1-9]\d* (?:tests? |suites? )?passed\b/i
-[community-build] 2026-12-04T03:03:17.722Z Debug test finished successfully: addsTwoNumbers
-[community-build] 2026-12-04T03:03:17.813Z Captured screenshot: debug-adds-two-numbers/005-debug-test-finished.png
-[community-build] 2026-12-04T03:03:22.993Z Scenario passed: debug-adds-two-numbers
-    ✔ debug-adds-two-numbers (21856ms)
+[community-build] 2026-12-05T10:27:40.709Z Starting gradle / junit-jupiter-starter-gradle / import
+[community-build] 2026-12-05T10:27:40.710Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle
+[community-build] 2026-12-05T10:27:40.710Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/src/test/java/com/example/project/CalculatorTests.java
+[community-build] 2026-12-05T10:27:42.585Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-05T10:27:43.594Z VS Code opened CalculatorTests.java
+[community-build] 2026-12-05T10:27:43.695Z Captured screenshot: import/001-file-opened.png
+[community-build] 2026-12-05T10:27:43.695Z Waiting for the build server choice notification
+[community-build] 2026-12-05T10:29:43.795Z Captured screenshot: import/002-failure.png
+    1) import
+[community-build] 2026-12-05T10:29:43.878Z Skipping test-discovery: required scenario 'import' failed
+    - test-discovery
+[community-build] 2026-12-05T10:29:43.960Z Skipping calculator-definition: required scenario 'import' failed
+    - calculator-definition
+[community-build] 2026-12-05T10:29:44.044Z Skipping debug-adds-two-numbers: required scenario 'import' failed
+    - debug-adds-two-numbers
 
 Shutting down the browser
-[metals] 2026.12.04 03:03:23 INFO  Shutting down server
-[metals] 2026.12.04 03:03:23 INFO  Memory monitor stopped
-[metals] 2026.12.04 03:03:23 INFO  shutting down Metals
-[metals] 2026.12.04 03:03:23 INFO  Shut down connection with build server.
-[metals] 2026.12.04 03:03:23 INFO  Exiting server
 
-  4 passing (1m)
+  0 passing (2m)
+  3 pending
+  1 failing
 
-Verified 17 scenario screenshots
+  1) gradle / junit-jupiter-starter-gradle
+       import:
+     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.47509037563'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
+      at waitForNotification (out/src/test-support.js:136:11)
+      at async importMbt (out/src/test-support.js:272:31)
+      at async testMbtImport (out/src/mbt-import.test.js:44:22)
+      at async /home/runner/work/metals-community-build/metals-community-build/out/src/community-build.test.js:57:29
+      at async executeScenario (out/src/test-support.js:92:9)
+      at async Context.<anonymous> (out/src/community-build.test.js:29:17)
+
+
+
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261205T102733
+[0m

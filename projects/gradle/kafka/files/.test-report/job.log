@@ -14,122 +14,42 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 12356 ms
+Browser ready in 7213 ms
 Launching tests...
   gradle / kafka
-[community-build] 2026-12-04T03:02:23.141Z Starting gradle / kafka / import-test-fixtures
-[community-build] 2026-12-04T03:02:23.141Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-04T03:02:23.141Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/clients/src/testFixtures/java/org/apache/kafka/test/TestUtils.java
-[community-build] 2026-12-04T03:02:24.410Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-04T03:02:24.951Z VS Code opened TestUtils.java
-[community-build] 2026-12-04T03:02:25.231Z Captured screenshot: import-test-fixtures/001-file-opened.png
-[community-build] 2026-12-04T03:02:25.232Z Waiting for the build server choice notification
-tail: '/home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/metals.log' has appeared;  following new file
-[metals] 2026.12.04 03:02:28 INFO  Started: Metals version 2.0.0-community-build.47255486301 in folders '/home/runner/work/metals-community-build/metals-community-build/workspaces/project' for client Visual Studio Code 1.131.0.
-[metals] 2026.12.04 03:02:28 INFO  Memory monitor started
-[metals] 2026.12.04 03:02:28 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-[community-build] 2026-12-04T03:02:29.518Z Notification appeared: New gradle workspace detected. Which build server would you like to use?
-[community-build] 2026-12-04T03:02:29.731Z Captured screenshot: import-test-fixtures/002-build-server-prompt.png
-[community-build] 2026-12-04T03:02:29.734Z Clicking notification action: Use MBT
-[metals] 2026.12.04 03:02:29 INFO  mbt-v2: indexing 6581 files
-[community-build] 2026-12-04T03:02:30.087Z Clicked notification action: Use MBT
-[community-build] 2026-12-04T03:02:30.665Z Captured screenshot: import-test-fixtures/003-mbt-selected.png
-[community-build] 2026-12-04T03:02:30.666Z Waiting for the VS Code importing status to finish
-[community-build] 2026-12-04T03:02:31.441Z VS Code status bar reports that the project is importing
-[metals] 2026.12.04 03:02:32 INFO  GradleInfoExtractor: Connected to the Gradle daemon
-[metals] 2026.12.04 03:02:32 INFO  GradleInfoExtractor: Setting Java home for the Gradle model builder: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
-[metals] Fetching distribution.
-[metals] Downloading https://services.gradle.org/distributions/gradle-9.9.3-bin.zip
-[metals] ................................................................................................................................
-[metals] 2026.12.04 03:02:42 INFO  GradleInfoExtractor: Setting Java home for the Gradle model builder: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
-[metals] 2026.12.04 03:02:45 INFO  time: mbt-v2 loaded index for 6581 files in 15s
-[metals] 2026.12.04 03:03:11 INFO  GradleInfoExtractor: Setting Java home for the Gradle model builder: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
-[metals] 2026.12.04 03:03:11 INFO  GradleInfoExtractor: Setting Java home for the Gradle model builder: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/21.0.13-2/x64
-[metals] Fetching distribution.
-[metals] Downloading https://services.gradle.org/distributions/gradle-9.5.1-bin.zip
-[metals] .....................................................................................................................................
-[metals] 2026.12.04 03:03:23 INFO  time: gradle-extractor extract in 53s
-[metals] 2026.12.04 03:03:23 INFO  mbt-import: wrote .metals/mbt.json
-[metals] 2026.12.04 03:03:23 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/bsp.trace.json or /home/runner/.cache/metals/bsp.trace.json
-[metals] 2026.12.04 03:03:23 INFO  Connected to Build server: MBT v2.0.0-community-build.47255486301
-[metals] 2026.12.04 03:03:37 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
-[metals] 2026.12.04 03:03:45 INFO  time: indexed workspace in 21s
-[community-build] 2026-12-04T03:03:46.477Z VS Code status bar reports that the project import finished
-[community-build] 2026-12-04T03:03:46.479Z Loaded MBT model from /home/runner/work/metals-community-build/metals-community-build/workspaces/project/.metals/mbt.json
-[community-build] 2026-12-04T03:03:46.727Z Captured screenshot: import-test-fixtures/004-mbt-imported.png
-[community-build] 2026-12-04T03:03:46.733Z MBT model contains 158 namespaces and 477 dependency modules
-[community-build] 2026-12-04T03:03:46.733Z Verified imported source: clients/src/testFixtures/java/org/apache/kafka/test/TestUtils.java via clients/src/testFixtures/java
-[community-build] 2026-12-04T03:03:46.734Z Verified imported source: core/src/test/scala/integration/kafka/api/SaslSslAdminIntegrationTest.scala via core/src/test/scala
-[community-build] 2026-12-04T03:03:46.739Z Verified dependency module: org.junit.jupiter:junit-jupiter-api via org.junit.jupiter:junit-jupiter-api:5.14.4
-[community-build] 2026-12-04T03:03:46.973Z Captured screenshot: import-test-fixtures/005-import-verified.png
-[community-build] 2026-12-04T03:03:46.973Z Scenario passed: import-test-fixtures
-    ✔ import-test-fixtures (83833ms)
-[community-build] 2026-12-04T03:03:46.975Z Starting gradle / kafka / test-fixtures-target
-[community-build] 2026-12-04T03:03:46.975Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-04T03:03:46.975Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/clients/src/testFixtures/java/org/apache/kafka/common/network/NetworkTestUtils.java
-[community-build] 2026-12-04T03:03:47.096Z Opening NetworkTestUtils.java in the existing VS Code session
-[community-build] 2026-12-04T03:03:49.141Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-04T03:03:49.287Z VS Code opened NetworkTestUtils.java
-[community-build] 2026-12-04T03:03:49.511Z Captured screenshot: test-fixtures-target/001-file-opened.png
-[community-build] 2026-12-04T03:03:49.511Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-04T03:03:49.697Z Captured screenshot: test-fixtures-target/002-mbt-session-reused.png
-[metals] 2026.12.04 03:03:52 WARN  JavaMetalsGlobal: no tree path found for file:///home/runner/work/metals-community-build/metals-community-build/workspaces/project/clients/src/testFixtures/java/org/apache/kafka/common/network/NetworkTestUtils.java
-[community-build] 2026-12-04T03:03:57.991Z Status bar reports a build target for NetworkTestUtils.java: ["remote"," trunk* project (Git) - trunk*, Checkout Branch/Tag...","project (Git) - Synchronize Changes"," 0 \n 0 No Problems"," Outlining: 1s Outlining: 1s","Notifications","MBT  MBT  link, Metals is connected to the build server (MBT).","clients:testFixtures \n  clients:testFixtures  check, No errors for the build target.\nPress to open doctor.","Copilot status","Java Java","Editor Language Status: $(copilot) No inline suggestion available, Inline suggestions","LF LF","UTF-8 UTF-8","Spaces: 4 Spaces: 4","Ln 28, Col 40 (39 selected) Ln 28, Col 40 (39 selected)"," Lucy Liu (34 minutes ago) git-commit  Lucy Liu (34 minutes ago)"]
-[metals] Dec 04, 2026 3:03:58 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
-[metals] INFO: Unsupported notification method: $/setTrace
-[metals] Dec 04, 2026 3:03:59 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
-[metals] INFO: Unsupported notification method: $/setTrace
-[metals] 2026.12.04 03:04:00 INFO  time: indexed workspace in 14s
-[community-build] 2026-12-04T03:04:00.297Z Verified that NetworkTestUtils.java has no error diagnostics
-[community-build] 2026-12-04T03:04:00.488Z Captured screenshot: test-fixtures-target/003-imports-resolved.png
-[community-build] 2026-12-04T03:04:00.646Z Scenario passed: test-fixtures-target
-    ✔ test-fixtures-target (13671ms)
-[community-build] 2026-12-04T03:04:00.647Z Starting gradle / kafka / scala-to-java-definition
-[community-build] 2026-12-04T03:04:00.647Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-04T03:04:00.647Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/core/src/test/scala/integration/kafka/api/SaslSslAdminIntegrationTest.scala
-[community-build] 2026-12-04T03:04:00.714Z Opening SaslSslAdminIntegrationTest.scala in the existing VS Code session
-[community-build] 2026-12-04T03:04:01.788Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-04T03:04:01.920Z VS Code opened SaslSslAdminIntegrationTest.scala
-[community-build] 2026-12-04T03:04:02.123Z Captured screenshot: scala-to-java-definition/001-file-opened.png
-[community-build] 2026-12-04T03:04:02.123Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-04T03:04:02.295Z Captured screenshot: scala-to-java-definition/002-mbt-session-reused.png
-[community-build] 2026-12-04T03:04:03.811Z Captured screenshot: scala-to-java-definition/003-definition-symbol-selected.png
-[community-build] 2026-12-04T03:04:03.811Z Go to Definition: assertFutureThrows
-[metals] 2026.12.04 03:04:04 INFO  time: semanticdb:textDocument:typeCheck in 1.823 s
-[metals] 2026.12.04 03:04:04 INFO  time: semanticdb:testDocument:toTextDocument in 572.2 ms
-[community-build] 2026-12-04T03:04:07.850Z Captured screenshot: scala-to-java-definition/004-definition-verified.png
-    ✔ scala-to-java-definition (7205ms)
-[community-build] 2026-12-04T03:04:07.851Z Starting gradle / kafka / auto-import-into-renamed-group
-[community-build] 2026-12-04T03:04:07.851Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-04T03:04:07.851Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/core/src/test/scala/integration/kafka/api/SaslSslAdminIntegrationTest.scala
-[community-build] 2026-12-04T03:04:07.902Z Opening SaslSslAdminIntegrationTest.scala in the existing VS Code session
-[metals] 2026.12.04 03:04:08 INFO  time: semanticdb:testDocument:toTextDocument in 406.4 ms
-[community-build] 2026-12-04T03:04:09.048Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-04T03:04:09.209Z VS Code opened SaslSslAdminIntegrationTest.scala
-[community-build] 2026-12-04T03:04:09.361Z Captured screenshot: auto-import-into-renamed-group/001-file-opened.png
-[community-build] 2026-12-04T03:04:09.362Z Reusing the existing VS Code, Metals and MBT session
-[community-build] 2026-12-04T03:04:09.505Z Captured screenshot: auto-import-into-renamed-group/002-mbt-session-reused.png
-[community-build] 2026-12-04T03:04:11.038Z Replaced 'val clusterResourcePattern = new ResourcePattern(ResourceType.CLUSTER, Resource.CLUSTER_NAME, PatternType.LITERAL)' with 'val clusterResourcePattern = new ResourcePattern(ResourceType.CLUSTER, Resource.CLUSTER_NAME, PatternType.LITERAL); val unresolvedAuthInfo: AuthorizerServerInfo = null' and saved
-[community-build] 2026-12-04T03:04:12.156Z Captured screenshot: auto-import-into-renamed-group/003-code-action-symbol-selected.png
-[community-build] 2026-12-04T03:04:12.817Z Captured screenshot: auto-import-into-renamed-group/004-code-action-listed.png
-[community-build] 2026-12-04T03:04:13.339Z Selecting code action: Import 'AuthorizerServerInfo' from package 'org.apache.kafka.server.authorizer'
-[community-build] 2026-12-04T03:04:14.431Z Code action 'Import 'AuthorizerServerInfo' from package 'org.apache.kafka.server.authorizer'' inserted 'import org.apache.kafka.server.authorizer.{Authorizer => JAuthorizer, AuthorizerServerInfo}'
-[community-build] 2026-12-04T03:04:14.541Z Captured screenshot: auto-import-into-renamed-group/005-code-action-verified.png
-[community-build] Could not revert the editor after restoring /home/runner/work/metals-community-build/metals-community-build/workspaces/project/core/src/test/scala/integration/kafka/api/SaslSslAdminIntegrationTest.scala: TimeoutError: timeout: Timed out receiving message from renderer: 300.000
-  (Session info: chrome=148.0.7778.280)
-    ✔ auto-import-into-renamed-group (907507ms)
+[community-build] 2026-12-05T10:27:48.203Z Starting gradle / kafka / import-test-fixtures
+[community-build] 2026-12-05T10:27:48.203Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-05T10:27:48.203Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/clients/src/testFixtures/java/org/apache/kafka/test/TestUtils.java
+[community-build] 2026-12-05T10:27:49.836Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-05T10:27:50.832Z VS Code opened TestUtils.java
+[community-build] 2026-12-05T10:27:51.091Z Captured screenshot: import-test-fixtures/001-file-opened.png
+[community-build] 2026-12-05T10:27:51.092Z Waiting for the build server choice notification
+[community-build] 2026-12-05T10:29:51.611Z Captured screenshot: import-test-fixtures/002-failure.png
+    1) import-test-fixtures
+[community-build] 2026-12-05T10:29:51.710Z Skipping test-fixtures-target: required scenario 'import-test-fixtures' failed
+    - test-fixtures-target
+[community-build] 2026-12-05T10:29:51.794Z Skipping scala-to-java-definition: required scenario 'import-test-fixtures' failed
+    - scala-to-java-definition
+[community-build] 2026-12-05T10:29:51.893Z Skipping auto-import-into-renamed-group: required scenario 'import-test-fixtures' failed
+    - auto-import-into-renamed-group
 
-  1) "after all" hook in "{root}"
+Shutting down the browser
 
-  4 passing (20m)
+  0 passing (2m)
+  3 pending
   1 failing
 
-  1) "after all" hook in "{root}":
-     Error: Timeout of 180000ms exceeded. For async tests and hooks, ensure "done()" is called; if returning a Promise, ensure it resolves.
-      at listOnTimeout (node:internal/timers:685:17)
-      at process.processTimers (node:internal/timers:618:7)
+  1) gradle / kafka
+       import-test-fixtures:
+     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.47509037563'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
+      at waitForNotification (out/src/test-support.js:136:11)
+      at async importMbt (out/src/test-support.js:272:31)
+      at async testMbtImport (out/src/mbt-import.test.js:44:22)
+      at async /home/runner/work/metals-community-build/metals-community-build/out/src/community-build.test.js:57:29
+      at async executeScenario (out/src/test-support.js:92:9)
+      at async Context.<anonymous> (out/src/community-build.test.js:29:17)
 
 
 
-[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261204T030210
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261205T102740
 [0m

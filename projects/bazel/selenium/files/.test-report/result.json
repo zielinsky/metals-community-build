@@ -9,21 +9,21 @@
     {
       "id": "import-each-build-target",
       "kind": "mbt-import",
-      "status": "passed",
-      "durationMs": 240138
+      "status": "failed",
+      "durationMs": 123479,
+      "error": "Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: [\"Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.47509037563'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy.\"]"
     },
     {
       "id": "test-discovery",
       "kind": "java-test-discovery",
-      "status": "passed",
-      "durationMs": 5122
+      "status": "skipped",
+      "durationMs": 0
     },
     {
       "id": "debug-json-test",
       "kind": "java-debug-test",
-      "status": "failed",
-      "durationMs": 1701,
-      "error": "Could not add breakpoint at line 60"
+      "status": "skipped",
+      "durationMs": 0
     }
   ]
 }
