@@ -14,19 +14,19 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 5597 ms
+Browser ready in 2553 ms
 Launching tests...
   gradle / spring-boot
-[community-build] 2026-12-06T10:08:30.395Z Starting gradle / spring-boot / import-reactive-oauth2-client
-[community-build] 2026-12-06T10:08:30.395Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-06T10:08:30.395Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/smoke-test/spring-boot-smoke-test-reactive-oauth2-client/src/main/java/smoketest/oauth2/client/SampleReactiveOAuth2ClientApplication.java
-[community-build] 2026-12-06T10:08:32.301Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-06T10:08:34.084Z VS Code opened SampleReactiveOAuth2ClientApplication.java
-[community-build] 2026-12-06T10:08:34.230Z Captured screenshot: import-reactive-oauth2-client/001-file-opened.png
-[community-build] 2026-12-06T10:08:34.231Z Waiting for the build server choice notification
-[community-build] 2026-12-06T10:10:34.440Z Captured screenshot: import-reactive-oauth2-client/002-failure.png
+[community-build] 2026-12-07T11:15:58.603Z Starting gradle / spring-boot / import-reactive-oauth2-client
+[community-build] 2026-12-07T11:15:58.603Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-07T11:15:58.603Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/smoke-test/spring-boot-smoke-test-reactive-oauth2-client/src/main/java/smoketest/oauth2/client/SampleReactiveOAuth2ClientApplication.java
+[community-build] 2026-12-07T11:16:00.078Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-07T11:16:00.871Z VS Code opened SampleReactiveOAuth2ClientApplication.java
+[community-build] 2026-12-07T11:16:01.084Z Captured screenshot: import-reactive-oauth2-client/001-file-opened.png
+[community-build] 2026-12-07T11:16:01.084Z Waiting for the build server choice notification
+[community-build] 2026-12-07T11:18:01.283Z Captured screenshot: import-reactive-oauth2-client/002-failure.png
     1) import-reactive-oauth2-client
-[community-build] 2026-12-06T10:10:34.539Z Skipping run-reactive-oauth2-client: required scenario 'import-reactive-oauth2-client' failed
+[community-build] 2026-12-07T11:18:01.366Z Skipping run-reactive-oauth2-client: required scenario 'import-reactive-oauth2-client' failed
     - run-reactive-oauth2-client
 
 Shutting down the browser
@@ -37,7 +37,7 @@ Shutting down the browser
 
   1) gradle / spring-boot
        import-reactive-oauth2-client:
-     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.47636336409'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
+     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.47807366999'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
       at waitForNotification (out/src/test-support.js:136:11)
       at async importMbt (out/src/test-support.js:272:31)
       at async testMbtImport (out/src/mbt-import.test.js:44:22)
@@ -47,5 +47,5 @@ Shutting down the browser
 
 
 
-[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261206T100824
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261207T111556
 [0m
