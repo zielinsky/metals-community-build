@@ -14,41 +14,49 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 9053 ms
+Browser ready in 3138 ms
 Launching tests...
   maven / turbine
-[community-build] 2026-12-09T14:32:24.897Z Starting maven / turbine / import
-[community-build] 2026-12-09T14:32:24.897Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-09T14:32:24.898Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/java/com/google/turbine/main/Main.java
-[community-build] 2026-12-09T14:32:26.775Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-09T14:32:28.020Z VS Code opened Main.java
-[community-build] 2026-12-09T14:32:28.202Z Captured screenshot: import/001-file-opened.png
-[community-build] 2026-12-09T14:32:28.202Z Waiting for the build server choice notification
-[community-build] 2026-12-09T14:34:28.476Z Captured screenshot: import/002-failure.png
+[community-build] 2026-12-10T16:39:28.794Z Starting maven / turbine / import
+[community-build] 2026-12-10T16:39:28.796Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-10T16:39:28.796Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/java/com/google/turbine/main/Main.java
+[community-build] 2026-12-10T16:39:30.298Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-10T16:39:31.578Z VS Code opened Main.java
+[community-build] 2026-12-10T16:39:31.733Z Captured screenshot: import/001-file-opened.png
+[community-build] 2026-12-10T16:39:31.733Z Waiting for the build server choice notification
+[community-build] 2026-12-10T16:39:38.449Z Captured screenshot: import/002-failure.png
     1) import
-[community-build] 2026-12-09T14:34:28.592Z Skipping rename-manifest-dir: required scenario 'import' failed
+[community-build] 2026-12-10T16:39:38.541Z Skipping rename-manifest-dir: required scenario 'import' failed
     - rename-manifest-dir
-[community-build] 2026-12-09T14:34:28.691Z Skipping turbine-options-hover: required scenario 'import' failed
+[community-build] 2026-12-10T16:39:38.633Z Skipping turbine-options-hover: required scenario 'import' failed
     - turbine-options-hover
-[community-build] 2026-12-09T14:34:28.791Z Skipping turbine-options-definition: required scenario 'import' failed
+[community-build] 2026-12-10T16:39:38.727Z Skipping turbine-options-definition: required scenario 'import' failed
     - turbine-options-definition
-[community-build] 2026-12-09T14:34:28.891Z Skipping jdk-symbol-references: required scenario 'import' failed
+[community-build] 2026-12-10T16:39:38.807Z Skipping jdk-symbol-references: required scenario 'import' failed
     - jdk-symbol-references
-[community-build] 2026-12-09T14:34:29.009Z Skipping local-variable-highlight: required scenario 'import' failed
+[community-build] 2026-12-10T16:39:38.889Z Skipping local-variable-highlight: required scenario 'import' failed
     - local-variable-highlight
-[community-build] 2026-12-09T14:34:29.108Z Skipping import-missing-symbol: required scenario 'import' failed
+[community-build] 2026-12-10T16:39:38.972Z Skipping import-missing-symbol: required scenario 'import' failed
     - import-missing-symbol
 
 Shutting down the browser
 
-  0 passing (2m)
+  0 passing (14s)
   6 pending
   1 failing
 
   1) maven / turbine
        import:
-     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.48324301503'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
-      at waitForNotification (out/src/test-support.js:136:11)
+     StaleElementReferenceError: stale element reference: stale element not found in the current frame
+  (Session info: chrome=148.0.7778.280)
+      at Object.throwDecodedError (node_modules/selenium-webdriver/lib/error.js:523:15)
+      at parseHttpResponse (node_modules/selenium-webdriver/lib/http.js:527:13)
+      at Executor.execute (node_modules/selenium-webdriver/lib/http.js:459:28)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Driver.execute (node_modules/selenium-webdriver/lib/webdriver.js:745:17)
+      at async StandaloneNotification.getMessage (node_modules/@redhat-developer/page-objects/out/components/workbench/Notification.js:43:23)
+      at async Promise.all (index 1)
+      at async waitForNotification (out/src/test-support.js:128:27)
       at async importMbt (out/src/test-support.js:272:31)
       at async testMbtImport (out/src/mbt-import.test.js:44:22)
       at async /home/runner/work/metals-community-build/metals-community-build/out/src/community-build.test.js:57:29
@@ -57,5 +65,5 @@ Shutting down the browser
 
 
 
-[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261209T143215
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261210T163925
 [0m
