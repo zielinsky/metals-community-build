@@ -14,35 +14,43 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 8014 ms
+Browser ready in 3536 ms
 Launching tests...
   maven / junit-jupiter-starter-maven
-[community-build] 2026-12-10T16:39:39.503Z Starting maven / junit-jupiter-starter-maven / import
-[community-build] 2026-12-10T16:39:39.503Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven
-[community-build] 2026-12-10T16:39:39.504Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/test/java/com/example/project/CalculatorTests.java
-[community-build] 2026-12-10T16:39:41.246Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-10T16:39:41.815Z VS Code opened CalculatorTests.java
-[community-build] 2026-12-10T16:39:41.947Z Captured screenshot: import/001-file-opened.png
-[community-build] 2026-12-10T16:39:41.948Z Waiting for the build server choice notification
-[community-build] 2026-12-10T16:41:42.249Z Captured screenshot: import/002-failure.png
+[community-build] 2026-12-11T17:53:31.588Z Starting maven / junit-jupiter-starter-maven / import
+[community-build] 2026-12-11T17:53:31.589Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven
+[community-build] 2026-12-11T17:53:31.589Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-maven/src/test/java/com/example/project/CalculatorTests.java
+[community-build] 2026-12-11T17:53:33.377Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-11T17:53:35.990Z VS Code opened CalculatorTests.java
+[community-build] 2026-12-11T17:53:36.135Z Captured screenshot: import/001-file-opened.png
+[community-build] 2026-12-11T17:53:36.136Z Waiting for the build server choice notification
+[community-build] 2026-12-11T17:53:44.938Z Captured screenshot: import/002-failure.png
     1) import
-[community-build] 2026-12-10T16:41:42.332Z Skipping test-discovery: required scenario 'import' failed
+[community-build] 2026-12-11T17:53:45.020Z Skipping test-discovery: required scenario 'import' failed
     - test-discovery
-[community-build] 2026-12-10T16:41:42.416Z Skipping calculator-definition: required scenario 'import' failed
+[community-build] 2026-12-11T17:53:45.103Z Skipping calculator-definition: required scenario 'import' failed
     - calculator-definition
-[community-build] 2026-12-10T16:41:42.500Z Skipping debug-adds-two-numbers: required scenario 'import' failed
+[community-build] 2026-12-11T17:53:45.187Z Skipping debug-adds-two-numbers: required scenario 'import' failed
     - debug-adds-two-numbers
 
 Shutting down the browser
 
-  0 passing (2m)
+  0 passing (17s)
   3 pending
   1 failing
 
   1) maven / junit-jupiter-starter-maven
        import:
-     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.48594333365'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
-      at waitForNotification (out/src/test-support.js:136:11)
+     StaleElementReferenceError: stale element reference: stale element not found in the current frame
+  (Session info: chrome=148.0.7778.280)
+      at Object.throwDecodedError (node_modules/selenium-webdriver/lib/error.js:523:15)
+      at parseHttpResponse (node_modules/selenium-webdriver/lib/http.js:527:13)
+      at Executor.execute (node_modules/selenium-webdriver/lib/http.js:459:28)
+      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
+      at async Driver.execute (node_modules/selenium-webdriver/lib/webdriver.js:745:17)
+      at async StandaloneNotification.getMessage (node_modules/@redhat-developer/page-objects/out/components/workbench/Notification.js:43:23)
+      at async Promise.all (index 1)
+      at async waitForNotification (out/src/test-support.js:128:27)
       at async importMbt (out/src/test-support.js:272:31)
       at async testMbtImport (out/src/mbt-import.test.js:44:22)
       at async /home/runner/work/metals-community-build/metals-community-build/out/src/community-build.test.js:57:29
@@ -51,5 +59,5 @@ Shutting down the browser
 
 
 
-[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261210T163931
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261211T175328
 [0m
