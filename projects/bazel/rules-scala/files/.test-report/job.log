@@ -14,19 +14,19 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 9200 ms
+Browser ready in 11861 ms
 Launching tests...
   bazel / rules-scala
-[community-build] 2026-12-11T17:53:58.928Z Starting bazel / rules-scala / import-encoded-target-names
-[community-build] 2026-12-11T17:53:58.930Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-11T17:53:58.930Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/test/coverage_filename_encoding/A1.scala
-[community-build] 2026-12-11T17:54:00.178Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-11T17:54:00.628Z VS Code opened A1.scala
-[community-build] 2026-12-11T17:54:00.721Z Captured screenshot: import-encoded-target-names/001-file-opened.png
-[community-build] 2026-12-11T17:54:00.721Z Waiting for the build server choice notification
-[community-build] 2026-12-11T17:56:00.952Z Captured screenshot: import-encoded-target-names/002-failure.png
+[community-build] 2026-12-12T16:46:11.214Z Starting bazel / rules-scala / import-encoded-target-names
+[community-build] 2026-12-12T16:46:11.214Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-12T16:46:11.214Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/test/coverage_filename_encoding/A1.scala
+[community-build] 2026-12-12T16:46:12.491Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-12T16:46:13.014Z VS Code opened A1.scala
+[community-build] 2026-12-12T16:46:13.078Z Captured screenshot: import-encoded-target-names/001-file-opened.png
+[community-build] 2026-12-12T16:46:13.079Z Waiting for the build server choice notification
+[community-build] 2026-12-12T16:48:13.517Z Captured screenshot: import-encoded-target-names/002-failure.png
     1) import-encoded-target-names
-[community-build] 2026-12-11T17:56:01.017Z Skipping encoded-target-definition: required scenario 'import-encoded-target-names' failed
+[community-build] 2026-12-12T16:48:13.585Z Skipping encoded-target-definition: required scenario 'import-encoded-target-names' failed
     - encoded-target-definition
 
 Shutting down the browser
@@ -37,7 +37,7 @@ Shutting down the browser
 
   1) bazel / rules-scala
        import-encoded-target-names:
-     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.48840444977'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
+     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.48999085626'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
       at waitForNotification (out/src/test-support.js:136:11)
       at async importMbt (out/src/test-support.js:272:31)
       at async testMbtImport (out/src/mbt-import.test.js:44:22)
@@ -47,5 +47,5 @@ Shutting down the browser
 
 
 
-[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261211T175349
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261212T164559
 [0m

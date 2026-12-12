@@ -14,21 +14,21 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 9162 ms
+Browser ready in 10136 ms
 Launching tests...
   gradle / elasticsearch
-[community-build] 2026-12-11T17:54:28.248Z Starting gradle / elasticsearch / import-included-builds
-[community-build] 2026-12-11T17:54:28.248Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-11T17:54:28.248Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/build-tools-internal/src/test/java/org/elasticsearch/gradle/internal/EmptyDirTaskTests.java
-[community-build] 2026-12-11T17:54:29.555Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-11T17:54:30.319Z VS Code opened EmptyDirTaskTests.java
-[community-build] 2026-12-11T17:54:30.459Z Captured screenshot: import-included-builds/001-file-opened.png
-[community-build] 2026-12-11T17:54:30.459Z Waiting for the build server choice notification
-[community-build] 2026-12-11T17:56:30.672Z Captured screenshot: import-included-builds/002-failure.png
+[community-build] 2026-12-12T16:48:58.209Z Starting gradle / elasticsearch / import-included-builds
+[community-build] 2026-12-12T16:48:58.210Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-12T16:48:58.210Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/build-tools-internal/src/test/java/org/elasticsearch/gradle/internal/EmptyDirTaskTests.java
+[community-build] 2026-12-12T16:49:00.063Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-12T16:49:01.750Z VS Code opened EmptyDirTaskTests.java
+[community-build] 2026-12-12T16:49:01.929Z Captured screenshot: import-included-builds/001-file-opened.png
+[community-build] 2026-12-12T16:49:01.930Z Waiting for the build server choice notification
+[community-build] 2026-12-12T16:51:02.439Z Captured screenshot: import-included-builds/002-failure.png
     1) import-included-builds
-[community-build] 2026-12-11T17:56:30.754Z Skipping gradle-api-imports: required scenario 'import-included-builds' failed
+[community-build] 2026-12-12T16:51:02.538Z Skipping gradle-api-imports: required scenario 'import-included-builds' failed
     - gradle-api-imports
-[community-build] 2026-12-11T17:56:30.820Z Skipping test-discovery: required scenario 'import-included-builds' failed
+[community-build] 2026-12-12T16:51:02.640Z Skipping test-discovery: required scenario 'import-included-builds' failed
     - test-discovery
 
 Shutting down the browser
@@ -39,7 +39,7 @@ Shutting down the browser
 
   1) gradle / elasticsearch
        import-included-builds:
-     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.48840444977'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
+     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.48999085626'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
       at waitForNotification (out/src/test-support.js:136:11)
       at async importMbt (out/src/test-support.js:272:31)
       at async testMbtImport (out/src/mbt-import.test.js:44:22)
@@ -49,5 +49,5 @@ Shutting down the browser
 
 
 
-[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261211T175419
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261212T164848
 [0m

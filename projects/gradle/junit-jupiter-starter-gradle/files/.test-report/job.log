@@ -6,29 +6,31 @@
 === gradle / junit-jupiter-starter-gradle / 4 scenario(s) ===
 
 tail: '/home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/.metals/metals.log' has become inaccessible: No such file or directory
+tail: directory containing watched file was removed
+tail: inotify cannot be used, reverting to polling
 Loading mocha configuration from /home/runner/work/metals-community-build/metals-community-build/.mocharc.json
 
 
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 9918 ms
+Browser ready in 4788 ms
 Launching tests...
   gradle / junit-jupiter-starter-gradle
-[community-build] 2026-12-11T17:53:57.975Z Starting gradle / junit-jupiter-starter-gradle / import
-[community-build] 2026-12-11T17:53:57.975Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle
-[community-build] 2026-12-11T17:53:57.975Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/src/test/java/com/example/project/CalculatorTests.java
-[community-build] 2026-12-11T17:53:59.932Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-11T17:54:00.992Z VS Code opened CalculatorTests.java
-[community-build] 2026-12-11T17:54:01.100Z Captured screenshot: import/001-file-opened.png
-[community-build] 2026-12-11T17:54:01.100Z Waiting for the build server choice notification
-[community-build] 2026-12-11T17:56:01.687Z Captured screenshot: import/002-failure.png
+[community-build] 2026-12-12T16:46:32.660Z Starting gradle / junit-jupiter-starter-gradle / import
+[community-build] 2026-12-12T16:46:32.660Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle
+[community-build] 2026-12-12T16:46:32.660Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-gradle/src/test/java/com/example/project/CalculatorTests.java
+[community-build] 2026-12-12T16:46:34.970Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-12T16:46:36.012Z VS Code opened CalculatorTests.java
+[community-build] 2026-12-12T16:46:36.135Z Captured screenshot: import/001-file-opened.png
+[community-build] 2026-12-12T16:46:36.135Z Waiting for the build server choice notification
+[community-build] 2026-12-12T16:48:36.564Z Captured screenshot: import/002-failure.png
     1) import
-[community-build] 2026-12-11T17:56:01.781Z Skipping test-discovery: required scenario 'import' failed
+[community-build] 2026-12-12T16:48:36.646Z Skipping test-discovery: required scenario 'import' failed
     - test-discovery
-[community-build] 2026-12-11T17:56:01.865Z Skipping calculator-definition: required scenario 'import' failed
+[community-build] 2026-12-12T16:48:36.730Z Skipping calculator-definition: required scenario 'import' failed
     - calculator-definition
-[community-build] 2026-12-11T17:56:01.948Z Skipping debug-adds-two-numbers: required scenario 'import' failed
+[community-build] 2026-12-12T16:48:36.813Z Skipping debug-adds-two-numbers: required scenario 'import' failed
     - debug-adds-two-numbers
 
 Shutting down the browser
@@ -39,7 +41,7 @@ Shutting down the browser
 
   1) gradle / junit-jupiter-starter-gradle
        import:
-     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.48840444977'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
+     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.48999085626'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
       at waitForNotification (out/src/test-support.js:136:11)
       at async importMbt (out/src/test-support.js:272:31)
       at async testMbtImport (out/src/mbt-import.test.js:44:22)
@@ -49,5 +51,5 @@ Shutting down the browser
 
 
 
-[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261211T175348
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261212T164627
 [0m
