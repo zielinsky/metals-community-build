@@ -14,27 +14,27 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 9435 ms
+Browser ready in 6890 ms
 Launching tests...
   maven / simple-java-maven-app
-[community-build] 2026-12-13T15:47:23.884Z Starting maven / simple-java-maven-app / import
-[community-build] 2026-12-13T15:47:23.884Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-13T15:47:23.884Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
-[community-build] 2026-12-13T15:47:25.555Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-13T15:47:26.876Z VS Code opened App.java
-[community-build] 2026-12-13T15:47:26.974Z Captured screenshot: import/001-file-opened.png
-[community-build] 2026-12-13T15:47:26.974Z Waiting for the build server choice notification
-[community-build] 2026-12-13T15:49:27.282Z Captured screenshot: import/002-failure.png
+[community-build] 2026-12-14T17:04:38.097Z Starting maven / simple-java-maven-app / import
+[community-build] 2026-12-14T17:04:38.097Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-14T17:04:38.097Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/src/main/java/com/mycompany/app/App.java
+[community-build] 2026-12-14T17:04:40.597Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-14T17:04:41.841Z VS Code opened App.java
+[community-build] 2026-12-14T17:04:41.965Z Captured screenshot: import/001-file-opened.png
+[community-build] 2026-12-14T17:04:41.966Z Waiting for the build server choice notification
+[community-build] 2026-12-14T17:06:42.242Z Captured screenshot: import/002-failure.png
     1) import
-[community-build] 2026-12-13T15:49:27.362Z Skipping run-app: required scenario 'import' failed
+[community-build] 2026-12-14T17:06:42.323Z Skipping run-app: required scenario 'import' failed
     - run-app
-[community-build] 2026-12-13T15:49:27.445Z Skipping rename-message: required scenario 'import' failed
+[community-build] 2026-12-14T17:06:42.407Z Skipping rename-message: required scenario 'import' failed
     - rename-message
-[community-build] 2026-12-13T15:49:27.528Z Skipping message-highlight: required scenario 'import' failed
+[community-build] 2026-12-14T17:06:42.506Z Skipping message-highlight: required scenario 'import' failed
     - message-highlight
-[community-build] 2026-12-13T15:49:27.595Z Skipping test-discovery: required scenario 'import' failed
+[community-build] 2026-12-14T17:06:42.590Z Skipping test-discovery: required scenario 'import' failed
     - test-discovery
-[community-build] 2026-12-13T15:49:27.678Z Skipping debug-app-test: required scenario 'import' failed
+[community-build] 2026-12-14T17:06:42.673Z Skipping debug-app-test: required scenario 'import' failed
     - debug-app-test
 
 Shutting down the browser
@@ -45,7 +45,7 @@ Shutting down the browser
 
   1) maven / simple-java-maven-app
        import:
-     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.49129403698'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
+     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.49342086774'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
       at waitForNotification (out/src/test-support.js:136:11)
       at async importMbt (out/src/test-support.js:272:31)
       at async testMbtImport (out/src/mbt-import.test.js:44:22)
@@ -55,5 +55,5 @@ Shutting down the browser
 
 
 
-[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261213T154714
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261214T170431
 [0m
