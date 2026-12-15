@@ -14,23 +14,23 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 2759 ms
+Browser ready in 2916 ms
 Launching tests...
   gradle / kafka
-[community-build] 2026-12-14T17:05:11.116Z Starting gradle / kafka / import-test-fixtures
-[community-build] 2026-12-14T17:05:11.119Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-14T17:05:11.119Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/clients/src/testFixtures/java/org/apache/kafka/test/TestUtils.java
-[community-build] 2026-12-14T17:05:13.885Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-14T17:05:16.028Z VS Code opened TestUtils.java
-[community-build] 2026-12-14T17:05:16.201Z Captured screenshot: import-test-fixtures/001-file-opened.png
-[community-build] 2026-12-14T17:05:16.201Z Waiting for the build server choice notification
-[community-build] 2026-12-14T17:07:16.809Z Captured screenshot: import-test-fixtures/002-failure.png
+[community-build] 2026-12-15T21:28:22.546Z Starting gradle / kafka / import-test-fixtures
+[community-build] 2026-12-15T21:28:22.547Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-15T21:28:22.547Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/clients/src/testFixtures/java/org/apache/kafka/test/TestUtils.java
+[community-build] 2026-12-15T21:28:24.001Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-15T21:28:24.789Z VS Code opened TestUtils.java
+[community-build] 2026-12-15T21:28:25.079Z Captured screenshot: import-test-fixtures/001-file-opened.png
+[community-build] 2026-12-15T21:28:25.079Z Waiting for the build server choice notification
+[community-build] 2026-12-15T21:30:25.209Z Captured screenshot: import-test-fixtures/002-failure.png
     1) import-test-fixtures
-[community-build] 2026-12-14T17:07:16.908Z Skipping test-fixtures-target: required scenario 'import-test-fixtures' failed
+[community-build] 2026-12-15T21:30:25.289Z Skipping test-fixtures-target: required scenario 'import-test-fixtures' failed
     - test-fixtures-target
-[community-build] 2026-12-14T17:07:17.008Z Skipping scala-to-java-definition: required scenario 'import-test-fixtures' failed
+[community-build] 2026-12-15T21:30:25.355Z Skipping scala-to-java-definition: required scenario 'import-test-fixtures' failed
     - scala-to-java-definition
-[community-build] 2026-12-14T17:07:17.110Z Skipping auto-import-into-renamed-group: required scenario 'import-test-fixtures' failed
+[community-build] 2026-12-15T21:30:25.440Z Skipping auto-import-into-renamed-group: required scenario 'import-test-fixtures' failed
     - auto-import-into-renamed-group
 
 Shutting down the browser
@@ -41,7 +41,7 @@ Shutting down the browser
 
   1) gradle / kafka
        import-test-fixtures:
-     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.49342086774'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
+     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.49650607238'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
       at waitForNotification (out/src/test-support.js:136:11)
       at async importMbt (out/src/test-support.js:272:31)
       at async testMbtImport (out/src/mbt-import.test.js:44:22)
@@ -51,5 +51,5 @@ Shutting down the browser
 
 
 
-[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261214T170508
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261215T212819
 [0m
