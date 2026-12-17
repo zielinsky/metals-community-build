@@ -14,29 +14,29 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 4331 ms
+Browser ready in 4960 ms
 Launching tests...
   maven / turbine
-[community-build] 2026-12-16T13:22:54.254Z Starting maven / turbine / import
-[community-build] 2026-12-16T13:22:54.254Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-16T13:22:54.254Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/java/com/google/turbine/main/Main.java
-[community-build] 2026-12-16T13:22:55.712Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-16T13:22:56.285Z VS Code opened Main.java
-[community-build] 2026-12-16T13:22:56.502Z Captured screenshot: import/001-file-opened.png
-[community-build] 2026-12-16T13:22:56.502Z Waiting for the build server choice notification
-[community-build] 2026-12-16T13:24:56.866Z Captured screenshot: import/002-failure.png
+[community-build] 2026-12-17T08:17:05.626Z Starting maven / turbine / import
+[community-build] 2026-12-17T08:17:05.633Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-17T08:17:05.633Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/java/com/google/turbine/main/Main.java
+[community-build] 2026-12-17T08:17:09.520Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-17T08:17:10.591Z VS Code opened Main.java
+[community-build] 2026-12-17T08:17:10.745Z Captured screenshot: import/001-file-opened.png
+[community-build] 2026-12-17T08:17:10.745Z Waiting for the build server choice notification
+[community-build] 2026-12-17T08:19:11.126Z Captured screenshot: import/002-failure.png
     1) import
-[community-build] 2026-12-16T13:24:56.950Z Skipping rename-manifest-dir: required scenario 'import' failed
+[community-build] 2026-12-17T08:19:11.225Z Skipping rename-manifest-dir: required scenario 'import' failed
     - rename-manifest-dir
-[community-build] 2026-12-16T13:24:57.018Z Skipping turbine-options-hover: required scenario 'import' failed
+[community-build] 2026-12-17T08:19:11.325Z Skipping turbine-options-hover: required scenario 'import' failed
     - turbine-options-hover
-[community-build] 2026-12-16T13:24:57.099Z Skipping turbine-options-definition: required scenario 'import' failed
+[community-build] 2026-12-17T08:19:11.424Z Skipping turbine-options-definition: required scenario 'import' failed
     - turbine-options-definition
-[community-build] 2026-12-16T13:24:57.166Z Skipping jdk-symbol-references: required scenario 'import' failed
+[community-build] 2026-12-17T08:19:11.524Z Skipping jdk-symbol-references: required scenario 'import' failed
     - jdk-symbol-references
-[community-build] 2026-12-16T13:24:57.249Z Skipping local-variable-highlight: required scenario 'import' failed
+[community-build] 2026-12-17T08:19:11.641Z Skipping local-variable-highlight: required scenario 'import' failed
     - local-variable-highlight
-[community-build] 2026-12-16T13:24:57.333Z Skipping import-missing-symbol: required scenario 'import' failed
+[community-build] 2026-12-17T08:19:11.740Z Skipping import-missing-symbol: required scenario 'import' failed
     - import-missing-symbol
 
 Shutting down the browser
@@ -47,7 +47,7 @@ Shutting down the browser
 
   1) maven / turbine
        import:
-     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.49805662939'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
+     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.50007556294'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
       at waitForNotification (out/src/test-support.js:136:11)
       at async importMbt (out/src/test-support.js:272:31)
       at async testMbtImport (out/src/mbt-import.test.js:44:22)
@@ -57,5 +57,5 @@ Shutting down the browser
 
 
 
-[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261216T132249
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261217T081700
 [0m
