@@ -14,23 +14,23 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 7622 ms
+Browser ready in 2400 ms
 Launching tests...
   bazel / junit-jupiter-starter-bazel
-[community-build] 2026-12-17T08:17:19.360Z Starting bazel / junit-jupiter-starter-bazel / import
-[community-build] 2026-12-17T08:17:19.360Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-bazel
-[community-build] 2026-12-17T08:17:19.360Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-bazel/src/test/java/com/example/project/CalculatorTests.java
-[community-build] 2026-12-17T08:17:20.930Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-17T08:17:21.415Z VS Code opened CalculatorTests.java
-[community-build] 2026-12-17T08:17:21.525Z Captured screenshot: import/001-file-opened.png
-[community-build] 2026-12-17T08:17:21.525Z Waiting for the build server choice notification
-[community-build] 2026-12-17T08:19:21.677Z Captured screenshot: import/002-failure.png
+[community-build] 2026-12-18T07:57:46.375Z Starting bazel / junit-jupiter-starter-bazel / import
+[community-build] 2026-12-18T07:57:46.377Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-bazel
+[community-build] 2026-12-18T07:57:46.377Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/junit-jupiter-starter-bazel/src/test/java/com/example/project/CalculatorTests.java
+[community-build] 2026-12-18T07:57:47.958Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-18T07:57:48.956Z VS Code opened CalculatorTests.java
+[community-build] 2026-12-18T07:57:49.145Z Captured screenshot: import/001-file-opened.png
+[community-build] 2026-12-18T07:57:49.145Z Waiting for the build server choice notification
+[community-build] 2026-12-18T07:59:49.735Z Captured screenshot: import/002-failure.png
     1) import
-[community-build] 2026-12-17T08:19:21.760Z Skipping test-discovery: required scenario 'import' failed
+[community-build] 2026-12-18T07:59:49.818Z Skipping test-discovery: required scenario 'import' failed
     - test-discovery
-[community-build] 2026-12-17T08:19:21.825Z Skipping calculator-definition: required scenario 'import' failed
+[community-build] 2026-12-18T07:59:49.884Z Skipping calculator-definition: required scenario 'import' failed
     - calculator-definition
-[community-build] 2026-12-17T08:19:21.892Z Skipping debug-adds-two-numbers: required scenario 'import' failed
+[community-build] 2026-12-18T07:59:49.968Z Skipping debug-adds-two-numbers: required scenario 'import' failed
     - debug-adds-two-numbers
 
 Shutting down the browser
@@ -41,7 +41,7 @@ Shutting down the browser
 
   1) bazel / junit-jupiter-starter-bazel
        import:
-     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.50007556294'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
+     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.50251818657'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
       at waitForNotification (out/src/test-support.js:136:11)
       at async importMbt (out/src/test-support.js:272:31)
       at async testMbtImport (out/src/mbt-import.test.js:44:22)
@@ -51,5 +51,5 @@ Shutting down the browser
 
 
 
-[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261217T081711
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261218T075743
 [0m
