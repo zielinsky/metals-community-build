@@ -14,21 +14,21 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 4002 ms
+Browser ready in 8074 ms
 Launching tests...
   bazel / selenium
-[community-build] 2026-12-20T07:50:01.663Z Starting bazel / selenium / import-each-build-target
-[community-build] 2026-12-20T07:50:01.663Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-20T07:50:01.663Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/java/test/org/openqa/selenium/json/JsonTest.java
-[community-build] 2026-12-20T07:50:03.580Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-20T07:50:05.204Z VS Code opened JsonTest.java
-[community-build] 2026-12-20T07:50:05.530Z Captured screenshot: import-each-build-target/001-file-opened.png
-[community-build] 2026-12-20T07:50:05.530Z Waiting for the build server choice notification
-[community-build] 2026-12-20T07:52:06.018Z Captured screenshot: import-each-build-target/002-failure.png
+[community-build] 2026-12-21T08:39:57.404Z Starting bazel / selenium / import-each-build-target
+[community-build] 2026-12-21T08:39:57.405Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-21T08:39:57.405Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/java/test/org/openqa/selenium/json/JsonTest.java
+[community-build] 2026-12-21T08:39:58.885Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-21T08:39:59.713Z VS Code opened JsonTest.java
+[community-build] 2026-12-21T08:39:59.958Z Captured screenshot: import-each-build-target/001-file-opened.png
+[community-build] 2026-12-21T08:39:59.958Z Waiting for the build server choice notification
+[community-build] 2026-12-21T08:42:00.215Z Captured screenshot: import-each-build-target/002-failure.png
     1) import-each-build-target
-[community-build] 2026-12-20T07:52:06.135Z Skipping test-discovery: required scenario 'import-each-build-target' failed
+[community-build] 2026-12-21T08:42:00.297Z Skipping test-discovery: required scenario 'import-each-build-target' failed
     - test-discovery
-[community-build] 2026-12-20T07:52:06.251Z Skipping debug-json-test: required scenario 'import-each-build-target' failed
+[community-build] 2026-12-21T08:42:00.381Z Skipping debug-json-test: required scenario 'import-each-build-target' failed
     - debug-json-test
 
 Shutting down the browser
@@ -39,7 +39,7 @@ Shutting down the browser
 
   1) bazel / selenium
        import-each-build-target:
-     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.50597985916'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
+     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.50761333199'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
       at waitForNotification (out/src/test-support.js:136:11)
       at async importMbt (out/src/test-support.js:272:31)
       at async testMbtImport (out/src/mbt-import.test.js:44:22)
@@ -49,5 +49,5 @@ Shutting down the browser
 
 
 
-[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261220T074957
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261221T083949
 [0m
