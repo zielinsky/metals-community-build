@@ -14,41 +14,33 @@ Loading mocha configuration from /home/runner/work/metals-community-build/metals
 Detected user defined code settings
 Writing code settings to /home/runner/work/metals-community-build/metals-community-build/.test-resources/settings/User/settings.json
 Launching browser... (ChromeDriver log: /home/runner/work/metals-community-build/metals-community-build/.test-resources/chromedriver.log)
-Browser ready in 12193 ms
+Browser ready in 4965 ms
 Launching tests...
   bazel / selenium
-[community-build] 2026-12-23T08:36:21.953Z Starting bazel / selenium / import-each-build-target
-[community-build] 2026-12-23T08:36:21.953Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
-[community-build] 2026-12-23T08:36:21.953Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/java/test/org/openqa/selenium/json/JsonTest.java
-[community-build] 2026-12-23T08:36:23.921Z Waiting for VS Code to open the requested file
-[community-build] 2026-12-23T08:36:25.042Z VS Code opened JsonTest.java
-[community-build] 2026-12-23T08:36:25.183Z Captured screenshot: import-each-build-target/001-file-opened.png
-[community-build] 2026-12-23T08:36:25.183Z Waiting for the build server choice notification
-[community-build] 2026-12-23T08:36:35.494Z Captured screenshot: import-each-build-target/002-failure.png
+[community-build] 2026-12-24T08:33:35.303Z Starting bazel / selenium / import-each-build-target
+[community-build] 2026-12-24T08:33:35.304Z Workspace: /home/runner/work/metals-community-build/metals-community-build/workspaces/project
+[community-build] 2026-12-24T08:33:35.304Z Expected editor: /home/runner/work/metals-community-build/metals-community-build/workspaces/project/java/test/org/openqa/selenium/json/JsonTest.java
+[community-build] 2026-12-24T08:33:37.329Z Waiting for VS Code to open the requested file
+[community-build] 2026-12-24T08:33:38.664Z VS Code opened JsonTest.java
+[community-build] 2026-12-24T08:33:38.883Z Captured screenshot: import-each-build-target/001-file-opened.png
+[community-build] 2026-12-24T08:33:38.884Z Waiting for the build server choice notification
+[community-build] 2026-12-24T08:35:39.059Z Captured screenshot: import-each-build-target/002-failure.png
     1) import-each-build-target
-[community-build] 2026-12-23T08:36:35.593Z Skipping test-discovery: required scenario 'import-each-build-target' failed
+[community-build] 2026-12-24T08:35:39.173Z Skipping test-discovery: required scenario 'import-each-build-target' failed
     - test-discovery
-[community-build] 2026-12-23T08:36:35.693Z Skipping debug-json-test: required scenario 'import-each-build-target' failed
+[community-build] 2026-12-24T08:35:39.291Z Skipping debug-json-test: required scenario 'import-each-build-target' failed
     - debug-json-test
 
 Shutting down the browser
 
-  0 passing (26s)
+  0 passing (2m)
   2 pending
   1 failing
 
   1) bazel / selenium
        import-each-build-target:
-     StaleElementReferenceError: stale element reference: stale element not found in the current frame
-  (Session info: chrome=148.0.7778.280)
-      at Object.throwDecodedError (node_modules/selenium-webdriver/lib/error.js:523:15)
-      at parseHttpResponse (node_modules/selenium-webdriver/lib/http.js:527:13)
-      at Executor.execute (node_modules/selenium-webdriver/lib/http.js:459:28)
-      at process.processTicksAndRejections (node:internal/process/task_queues:104:5)
-      at async Driver.execute (node_modules/selenium-webdriver/lib/webdriver.js:745:17)
-      at async StandaloneNotification.getMessage (node_modules/@redhat-developer/page-objects/out/components/workbench/Notification.js:43:16)
-      at async Promise.all (index 1)
-      at async waitForNotification (out/src/test-support.js:128:27)
+     Error: Notification containing 'workspace detected. Which build server would you like to use?' did not appear. Visible notifications: ["Failed to download Metals, make sure you have an internet connection, the Metals version '2.0.0-community-build.51545691267'. See https://scalameta.org/metals/docs/editors/vscode/#http-proxy for instructions if you are using an HTTP proxy."]
+      at waitForNotification (out/src/test-support.js:136:11)
       at async importMbt (out/src/test-support.js:272:31)
       at async testMbtImport (out/src/mbt-import.test.js:44:22)
       at async /home/runner/work/metals-community-build/metals-community-build/out/src/community-build.test.js:57:29
@@ -57,5 +49,5 @@ Shutting down the browser
 
 
 
-[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261223T083609
+[33mINFO: Screenshots of failures can be found in: /home/runner/work/metals-community-build/metals-community-build/.test-resources/screenshots/20261224T083330
 [0m
